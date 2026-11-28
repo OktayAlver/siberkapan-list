@@ -5,15 +5,14 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-11-28T07:41:33Z
+# Last modified: 2026-11-28T19:57:20Z
 # Expires: 6 hours
-# Number of entries: 671
+# Number of entries: 665
 #
 0.0.0.0 589329-login-binance.com
 0.0.0.0 accounts.mica-login.fiscal-binance.com
 0.0.0.0 akbank-odeme.online
 0.0.0.0 akbank-trkiye.top
-0.0.0.0 akbank.obenan.tech
 0.0.0.0 api-trendyol.patai.tech
 0.0.0.0 api.mica-login.fiscal-binance.com
 0.0.0.0 araba--paribu.live
@@ -57,8 +56,6 @@
 0.0.0.0 denizbank.bonusbasvur.cfd
 0.0.0.0 denizbank.turkiyecep.cfd
 0.0.0.0 destek-binance.com
-0.0.0.0 dev.brm-denizbank-api.linktera.xyz
-0.0.0.0 dev.brm-denizbank.linktera.xyz
 0.0.0.0 edevlet-ai.com
 0.0.0.0 edevlet-hesap.com
 0.0.0.0 edevlet-system.live
@@ -94,7 +91,6 @@
 0.0.0.0 getir.kibrisciceksepetim.com
 0.0.0.0 giris-garanti.com
 0.0.0.0 giris-ziraatmobile.com
-0.0.0.0 guncel-garanti.cam
 0.0.0.0 guvenlik-binance.com
 0.0.0.0 halkbank-fqsvla.rest
 0.0.0.0 halkbank-intl.com
@@ -137,7 +133,6 @@
 0.0.0.0 info-secure-binance.com
 0.0.0.0 ingbank.doc-share.online
 0.0.0.0 isbank.deepin.space
-0.0.0.0 isbank.obenan.tech
 0.0.0.0 isbankasi24.com
 0.0.0.0 kep-hepsiburada.com
 0.0.0.0 kurumsal-ziraatbank.com
@@ -635,7 +630,6 @@
 0.0.0.0 www.ziraatbank-sa.com
 0.0.0.0 www.ziraatbank-sy.com
 0.0.0.0 www.ziraatbank-sy.org
-0.0.0.0 yapikredi.obenan.tech
 0.0.0.0 yurtici-app.btstaging.site
 0.0.0.0 yurtici-kargo.alisveris-sepet-guvende-15.sbs
 0.0.0.0 yurtici-kargo.alisveris-sepeti-guvende-20.sbs
