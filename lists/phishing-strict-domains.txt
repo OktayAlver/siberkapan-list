@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-11-28T19:57:20Z
+# Last modified: 2026-11-29T07:18:38Z
 # Expires: 6 hours
-# Number of entries: 665
+# Number of entries: 655
 #
 589329-login-binance.com
 accounts.mica-login.fiscal-binance.com
@@ -129,11 +129,8 @@ hepsiburada.servisinguvenli-80.sbs
 hepsiburada.x-mobil-islem-guvenceli.com
 hepsiburada1cdn.website
 hizli-garanti-kredi.cloud
-iletisim-yapikredi.com
-info-secure-binance.com
 ingbank.doc-share.online
 isbank.deepin.space
-isbankasi24.com
 kep-hepsiburada.com
 kurumsal-ziraatbank.com
 kuveytturk-api.nightwatch.live
@@ -163,7 +160,6 @@ mhrs-onlinerndvu.sbs
 mhrs-yenidenoo.sbs
 mobilpapara.app
 mta-sts.halkbank-intl.com
-odeme-btcturk.com
 online-garanti-kredi-basvuru.net
 onlinecont-garantibbva.com
 onlineuat.ziraatbank-sa.com
@@ -367,7 +363,6 @@ sahibinden.ruhat2.online
 sahibinden.sepetimdealisveris.online
 sahibinden.sepetimdeonline.shop
 sahibinden.sozlesme-islemleri-online.com
-sahibindenguvenli.click
 sahibindenkargo.click
 sahibindenkaskodestek.com
 sahibindensatis.live
@@ -563,15 +558,10 @@ www.halkbank-girisimci.kosgebkrediler.com
 www.halkbank-intl.com
 www.halkbank-ticari.kosgebkrediler.com
 www.hepsiburada.cyon.site
-www.iletisim-yapikredi.com
-www.info-secure-binance.com
 www.internetbireysel-sube-acikdenizv2denizbank.com
-www.isbankasi24.com
 www.kurumsal-ziraatbank.com
 www.mhrs-art.fun
 www.mobilsube-akbank.xyz
-www.odeme-btcturk.com
-www.odeme-paribu.com
 www.paribu-araba-cekilis.online
 www.paribu-arabahediyem.info
 www.paribu-arabahediyen.info
@@ -621,6 +611,7 @@ www.turktelekom-basvuru.vip
 www.turktelekom-tenis.shop
 www.vakifbank-ticari.kosgebkrediler.com
 www.vakifbank-tr.com
+www.verify-binance.us
 www.vodafone-master.limit-cash.com
 www.ware-trendyol.shop
 www.wms-trendyol.shop
@@ -672,5 +663,4 @@ ziraatbankasi.digital
 ziraatbankasiai-de.live
 ziraatbankasiprojesi.click
 ziraatbankkasi.sbs
-ziraatkatilim.ai
 ziraatyatirimborsahesabi.pro

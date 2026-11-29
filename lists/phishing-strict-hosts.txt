@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-11-28T19:57:20Z
+# Last modified: 2026-11-29T07:18:39Z
 # Expires: 6 hours
-# Number of entries: 665
+# Number of entries: 655
 #
 0.0.0.0 589329-login-binance.com
 0.0.0.0 accounts.mica-login.fiscal-binance.com
@@ -129,11 +129,8 @@
 0.0.0.0 hepsiburada.x-mobil-islem-guvenceli.com
 0.0.0.0 hepsiburada1cdn.website
 0.0.0.0 hizli-garanti-kredi.cloud
-0.0.0.0 iletisim-yapikredi.com
-0.0.0.0 info-secure-binance.com
 0.0.0.0 ingbank.doc-share.online
 0.0.0.0 isbank.deepin.space
-0.0.0.0 isbankasi24.com
 0.0.0.0 kep-hepsiburada.com
 0.0.0.0 kurumsal-ziraatbank.com
 0.0.0.0 kuveytturk-api.nightwatch.live
@@ -163,7 +160,6 @@
 0.0.0.0 mhrs-yenidenoo.sbs
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
-0.0.0.0 odeme-btcturk.com
 0.0.0.0 online-garanti-kredi-basvuru.net
 0.0.0.0 onlinecont-garantibbva.com
 0.0.0.0 onlineuat.ziraatbank-sa.com
@@ -367,7 +363,6 @@
 0.0.0.0 sahibinden.sepetimdealisveris.online
 0.0.0.0 sahibinden.sepetimdeonline.shop
 0.0.0.0 sahibinden.sozlesme-islemleri-online.com
-0.0.0.0 sahibindenguvenli.click
 0.0.0.0 sahibindenkargo.click
 0.0.0.0 sahibindenkaskodestek.com
 0.0.0.0 sahibindensatis.live
@@ -563,15 +558,10 @@
 0.0.0.0 www.halkbank-intl.com
 0.0.0.0 www.halkbank-ticari.kosgebkrediler.com
 0.0.0.0 www.hepsiburada.cyon.site
-0.0.0.0 www.iletisim-yapikredi.com
-0.0.0.0 www.info-secure-binance.com
 0.0.0.0 www.internetbireysel-sube-acikdenizv2denizbank.com
-0.0.0.0 www.isbankasi24.com
 0.0.0.0 www.kurumsal-ziraatbank.com
 0.0.0.0 www.mhrs-art.fun
 0.0.0.0 www.mobilsube-akbank.xyz
-0.0.0.0 www.odeme-btcturk.com
-0.0.0.0 www.odeme-paribu.com
 0.0.0.0 www.paribu-araba-cekilis.online
 0.0.0.0 www.paribu-arabahediyem.info
 0.0.0.0 www.paribu-arabahediyen.info
@@ -621,6 +611,7 @@
 0.0.0.0 www.turktelekom-tenis.shop
 0.0.0.0 www.vakifbank-ticari.kosgebkrediler.com
 0.0.0.0 www.vakifbank-tr.com
+0.0.0.0 www.verify-binance.us
 0.0.0.0 www.vodafone-master.limit-cash.com
 0.0.0.0 www.ware-trendyol.shop
 0.0.0.0 www.wms-trendyol.shop
@@ -672,5 +663,4 @@
 0.0.0.0 ziraatbankasiai-de.live
 0.0.0.0 ziraatbankasiprojesi.click
 0.0.0.0 ziraatbankkasi.sbs
-0.0.0.0 ziraatkatilim.ai
 0.0.0.0 ziraatyatirimborsahesabi.pro
