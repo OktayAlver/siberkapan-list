@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-11-29T07:18:39Z
+# Last modified: 2026-11-29T20:28:13Z
 # Expires: 6 hours
-# Number of entries: 655
+# Number of entries: 652
 #
 0.0.0.0 589329-login-binance.com
 0.0.0.0 accounts.mica-login.fiscal-binance.com
@@ -23,7 +23,6 @@
 0.0.0.0 autodiscover.destek-binance.com
 0.0.0.0 ay4-yurtici.yarisma.online
 0.0.0.0 bet-garanti.betpas-toplu-giris.icu
-0.0.0.0 bet-garanti.resmi-giris.cam
 0.0.0.0 bet-garanti.setrabetresmi-giris.icu
 0.0.0.0 bet.paribu-gir.cyou
 0.0.0.0 bet.paribu-site.cyou
@@ -33,7 +32,6 @@
 0.0.0.0 binance-bonus.best
 0.0.0.0 binance-cekilisi.com
 0.0.0.0 binance-cekilisleri.com
-0.0.0.0 binance-secure-pay.click
 0.0.0.0 binance-secure-site.com
 0.0.0.0 binance-secure-wallet.com
 0.0.0.0 binance-tr-cekilis.com
@@ -163,6 +161,7 @@
 0.0.0.0 online-garanti-kredi-basvuru.net
 0.0.0.0 onlinecont-garantibbva.com
 0.0.0.0 onlineuat.ziraatbank-sa.com
+0.0.0.0 papara-bahis-siteleri.bond
 0.0.0.0 papara-game.space
 0.0.0.0 parabet-ziraat.website
 0.0.0.0 paribu--araba.com
@@ -562,6 +561,7 @@
 0.0.0.0 www.kurumsal-ziraatbank.com
 0.0.0.0 www.mhrs-art.fun
 0.0.0.0 www.mobilsube-akbank.xyz
+0.0.0.0 www.papara-bahis-siteleri.bond
 0.0.0.0 www.paribu-araba-cekilis.online
 0.0.0.0 www.paribu-arabahediyem.info
 0.0.0.0 www.paribu-arabahediyen.info
@@ -651,8 +651,6 @@
 0.0.0.0 yurtici-kargo.servisinguvenli-75.sbs
 0.0.0.0 yurtici-kargo.servisinguvenli-80.sbs
 0.0.0.0 ziraat-bank-giris.online
-0.0.0.0 ziraat-mobil.com
-0.0.0.0 ziraat-mobil.online
 0.0.0.0 ziraat-ticari.kosgebkrediler.com
 0.0.0.0 ziraatbank-kktc.com
 0.0.0.0 ziraatbank-kosova.com
@@ -662,5 +660,4 @@
 0.0.0.0 ziraatbankasi.digital
 0.0.0.0 ziraatbankasiai-de.live
 0.0.0.0 ziraatbankasiprojesi.click
-0.0.0.0 ziraatbankkasi.sbs
 0.0.0.0 ziraatyatirimborsahesabi.pro

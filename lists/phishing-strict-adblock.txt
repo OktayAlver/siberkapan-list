@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-11-29T07:18:39Z
+! Last modified: 2026-11-29T20:28:12Z
 ! Expires: 6 hours
-! Number of entries: 655
+! Number of entries: 652
 !
 ||589329-login-binance.com^
 ||accounts.mica-login.fiscal-binance.com^
@@ -23,7 +23,6 @@
 ||autodiscover.destek-binance.com^
 ||ay4-yurtici.yarisma.online^
 ||bet-garanti.betpas-toplu-giris.icu^
-||bet-garanti.resmi-giris.cam^
 ||bet-garanti.setrabetresmi-giris.icu^
 ||bet.paribu-gir.cyou^
 ||bet.paribu-site.cyou^
@@ -33,7 +32,6 @@
 ||binance-bonus.best^
 ||binance-cekilisi.com^
 ||binance-cekilisleri.com^
-||binance-secure-pay.click^
 ||binance-secure-site.com^
 ||binance-secure-wallet.com^
 ||binance-tr-cekilis.com^
@@ -163,6 +161,7 @@
 ||online-garanti-kredi-basvuru.net^
 ||onlinecont-garantibbva.com^
 ||onlineuat.ziraatbank-sa.com^
+||papara-bahis-siteleri.bond^
 ||papara-game.space^
 ||parabet-ziraat.website^
 ||paribu--araba.com^
@@ -562,6 +561,7 @@
 ||www.kurumsal-ziraatbank.com^
 ||www.mhrs-art.fun^
 ||www.mobilsube-akbank.xyz^
+||www.papara-bahis-siteleri.bond^
 ||www.paribu-araba-cekilis.online^
 ||www.paribu-arabahediyem.info^
 ||www.paribu-arabahediyen.info^
@@ -651,8 +651,6 @@
 ||yurtici-kargo.servisinguvenli-75.sbs^
 ||yurtici-kargo.servisinguvenli-80.sbs^
 ||ziraat-bank-giris.online^
-||ziraat-mobil.com^
-||ziraat-mobil.online^
 ||ziraat-ticari.kosgebkrediler.com^
 ||ziraatbank-kktc.com^
 ||ziraatbank-kosova.com^
@@ -662,5 +660,4 @@
 ||ziraatbankasi.digital^
 ||ziraatbankasiai-de.live^
 ||ziraatbankasiprojesi.click^
-||ziraatbankkasi.sbs^
 ||ziraatyatirimborsahesabi.pro^
