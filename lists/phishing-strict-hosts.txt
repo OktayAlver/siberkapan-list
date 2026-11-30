@@ -5,7 +5,7 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-11-29T20:28:13Z
+# Last modified: 2026-11-30T08:09:30Z
 # Expires: 6 hours
 # Number of entries: 652
 #
@@ -93,7 +93,6 @@
 0.0.0.0 halkbank-fqsvla.rest
 0.0.0.0 halkbank-intl.com
 0.0.0.0 halkbank-ticari.kosgebkrediler.com
-0.0.0.0 hepsiburada-bool.com.ph
 0.0.0.0 hepsiburada.alisveris-odemesepetim.com
 0.0.0.0 hepsiburada.alisveris-sepet-guvende-15.sbs
 0.0.0.0 hepsiburada.alisveris-sepeti-guvende-20.sbs
@@ -352,6 +351,7 @@
 0.0.0.0 sahibinden.ilan-siparishzmetleri.sbs
 0.0.0.0 sahibinden.ileservishizmetleri.com
 0.0.0.0 sahibinden.islem-siparisver.com
+0.0.0.0 sahibinden.moedete.xyz
 0.0.0.0 sahibinden.muhasebedepartmani.shop
 0.0.0.0 sahibinden.onlinealisveris.live
 0.0.0.0 sahibinden.param-guvende-secured.com
