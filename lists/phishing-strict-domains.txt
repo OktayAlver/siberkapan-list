@@ -5,7 +5,7 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-11-30T08:09:30Z
+# Last modified: 2026-12-01T01:53:40Z
 # Expires: 6 hours
 # Number of entries: 652
 #
@@ -197,9 +197,7 @@ paribu-sitesi.cyou
 paribu-sponsorcekilisi.live
 paribu-sponsorlu-cekilis.live
 paribu-sponsorlu-cekilis.online
-paribu-sponsorlu-cekilisi.live
 paribu-sponsorlu-cekilisi.online
-paribu-sponsorlu-cekilisler.live
 paribu-sponsorlu-cekils.online
 paribu-sponsorlu.online
 paribu-sponsorlucekilis.live
@@ -268,6 +266,7 @@ pazarama.hementeslimatlar.com
 pazarama.hizlialisverislerim.com
 pazarama.hizlikargolama.com
 pazarama.hizlisiparishizmeti.com
+pazarama.ilekargotakibim.com
 pazarama.jetsiparislerim.com
 pazarama.kargoguvende.com
 pazarama.kargohizi.com
@@ -354,7 +353,6 @@ sahibinden.islem-siparisver.com
 sahibinden.moedete.xyz
 sahibinden.muhasebedepartmani.shop
 sahibinden.onlinealisveris.live
-sahibinden.param-guvende-secured.com
 sahibinden.paramguvende-banaozel.sbs
 sahibinden.paranguvende-get.sbs
 sahibinden.paranguvende-getodeme.my
@@ -364,6 +362,7 @@ sahibinden.sepetimdeonline.shop
 sahibinden.sozlesme-islemleri-online.com
 sahibindenkargo.click
 sahibindenkaskodestek.com
+sahibindenkaskomdestek.com
 sahibindensatis.live
 sahibindensatis.xyz
 sahibindensigorta.click
@@ -430,6 +429,7 @@ trendyol.servisinguvenli-15.sbs
 trendyol.servisinguvenli-67.sbs
 trendyol.servisinguvenli-75.sbs
 trendyol.servisinguvenli-80.sbs
+trendyol.sinifbutce.xyz
 trendyol.sitecin.rest
 trendyol.ukus.site
 trendyol.wefood.info
@@ -438,6 +438,7 @@ trendyol0.sbs
 turkcell-ekranim-api.madde22.xyz
 turkcell-ekranim-backoffice.madde22.xyz
 turkcell-face-recognition.madde22.xyz
+turkcell-maliye.ph
 turkcell.alisveris-sepet-guvende-15.sbs
 turkcell.alisveris-sepet-guvende-20.sbs
 turkcell.alisveris-sepeti-guvende-20.sbs
@@ -602,7 +603,6 @@ www.sahibinden.mobil-odemesepeti822.com
 www.sahibinden.mobilsepetin-tr.online
 www.secure-web3-binance.com
 www.seller-trendyol.shop
-www.sponsorlu-paribu.live
 www.trendyol.13brave.online
 www.trendyol.bilgi.sbs
 www.trendyol.sitecin.rest

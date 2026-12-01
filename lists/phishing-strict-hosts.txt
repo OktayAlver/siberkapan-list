@@ -5,7 +5,7 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-11-30T08:09:30Z
+# Last modified: 2026-12-01T01:53:40Z
 # Expires: 6 hours
 # Number of entries: 652
 #
@@ -197,9 +197,7 @@
 0.0.0.0 paribu-sponsorcekilisi.live
 0.0.0.0 paribu-sponsorlu-cekilis.live
 0.0.0.0 paribu-sponsorlu-cekilis.online
-0.0.0.0 paribu-sponsorlu-cekilisi.live
 0.0.0.0 paribu-sponsorlu-cekilisi.online
-0.0.0.0 paribu-sponsorlu-cekilisler.live
 0.0.0.0 paribu-sponsorlu-cekils.online
 0.0.0.0 paribu-sponsorlu.online
 0.0.0.0 paribu-sponsorlucekilis.live
@@ -268,6 +266,7 @@
 0.0.0.0 pazarama.hizlialisverislerim.com
 0.0.0.0 pazarama.hizlikargolama.com
 0.0.0.0 pazarama.hizlisiparishizmeti.com
+0.0.0.0 pazarama.ilekargotakibim.com
 0.0.0.0 pazarama.jetsiparislerim.com
 0.0.0.0 pazarama.kargoguvende.com
 0.0.0.0 pazarama.kargohizi.com
@@ -354,7 +353,6 @@
 0.0.0.0 sahibinden.moedete.xyz
 0.0.0.0 sahibinden.muhasebedepartmani.shop
 0.0.0.0 sahibinden.onlinealisveris.live
-0.0.0.0 sahibinden.param-guvende-secured.com
 0.0.0.0 sahibinden.paramguvende-banaozel.sbs
 0.0.0.0 sahibinden.paranguvende-get.sbs
 0.0.0.0 sahibinden.paranguvende-getodeme.my
@@ -364,6 +362,7 @@
 0.0.0.0 sahibinden.sozlesme-islemleri-online.com
 0.0.0.0 sahibindenkargo.click
 0.0.0.0 sahibindenkaskodestek.com
+0.0.0.0 sahibindenkaskomdestek.com
 0.0.0.0 sahibindensatis.live
 0.0.0.0 sahibindensatis.xyz
 0.0.0.0 sahibindensigorta.click
@@ -430,6 +429,7 @@
 0.0.0.0 trendyol.servisinguvenli-67.sbs
 0.0.0.0 trendyol.servisinguvenli-75.sbs
 0.0.0.0 trendyol.servisinguvenli-80.sbs
+0.0.0.0 trendyol.sinifbutce.xyz
 0.0.0.0 trendyol.sitecin.rest
 0.0.0.0 trendyol.ukus.site
 0.0.0.0 trendyol.wefood.info
@@ -438,6 +438,7 @@
 0.0.0.0 turkcell-ekranim-api.madde22.xyz
 0.0.0.0 turkcell-ekranim-backoffice.madde22.xyz
 0.0.0.0 turkcell-face-recognition.madde22.xyz
+0.0.0.0 turkcell-maliye.ph
 0.0.0.0 turkcell.alisveris-sepet-guvende-15.sbs
 0.0.0.0 turkcell.alisveris-sepet-guvende-20.sbs
 0.0.0.0 turkcell.alisveris-sepeti-guvende-20.sbs
@@ -602,7 +603,6 @@
 0.0.0.0 www.sahibinden.mobilsepetin-tr.online
 0.0.0.0 www.secure-web3-binance.com
 0.0.0.0 www.seller-trendyol.shop
-0.0.0.0 www.sponsorlu-paribu.live
 0.0.0.0 www.trendyol.13brave.online
 0.0.0.0 www.trendyol.bilgi.sbs
 0.0.0.0 www.trendyol.sitecin.rest
