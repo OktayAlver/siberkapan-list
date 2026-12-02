@@ -5,11 +5,13 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-01T01:53:40Z
+# Last modified: 2026-12-02T02:13:02Z
 # Expires: 6 hours
-# Number of entries: 652
+# Number of entries: 662
 #
 589329-login-binance.com
+accounts.binance.com.login-auth.com
+accounts.binance.login-auth.com
 accounts.mica-login.fiscal-binance.com
 akbank-odeme.online
 akbank-trkiye.top
@@ -38,6 +40,7 @@ binance-tr-cekilis.com
 binance-us-verify.com
 binance-verify-us.com
 binance-verify.com
+binance.com.login-auth.com
 binance.wallet-login.com
 binancecekilisi.com
 binancetrcekilis.com
@@ -74,7 +77,6 @@ garanti-odeme-sistemi.cloud
 garanti-onayli-kredi.cloud
 garanti-oto-servis.xyz
 garanti-yatirim-destek.cloud
-garanti.aidatim.pro
 garantibbva-kredi-firsati2.cloud
 garantibbva-kredi-firsati3.cloud
 garantibbva-kredi-firsati4.cloud
@@ -105,6 +107,7 @@ hepsiburada.apps.tecof.site
 hepsiburada.cyon.site
 hepsiburada.e-hizmetler-35.sbs
 hepsiburada.e-hizmetler-40.sbs
+hepsiburada.guvenli-siparis-onay-10.sbs
 hepsiburada.islemlerin-sepet-10.sbs
 hepsiburada.islemlerin-sepet-15.sbs
 hepsiburada.islemlerin-sepet-25.sbs
@@ -197,7 +200,9 @@ paribu-sitesi.cyou
 paribu-sponsorcekilisi.live
 paribu-sponsorlu-cekilis.live
 paribu-sponsorlu-cekilis.online
+paribu-sponsorlu-cekilisi.live
 paribu-sponsorlu-cekilisi.online
+paribu-sponsorlu-cekilisler.live
 paribu-sponsorlu-cekils.online
 paribu-sponsorlu.online
 paribu-sponsorlucekilis.live
@@ -294,6 +299,7 @@ sahibinden-get.alisverisepetler-10.sbs
 sahibinden-get.bireyselonlineservisler.com
 sahibinden-get.e-hizmetler-35.sbs
 sahibinden-get.e-hizmetler-40.sbs
+sahibinden-get.guvenli-siparis-onay-10.sbs
 sahibinden-get.hementeslimatlar.com
 sahibinden-get.hizlikargolama.com
 sahibinden-get.islemlerin-sepet-10.sbs
@@ -362,7 +368,6 @@ sahibinden.sepetimdeonline.shop
 sahibinden.sozlesme-islemleri-online.com
 sahibindenkargo.click
 sahibindenkaskodestek.com
-sahibindenkaskomdestek.com
 sahibindensatis.live
 sahibindensatis.xyz
 sahibindensigorta.click
@@ -400,6 +405,7 @@ trendyol.e-hizmetler-35.sbs
 trendyol.e-hizmetler-40.sbs
 trendyol.guvendealisveris.shop
 trendyol.guvendesiparis.online
+trendyol.guvenli-siparis-onay-10.sbs
 trendyol.guvenlihizmet.shop
 trendyol.hemen-al-islem.sbs
 trendyol.ilanservis-odemehizmetler.online
@@ -450,6 +456,7 @@ turkcell.alisverisepet-islem-10.sbs
 turkcell.alisverisepetler-10.sbs
 turkcell.e-hizmetler-35.sbs
 turkcell.e-hizmetler-40.sbs
+turkcell.guvenli-siparis-onay-10.sbs
 turkcell.imperum.online
 turkcell.islemlerin-sepet-10.sbs
 turkcell.islemlerin-sepet-15.sbs
@@ -482,6 +489,7 @@ turktelekom.alisveris-sepetinde-10.sbs
 turktelekom.alisverisepet-islem-10.sbs
 turktelekom.e-hizmetler-35.sbs
 turktelekom.e-hizmetler-40.sbs
+turktelekom.guvenli-siparis-onay-10.sbs
 turktelekom.guvenlialimhizmetleriniz.online
 turktelekom.islemlerin-sepet-10.sbs
 turktelekom.islemlerin-sepet-15.sbs
@@ -523,6 +531,7 @@ vodafone.alisveris-sepeti-guvende-35.sbs
 vodafone.alisveris-sepetinde-10.sbs
 vodafone.alisverisepet-islem-10.sbs
 vodafone.alisverisepetler-10.sbs
+vodafone.guvenli-siparis-onay-10.sbs
 vodafone.hediyemo.com
 vodafone.islemlerin-sepet-10.sbs
 vodafone.islemlerin-sepet-15.sbs
@@ -603,6 +612,7 @@ www.sahibinden.mobil-odemesepeti822.com
 www.sahibinden.mobilsepetin-tr.online
 www.secure-web3-binance.com
 www.seller-trendyol.shop
+www.sponsorlu-paribu.live
 www.trendyol.13brave.online
 www.trendyol.bilgi.sbs
 www.trendyol.sitecin.rest
@@ -610,7 +620,6 @@ www.trendyol.wefood.info
 www.turktelekom-basvuru.vip
 www.turktelekom-tenis.shop
 www.vakifbank-ticari.kosgebkrediler.com
-www.vakifbank-tr.com
 www.verify-binance.us
 www.vodafone-master.limit-cash.com
 www.ware-trendyol.shop
@@ -632,6 +641,7 @@ yurtici-kargo.alisverisepet-islem-10.sbs
 yurtici-kargo.alisverisepetler-10.sbs
 yurtici-kargo.e-hizmetler-35.sbs
 yurtici-kargo.e-hizmetler-40.sbs
+yurtici-kargo.guvenli-siparis-onay-10.sbs
 yurtici-kargo.islemlerin-sepet-10.sbs
 yurtici-kargo.islemlerin-sepet-15.sbs
 yurtici-kargo.islemlerin-sepet-25.sbs
