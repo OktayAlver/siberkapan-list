@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-02T02:13:02Z
+# Last modified: 2026-12-03T07:05:37Z
 # Expires: 6 hours
-# Number of entries: 662
+# Number of entries: 673
 #
 589329-login-binance.com
 accounts.binance.com.login-auth.com
@@ -77,6 +77,7 @@ garanti-odeme-sistemi.cloud
 garanti-onayli-kredi.cloud
 garanti-oto-servis.xyz
 garanti-yatirim-destek.cloud
+garanti.aidatim.pro
 garantibbva-kredi-firsati2.cloud
 garantibbva-kredi-firsati3.cloud
 garantibbva-kredi-firsati4.cloud
@@ -108,6 +109,7 @@ hepsiburada.cyon.site
 hepsiburada.e-hizmetler-35.sbs
 hepsiburada.e-hizmetler-40.sbs
 hepsiburada.guvenli-siparis-onay-10.sbs
+hepsiburada.guvenli-siparis-onay-15.sbs
 hepsiburada.islemlerin-sepet-10.sbs
 hepsiburada.islemlerin-sepet-15.sbs
 hepsiburada.islemlerin-sepet-25.sbs
@@ -286,6 +288,9 @@ pazarama.siparislerkapida.com
 pazarama.siparislerkapimda.com
 pazaramakapinda.com
 pttkargo-app.btstaging.site
+qnb-trust.secure-documents.info
+qnb-trust.secure-documents.online
+qnbfinansiibank.ph
 s-sahibinden.xyz
 sa-trendyol.shop
 sahibinden-cmqvns.info
@@ -300,6 +305,7 @@ sahibinden-get.bireyselonlineservisler.com
 sahibinden-get.e-hizmetler-35.sbs
 sahibinden-get.e-hizmetler-40.sbs
 sahibinden-get.guvenli-siparis-onay-10.sbs
+sahibinden-get.guvenli-siparis-onay-15.sbs
 sahibinden-get.hementeslimatlar.com
 sahibinden-get.hizlikargolama.com
 sahibinden-get.islemlerin-sepet-10.sbs
@@ -406,6 +412,7 @@ trendyol.e-hizmetler-40.sbs
 trendyol.guvendealisveris.shop
 trendyol.guvendesiparis.online
 trendyol.guvenli-siparis-onay-10.sbs
+trendyol.guvenli-siparis-onay-15.sbs
 trendyol.guvenlihizmet.shop
 trendyol.hemen-al-islem.sbs
 trendyol.ilanservis-odemehizmetler.online
@@ -457,6 +464,7 @@ turkcell.alisverisepetler-10.sbs
 turkcell.e-hizmetler-35.sbs
 turkcell.e-hizmetler-40.sbs
 turkcell.guvenli-siparis-onay-10.sbs
+turkcell.guvenli-siparis-onay-15.sbs
 turkcell.imperum.online
 turkcell.islemlerin-sepet-10.sbs
 turkcell.islemlerin-sepet-15.sbs
@@ -490,6 +498,7 @@ turktelekom.alisverisepet-islem-10.sbs
 turktelekom.e-hizmetler-35.sbs
 turktelekom.e-hizmetler-40.sbs
 turktelekom.guvenli-siparis-onay-10.sbs
+turktelekom.guvenli-siparis-onay-15.sbs
 turktelekom.guvenlialimhizmetleriniz.online
 turktelekom.islemlerin-sepet-10.sbs
 turktelekom.islemlerin-sepet-15.sbs
@@ -514,10 +523,10 @@ turktelekom.servisinguvenli-67.sbs
 turktelekom.servisinguvenli-75.sbs
 turktelekom.servisinguvenli-80.sbs
 update.vodafone-topangebote.de
+uzep-edevlet.cloudflares.online
 vakifbank-login.com
 vakifbank-ticari.kosgebkrediler.com
 verify-binance.com
-verify-binance.us
 verify.vodafone-topangebote.com
 verify.vodafone-topangebote.net
 vodafone-facturen.login-service.nl
@@ -532,6 +541,7 @@ vodafone.alisveris-sepetinde-10.sbs
 vodafone.alisverisepet-islem-10.sbs
 vodafone.alisverisepetler-10.sbs
 vodafone.guvenli-siparis-onay-10.sbs
+vodafone.guvenli-siparis-onay-15.sbs
 vodafone.hediyemo.com
 vodafone.islemlerin-sepet-10.sbs
 vodafone.islemlerin-sepet-15.sbs
@@ -557,6 +567,7 @@ www.bet-garanti.setrabetresmi-giris.icu
 www.binance-bonus-code.com
 www.binance-secure-wallet.com
 www.binance-verify-us.com
+www.confirm-22e3f8c0-1b2a-4d5e-9f3a-8b6c7d9e0f1a-binance.mail-en.sbs
 www.denizbank-frankfurt.de
 www.en.garantibbva4all.ro
 www.garantibbva-kredi-firsati2.cloud
@@ -620,7 +631,6 @@ www.trendyol.wefood.info
 www.turktelekom-basvuru.vip
 www.turktelekom-tenis.shop
 www.vakifbank-ticari.kosgebkrediler.com
-www.verify-binance.us
 www.vodafone-master.limit-cash.com
 www.ware-trendyol.shop
 www.wms-trendyol.shop
@@ -642,6 +652,7 @@ yurtici-kargo.alisverisepetler-10.sbs
 yurtici-kargo.e-hizmetler-35.sbs
 yurtici-kargo.e-hizmetler-40.sbs
 yurtici-kargo.guvenli-siparis-onay-10.sbs
+yurtici-kargo.guvenli-siparis-onay-15.sbs
 yurtici-kargo.islemlerin-sepet-10.sbs
 yurtici-kargo.islemlerin-sepet-15.sbs
 yurtici-kargo.islemlerin-sepet-25.sbs
