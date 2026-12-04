@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-04T07:46:38Z
+! Last modified: 2026-12-04T20:45:11Z
 ! Expires: 6 hours
-! Number of entries: 671
+! Number of entries: 672
 !
 ||589329-login-binance.com^
 ||accounts.mica-login.fiscal-binance.com^
@@ -52,7 +52,6 @@
 ||ciceksepeti.rabaty.site^
 ||denizbank-frankfurt.de^
 ||denizbank.bonusbasvur.cfd^
-||denizbank.turkiyecep.cfd^
 ||destek-binance.com^
 ||edevlet-ai.com^
 ||edevlet-hesap.com^
@@ -107,6 +106,7 @@
 ||hepsiburada.guvenli-siparis-onay-10.sbs^
 ||hepsiburada.guvenli-siparis-onay-15.sbs^
 ||hepsiburada.guvenli-siparis-onay-20.sbs^
+||hepsiburada.guvenli-siparis-onay-25.sbs^
 ||hepsiburada.islemlerin-sepet-10.sbs^
 ||hepsiburada.islemlerin-sepet-15.sbs^
 ||hepsiburada.islemlerin-sepet-25.sbs^
@@ -287,7 +287,7 @@
 ||pazaramakapinda.com^
 ||pttkargo-app.btstaging.site^
 ||qnb-trust.secure-documents.info^
-||qnb-trust.secure-documents.online^
+||qnb-trust.secure-documents.link^
 ||qnbfinansiibank.ph^
 ||s-sahibinden.xyz^
 ||sa-trendyol.shop^
@@ -305,6 +305,7 @@
 ||sahibinden-get.guvenli-siparis-onay-10.sbs^
 ||sahibinden-get.guvenli-siparis-onay-15.sbs^
 ||sahibinden-get.guvenli-siparis-onay-20.sbs^
+||sahibinden-get.guvenli-siparis-onay-25.sbs^
 ||sahibinden-get.hementeslimatlar.com^
 ||sahibinden-get.hizlikargolama.com^
 ||sahibinden-get.islemlerin-sepet-10.sbs^
@@ -352,11 +353,8 @@
 ||sahibinden-siparis.guvendesepetim.online^
 ||sahibinden-verification.cfd^
 ||sahibinden-verification.sbs^
-||sahibinden.get-guvenliodeme.online^
 ||sahibinden.guvendealimlarimiz.com^
 ||sahibinden.guvenli-odemeler.online^
-||sahibinden.guvenliodeme-get.online^
-||sahibinden.guvenliodemeget.online^
 ||sahibinden.hemen-al-islem.sbs^
 ||sahibinden.ilan-siparishzmetleri.sbs^
 ||sahibinden.ileservishizmetleri.com^
@@ -365,7 +363,6 @@
 ||sahibinden.muhasebedepartmani.shop^
 ||sahibinden.onlinealisveris.live^
 ||sahibinden.paramguvende-banaozel.sbs^
-||sahibinden.paranguvende-get.sbs^
 ||sahibinden.paranguvende-getodeme.my^
 ||sahibinden.ruhat2.online^
 ||sahibinden.sepetimdealisveris.online^
@@ -412,6 +409,7 @@
 ||trendyol.guvenli-siparis-onay-10.sbs^
 ||trendyol.guvenli-siparis-onay-15.sbs^
 ||trendyol.guvenli-siparis-onay-20.sbs^
+||trendyol.guvenli-siparis-onay-25.sbs^
 ||trendyol.guvenlihizmet.shop^
 ||trendyol.hemen-al-islem.sbs^
 ||trendyol.ilanservis-odemehizmetler.online^
@@ -464,6 +462,7 @@
 ||turkcell.guvenli-siparis-onay-10.sbs^
 ||turkcell.guvenli-siparis-onay-15.sbs^
 ||turkcell.guvenli-siparis-onay-20.sbs^
+||turkcell.guvenli-siparis-onay-25.sbs^
 ||turkcell.imperum.online^
 ||turkcell.islemlerin-sepet-10.sbs^
 ||turkcell.islemlerin-sepet-15.sbs^
@@ -498,6 +497,7 @@
 ||turktelekom.guvenli-siparis-onay-10.sbs^
 ||turktelekom.guvenli-siparis-onay-15.sbs^
 ||turktelekom.guvenli-siparis-onay-20.sbs^
+||turktelekom.guvenli-siparis-onay-25.sbs^
 ||turktelekom.guvenlialimhizmetleriniz.online^
 ||turktelekom.islemlerin-sepet-10.sbs^
 ||turktelekom.islemlerin-sepet-15.sbs^
@@ -541,6 +541,7 @@
 ||vodafone.guvenli-siparis-onay-10.sbs^
 ||vodafone.guvenli-siparis-onay-15.sbs^
 ||vodafone.guvenli-siparis-onay-20.sbs^
+||vodafone.guvenli-siparis-onay-25.sbs^
 ||vodafone.hediyemo.com^
 ||vodafone.islemlerin-sepet-10.sbs^
 ||vodafone.islemlerin-sepet-15.sbs^
@@ -626,7 +627,6 @@
 ||www.trendyol.bilgi.sbs^
 ||www.trendyol.sitecin.rest^
 ||www.trendyol.wefood.info^
-||www.turktelekom-basvuru.vip^
 ||www.turktelekom-tenis.shop^
 ||www.vakifbank-ticari.kosgebkrediler.com^
 ||www.vodafone-master.limit-cash.com^
@@ -651,6 +651,7 @@
 ||yurtici-kargo.guvenli-siparis-onay-10.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-15.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-20.sbs^
+||yurtici-kargo.guvenli-siparis-onay-25.sbs^
 ||yurtici-kargo.islemlerin-sepet-10.sbs^
 ||yurtici-kargo.islemlerin-sepet-15.sbs^
 ||yurtici-kargo.islemlerin-sepet-25.sbs^
