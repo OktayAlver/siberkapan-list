@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-04T20:45:13Z
+# Last modified: 2026-12-05T07:38:14Z
 # Expires: 6 hours
-# Number of entries: 672
+# Number of entries: 677
 #
 0.0.0.0 589329-login-binance.com
 0.0.0.0 accounts.mica-login.fiscal-binance.com
@@ -52,6 +52,7 @@
 0.0.0.0 ciceksepeti.rabaty.site
 0.0.0.0 denizbank-frankfurt.de
 0.0.0.0 denizbank.bonusbasvur.cfd
+0.0.0.0 denizbank.turkiyecep.cfd
 0.0.0.0 destek-binance.com
 0.0.0.0 edevlet-ai.com
 0.0.0.0 edevlet-hesap.com
@@ -339,6 +340,7 @@
 0.0.0.0 sahibinden-mobil.xyz
 0.0.0.0 sahibinden-online-sozlesme.sartlarimiz.sbs
 0.0.0.0 sahibinden-param-guvende-get-lin.limandeniz.site
+0.0.0.0 sahibinden-param-guvende.ilan-siparishzmetleri.sbs
 0.0.0.0 sahibinden-paramguvende-al-get.limandeniz.site
 0.0.0.0 sahibinden-paramguvende.limandeniz.site
 0.0.0.0 sahibinden-sepet.guvendesepetimnet.shop
@@ -353,16 +355,19 @@
 0.0.0.0 sahibinden-siparis.guvendesepetim.online
 0.0.0.0 sahibinden-verification.cfd
 0.0.0.0 sahibinden-verification.sbs
+0.0.0.0 sahibinden.get-guvenliodeme.online
 0.0.0.0 sahibinden.guvendealimlarimiz.com
 0.0.0.0 sahibinden.guvenli-odemeler.online
+0.0.0.0 sahibinden.guvenliodeme-get.online
+0.0.0.0 sahibinden.guvenliodemeget.online
 0.0.0.0 sahibinden.hemen-al-islem.sbs
-0.0.0.0 sahibinden.ilan-siparishzmetleri.sbs
 0.0.0.0 sahibinden.ileservishizmetleri.com
 0.0.0.0 sahibinden.islem-siparisver.com
 0.0.0.0 sahibinden.moedete.xyz
 0.0.0.0 sahibinden.muhasebedepartmani.shop
 0.0.0.0 sahibinden.onlinealisveris.live
 0.0.0.0 sahibinden.paramguvende-banaozel.sbs
+0.0.0.0 sahibinden.paranguvende-get.sbs
 0.0.0.0 sahibinden.paranguvende-getodeme.my
 0.0.0.0 sahibinden.ruhat2.online
 0.0.0.0 sahibinden.sepetimdealisveris.online
@@ -448,7 +453,6 @@
 0.0.0.0 turkcell-ekranim-api.madde22.xyz
 0.0.0.0 turkcell-ekranim-backoffice.madde22.xyz
 0.0.0.0 turkcell-face-recognition.madde22.xyz
-0.0.0.0 turkcell-maliye.ph
 0.0.0.0 turkcell.alisveris-sepet-guvende-15.sbs
 0.0.0.0 turkcell.alisveris-sepet-guvende-20.sbs
 0.0.0.0 turkcell.alisveris-sepeti-guvende-20.sbs
@@ -627,6 +631,7 @@
 0.0.0.0 www.trendyol.bilgi.sbs
 0.0.0.0 www.trendyol.sitecin.rest
 0.0.0.0 www.trendyol.wefood.info
+0.0.0.0 www.turktelekom-basvuru.vip
 0.0.0.0 www.turktelekom-tenis.shop
 0.0.0.0 www.vakifbank-ticari.kosgebkrediler.com
 0.0.0.0 www.vodafone-master.limit-cash.com

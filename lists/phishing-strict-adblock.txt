@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-04T20:45:11Z
+! Last modified: 2026-12-05T07:38:14Z
 ! Expires: 6 hours
-! Number of entries: 672
+! Number of entries: 677
 !
 ||589329-login-binance.com^
 ||accounts.mica-login.fiscal-binance.com^
@@ -52,6 +52,7 @@
 ||ciceksepeti.rabaty.site^
 ||denizbank-frankfurt.de^
 ||denizbank.bonusbasvur.cfd^
+||denizbank.turkiyecep.cfd^
 ||destek-binance.com^
 ||edevlet-ai.com^
 ||edevlet-hesap.com^
@@ -339,6 +340,7 @@
 ||sahibinden-mobil.xyz^
 ||sahibinden-online-sozlesme.sartlarimiz.sbs^
 ||sahibinden-param-guvende-get-lin.limandeniz.site^
+||sahibinden-param-guvende.ilan-siparishzmetleri.sbs^
 ||sahibinden-paramguvende-al-get.limandeniz.site^
 ||sahibinden-paramguvende.limandeniz.site^
 ||sahibinden-sepet.guvendesepetimnet.shop^
@@ -353,16 +355,19 @@
 ||sahibinden-siparis.guvendesepetim.online^
 ||sahibinden-verification.cfd^
 ||sahibinden-verification.sbs^
+||sahibinden.get-guvenliodeme.online^
 ||sahibinden.guvendealimlarimiz.com^
 ||sahibinden.guvenli-odemeler.online^
+||sahibinden.guvenliodeme-get.online^
+||sahibinden.guvenliodemeget.online^
 ||sahibinden.hemen-al-islem.sbs^
-||sahibinden.ilan-siparishzmetleri.sbs^
 ||sahibinden.ileservishizmetleri.com^
 ||sahibinden.islem-siparisver.com^
 ||sahibinden.moedete.xyz^
 ||sahibinden.muhasebedepartmani.shop^
 ||sahibinden.onlinealisveris.live^
 ||sahibinden.paramguvende-banaozel.sbs^
+||sahibinden.paranguvende-get.sbs^
 ||sahibinden.paranguvende-getodeme.my^
 ||sahibinden.ruhat2.online^
 ||sahibinden.sepetimdealisveris.online^
@@ -448,7 +453,6 @@
 ||turkcell-ekranim-api.madde22.xyz^
 ||turkcell-ekranim-backoffice.madde22.xyz^
 ||turkcell-face-recognition.madde22.xyz^
-||turkcell-maliye.ph^
 ||turkcell.alisveris-sepet-guvende-15.sbs^
 ||turkcell.alisveris-sepet-guvende-20.sbs^
 ||turkcell.alisveris-sepeti-guvende-20.sbs^
@@ -627,6 +631,7 @@
 ||www.trendyol.bilgi.sbs^
 ||www.trendyol.sitecin.rest^
 ||www.trendyol.wefood.info^
+||www.turktelekom-basvuru.vip^
 ||www.turktelekom-tenis.shop^
 ||www.vakifbank-ticari.kosgebkrediler.com^
 ||www.vodafone-master.limit-cash.com^
