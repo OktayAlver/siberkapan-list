@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-05T20:24:48Z
+! Last modified: 2026-12-06T07:25:09Z
 ! Expires: 6 hours
-! Number of entries: 678
+! Number of entries: 679
 !
 ||589329-login-binance.com^
 ||accounts.mica-login.fiscal-binance.com^
@@ -75,6 +75,7 @@
 ||garanti-oto-servis.xyz^
 ||garanti-yatirim-destek.cloud^
 ||garanti.aidatim.pro^
+||garantibasvuru-girisekrani7986.sbs^
 ||garantibbva-kredi-firsati2.cloud^
 ||garantibbva-kredi-firsati3.cloud^
 ||garantibbva-kredi-firsati4.cloud^
