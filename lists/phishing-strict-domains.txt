@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-06T07:25:08Z
+# Last modified: 2026-12-06T20:26:23Z
 # Expires: 6 hours
-# Number of entries: 679
+# Number of entries: 678
 #
 589329-login-binance.com
 accounts.mica-login.fiscal-binance.com
@@ -623,7 +623,6 @@ www.sa-trendyol.shop
 www.sahibinden-get.mobilservisler-8.sbs
 www.sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
 www.sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
-www.sahibinden.ilan-servishzmetleri.sbs
 www.sahibinden.mobil-odemesepeti822.com
 www.sahibinden.mobilsepetin-tr.online
 www.secure-web3-binance.com
