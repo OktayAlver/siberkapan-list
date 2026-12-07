@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-06T20:26:23Z
+# Last modified: 2026-12-07T07:59:32Z
 # Expires: 6 hours
-# Number of entries: 678
+# Number of entries: 681
 #
 0.0.0.0 589329-login-binance.com
 0.0.0.0 accounts.mica-login.fiscal-binance.com
@@ -337,6 +337,7 @@
 0.0.0.0 sahibinden-get.x-mobil-islem-guvenceli.com
 0.0.0.0 sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
 0.0.0.0 sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
+0.0.0.0 sahibinden-getilan.webtr-islemler-tr-getalisveris.online
 0.0.0.0 sahibinden-ilan.ileservishzmetleri.sbs
 0.0.0.0 sahibinden-mobil.xyz
 0.0.0.0 sahibinden-online-sozlesme.sartlarimiz.sbs
@@ -398,6 +399,7 @@
 0.0.0.0 test.qnb-update-cards.com
 0.0.0.0 tr-binancelogin.net
 0.0.0.0 tracker-trendyol.live
+0.0.0.0 trendyol-match.timucin.poke.site
 0.0.0.0 trendyol.13brave.online
 0.0.0.0 trendyol.alisveris-sepet-guvende-15.sbs
 0.0.0.0 trendyol.alisveris-sepet-guvende-20.sbs
@@ -623,6 +625,7 @@
 0.0.0.0 www.sahibinden-get.mobilservisler-8.sbs
 0.0.0.0 www.sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
 0.0.0.0 www.sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
+0.0.0.0 www.sahibinden-getilan.webtr-islemler-tr-getalisveris.online
 0.0.0.0 www.sahibinden.mobil-odemesepeti822.com
 0.0.0.0 www.sahibinden.mobilsepetin-tr.online
 0.0.0.0 www.secure-web3-binance.com

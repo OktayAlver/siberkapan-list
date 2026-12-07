@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-06T20:26:24Z
+! Last modified: 2026-12-07T07:59:32Z
 ! Expires: 6 hours
-! Number of entries: 678
+! Number of entries: 681
 !
 ||589329-login-binance.com^
 ||accounts.mica-login.fiscal-binance.com^
@@ -337,6 +337,7 @@
 ||sahibinden-get.x-mobil-islem-guvenceli.com^
 ||sahibinden-getilan.tr-web-islemler-tr-getalisveris.online^
 ||sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online^
+||sahibinden-getilan.webtr-islemler-tr-getalisveris.online^
 ||sahibinden-ilan.ileservishzmetleri.sbs^
 ||sahibinden-mobil.xyz^
 ||sahibinden-online-sozlesme.sartlarimiz.sbs^
@@ -398,6 +399,7 @@
 ||test.qnb-update-cards.com^
 ||tr-binancelogin.net^
 ||tracker-trendyol.live^
+||trendyol-match.timucin.poke.site^
 ||trendyol.13brave.online^
 ||trendyol.alisveris-sepet-guvende-15.sbs^
 ||trendyol.alisveris-sepet-guvende-20.sbs^
@@ -623,6 +625,7 @@
 ||www.sahibinden-get.mobilservisler-8.sbs^
 ||www.sahibinden-getilan.tr-web-islemler-tr-getalisveris.online^
 ||www.sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online^
+||www.sahibinden-getilan.webtr-islemler-tr-getalisveris.online^
 ||www.sahibinden.mobil-odemesepeti822.com^
 ||www.sahibinden.mobilsepetin-tr.online^
 ||www.secure-web3-binance.com^
