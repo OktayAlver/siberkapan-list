@@ -5,13 +5,13 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-08T01:55:49Z
+# Last modified: 2026-12-08T18:13:57Z
 # Expires: 6 hours
-# Number of entries: 692
+# Number of entries: 695
 #
 0.0.0.0 589329-login-binance.com
+0.0.0.0 akbank-bireyselli.ph
 0.0.0.0 akbank-odeme.online
-0.0.0.0 akbank-teslim.ph
 0.0.0.0 akbank-trkiye.top
 0.0.0.0 api-trendyol.patai.tech
 0.0.0.0 araba--paribu.live
@@ -49,6 +49,7 @@
 0.0.0.0 cekilis--binance.com
 0.0.0.0 cekilisbinance.com
 0.0.0.0 ciceksepeti.rabaty.site
+0.0.0.0 confirm-binance.com
 0.0.0.0 denizbank-frankfurt.de
 0.0.0.0 denizbank.bonusbasvur.cfd
 0.0.0.0 denizbank.turkiyecep.cfd
@@ -135,6 +136,7 @@
 0.0.0.0 ingbank.doc-share.online
 0.0.0.0 isbank.deepin.space
 0.0.0.0 kep-hepsiburada.com
+0.0.0.0 kurumsal-denizbank.com
 0.0.0.0 kurumsal-ziraatbank.com
 0.0.0.0 kurumsal-ziraatbankasi.com
 0.0.0.0 kuveytturk-api.nightwatch.live
@@ -596,6 +598,7 @@
 0.0.0.0 www.halkbank-ticari.kosgebkrediler.com
 0.0.0.0 www.hepsiburada.cyon.site
 0.0.0.0 www.internetbireysel-sube-acikdenizv2denizbank.com
+0.0.0.0 www.kurumsal-denizbank.com
 0.0.0.0 www.kurumsal-ziraatbank.com
 0.0.0.0 www.mhrs-art.fun
 0.0.0.0 www.mobilsube-akbank.xyz
