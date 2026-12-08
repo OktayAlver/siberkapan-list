@@ -5,16 +5,15 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-07T07:59:32Z
+# Last modified: 2026-12-08T01:55:49Z
 # Expires: 6 hours
-# Number of entries: 681
+# Number of entries: 692
 #
 0.0.0.0 589329-login-binance.com
-0.0.0.0 accounts.mica-login.fiscal-binance.com
 0.0.0.0 akbank-odeme.online
+0.0.0.0 akbank-teslim.ph
 0.0.0.0 akbank-trkiye.top
 0.0.0.0 api-trendyol.patai.tech
-0.0.0.0 api.mica-login.fiscal-binance.com
 0.0.0.0 araba--paribu.live
 0.0.0.0 araskargo.apps.tecof.site
 0.0.0.0 araskargo.sol.site
@@ -87,6 +86,7 @@
 0.0.0.0 garantidestekfinans.cloud
 0.0.0.0 garantikolaydestek.cloud
 0.0.0.0 geliridaresibaskanligi.org
+0.0.0.0 get-sahibindendestek.com
 0.0.0.0 getir.kibrisciceksepetim.com
 0.0.0.0 giris-garanti.com
 0.0.0.0 giris-ziraatmobile.com
@@ -109,6 +109,8 @@
 0.0.0.0 hepsiburada.guvenli-siparis-onay-15.sbs
 0.0.0.0 hepsiburada.guvenli-siparis-onay-20.sbs
 0.0.0.0 hepsiburada.guvenli-siparis-onay-25.sbs
+0.0.0.0 hepsiburada.guvenli-siparis-onay-30.sbs
+0.0.0.0 hepsiburada.guvenli-siparis-onay-35.sbs
 0.0.0.0 hepsiburada.islemlerin-sepet-10.sbs
 0.0.0.0 hepsiburada.islemlerin-sepet-15.sbs
 0.0.0.0 hepsiburada.islemlerin-sepet-25.sbs
@@ -288,7 +290,6 @@
 0.0.0.0 pazarama.siparislerkapimda.com
 0.0.0.0 pazaramakapinda.com
 0.0.0.0 pttkargo-app.btstaging.site
-0.0.0.0 qnb-trust.secure-documents.info
 0.0.0.0 qnb-trust.secure-documents.link
 0.0.0.0 qnbfinansiibank.ph
 0.0.0.0 s-sahibinden.xyz
@@ -308,6 +309,8 @@
 0.0.0.0 sahibinden-get.guvenli-siparis-onay-15.sbs
 0.0.0.0 sahibinden-get.guvenli-siparis-onay-20.sbs
 0.0.0.0 sahibinden-get.guvenli-siparis-onay-25.sbs
+0.0.0.0 sahibinden-get.guvenli-siparis-onay-30.sbs
+0.0.0.0 sahibinden-get.guvenli-siparis-onay-35.sbs
 0.0.0.0 sahibinden-get.hementeslimatlar.com
 0.0.0.0 sahibinden-get.hizlikargolama.com
 0.0.0.0 sahibinden-get.islemlerin-sepet-10.sbs
@@ -353,6 +356,7 @@
 0.0.0.0 sahibinden-sepet.sepetteonline.click
 0.0.0.0 sahibinden-sepet.sepetteonline.online
 0.0.0.0 sahibinden-sepet.sepetteonline.store
+0.0.0.0 sahibinden-sepetim.guvendesistemnet.shop
 0.0.0.0 sahibinden-sepetim.sepetimdeonline.shop
 0.0.0.0 sahibinden-siparis.guvendesepetim.online
 0.0.0.0 sahibinden-verification.cfd
@@ -382,7 +386,6 @@
 0.0.0.0 sahibindensigorta.click
 0.0.0.0 sahibindensigorta.quest
 0.0.0.0 secure-vault-binance.com
-0.0.0.0 secure-web3-binance.com
 0.0.0.0 secure.prix-garanti.com
 0.0.0.0 secure.vodafone-dsl-flat.de
 0.0.0.0 secure.vodafone-dsl-flatrate.de
@@ -418,6 +421,8 @@
 0.0.0.0 trendyol.guvenli-siparis-onay-15.sbs
 0.0.0.0 trendyol.guvenli-siparis-onay-20.sbs
 0.0.0.0 trendyol.guvenli-siparis-onay-25.sbs
+0.0.0.0 trendyol.guvenli-siparis-onay-30.sbs
+0.0.0.0 trendyol.guvenli-siparis-onay-35.sbs
 0.0.0.0 trendyol.guvenlihizmet.shop
 0.0.0.0 trendyol.hemen-al-islem.sbs
 0.0.0.0 trendyol.ilanservis-odemehizmetler.online
@@ -470,6 +475,8 @@
 0.0.0.0 turkcell.guvenli-siparis-onay-15.sbs
 0.0.0.0 turkcell.guvenli-siparis-onay-20.sbs
 0.0.0.0 turkcell.guvenli-siparis-onay-25.sbs
+0.0.0.0 turkcell.guvenli-siparis-onay-30.sbs
+0.0.0.0 turkcell.guvenli-siparis-onay-35.sbs
 0.0.0.0 turkcell.imperum.online
 0.0.0.0 turkcell.islemlerin-sepet-10.sbs
 0.0.0.0 turkcell.islemlerin-sepet-15.sbs
@@ -505,6 +512,8 @@
 0.0.0.0 turktelekom.guvenli-siparis-onay-15.sbs
 0.0.0.0 turktelekom.guvenli-siparis-onay-20.sbs
 0.0.0.0 turktelekom.guvenli-siparis-onay-25.sbs
+0.0.0.0 turktelekom.guvenli-siparis-onay-30.sbs
+0.0.0.0 turktelekom.guvenli-siparis-onay-35.sbs
 0.0.0.0 turktelekom.guvenlialimhizmetleriniz.online
 0.0.0.0 turktelekom.islemlerin-sepet-10.sbs
 0.0.0.0 turktelekom.islemlerin-sepet-15.sbs
@@ -549,6 +558,8 @@
 0.0.0.0 vodafone.guvenli-siparis-onay-15.sbs
 0.0.0.0 vodafone.guvenli-siparis-onay-20.sbs
 0.0.0.0 vodafone.guvenli-siparis-onay-25.sbs
+0.0.0.0 vodafone.guvenli-siparis-onay-30.sbs
+0.0.0.0 vodafone.guvenli-siparis-onay-35.sbs
 0.0.0.0 vodafone.hediyemo.com
 0.0.0.0 vodafone.islemlerin-sepet-10.sbs
 0.0.0.0 vodafone.islemlerin-sepet-15.sbs
@@ -628,7 +639,6 @@
 0.0.0.0 www.sahibinden-getilan.webtr-islemler-tr-getalisveris.online
 0.0.0.0 www.sahibinden.mobil-odemesepeti822.com
 0.0.0.0 www.sahibinden.mobilsepetin-tr.online
-0.0.0.0 www.secure-web3-binance.com
 0.0.0.0 www.seller-trendyol.shop
 0.0.0.0 www.sponsorlu-paribu.live
 0.0.0.0 www.trendyol.13brave.online
@@ -661,6 +671,8 @@
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-15.sbs
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-20.sbs
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-25.sbs
+0.0.0.0 yurtici-kargo.guvenli-siparis-onay-30.sbs
+0.0.0.0 yurtici-kargo.guvenli-siparis-onay-35.sbs
 0.0.0.0 yurtici-kargo.islemlerin-sepet-10.sbs
 0.0.0.0 yurtici-kargo.islemlerin-sepet-15.sbs
 0.0.0.0 yurtici-kargo.islemlerin-sepet-25.sbs
@@ -688,5 +700,4 @@
 0.0.0.0 ziraatbank-sy.org
 0.0.0.0 ziraatbankasi.digital
 0.0.0.0 ziraatbankasiai-de.live
-0.0.0.0 ziraatbankasiprojesi.click
 0.0.0.0 ziraatyatirimborsahesabi.pro

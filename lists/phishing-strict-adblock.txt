@@ -5,16 +5,15 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-07T07:59:32Z
+! Last modified: 2026-12-08T01:55:49Z
 ! Expires: 6 hours
-! Number of entries: 681
+! Number of entries: 692
 !
 ||589329-login-binance.com^
-||accounts.mica-login.fiscal-binance.com^
 ||akbank-odeme.online^
+||akbank-teslim.ph^
 ||akbank-trkiye.top^
 ||api-trendyol.patai.tech^
-||api.mica-login.fiscal-binance.com^
 ||araba--paribu.live^
 ||araskargo.apps.tecof.site^
 ||araskargo.sol.site^
@@ -87,6 +86,7 @@
 ||garantidestekfinans.cloud^
 ||garantikolaydestek.cloud^
 ||geliridaresibaskanligi.org^
+||get-sahibindendestek.com^
 ||getir.kibrisciceksepetim.com^
 ||giris-garanti.com^
 ||giris-ziraatmobile.com^
@@ -109,6 +109,8 @@
 ||hepsiburada.guvenli-siparis-onay-15.sbs^
 ||hepsiburada.guvenli-siparis-onay-20.sbs^
 ||hepsiburada.guvenli-siparis-onay-25.sbs^
+||hepsiburada.guvenli-siparis-onay-30.sbs^
+||hepsiburada.guvenli-siparis-onay-35.sbs^
 ||hepsiburada.islemlerin-sepet-10.sbs^
 ||hepsiburada.islemlerin-sepet-15.sbs^
 ||hepsiburada.islemlerin-sepet-25.sbs^
@@ -288,7 +290,6 @@
 ||pazarama.siparislerkapimda.com^
 ||pazaramakapinda.com^
 ||pttkargo-app.btstaging.site^
-||qnb-trust.secure-documents.info^
 ||qnb-trust.secure-documents.link^
 ||qnbfinansiibank.ph^
 ||s-sahibinden.xyz^
@@ -308,6 +309,8 @@
 ||sahibinden-get.guvenli-siparis-onay-15.sbs^
 ||sahibinden-get.guvenli-siparis-onay-20.sbs^
 ||sahibinden-get.guvenli-siparis-onay-25.sbs^
+||sahibinden-get.guvenli-siparis-onay-30.sbs^
+||sahibinden-get.guvenli-siparis-onay-35.sbs^
 ||sahibinden-get.hementeslimatlar.com^
 ||sahibinden-get.hizlikargolama.com^
 ||sahibinden-get.islemlerin-sepet-10.sbs^
@@ -353,6 +356,7 @@
 ||sahibinden-sepet.sepetteonline.click^
 ||sahibinden-sepet.sepetteonline.online^
 ||sahibinden-sepet.sepetteonline.store^
+||sahibinden-sepetim.guvendesistemnet.shop^
 ||sahibinden-sepetim.sepetimdeonline.shop^
 ||sahibinden-siparis.guvendesepetim.online^
 ||sahibinden-verification.cfd^
@@ -382,7 +386,6 @@
 ||sahibindensigorta.click^
 ||sahibindensigorta.quest^
 ||secure-vault-binance.com^
-||secure-web3-binance.com^
 ||secure.prix-garanti.com^
 ||secure.vodafone-dsl-flat.de^
 ||secure.vodafone-dsl-flatrate.de^
@@ -418,6 +421,8 @@
 ||trendyol.guvenli-siparis-onay-15.sbs^
 ||trendyol.guvenli-siparis-onay-20.sbs^
 ||trendyol.guvenli-siparis-onay-25.sbs^
+||trendyol.guvenli-siparis-onay-30.sbs^
+||trendyol.guvenli-siparis-onay-35.sbs^
 ||trendyol.guvenlihizmet.shop^
 ||trendyol.hemen-al-islem.sbs^
 ||trendyol.ilanservis-odemehizmetler.online^
@@ -470,6 +475,8 @@
 ||turkcell.guvenli-siparis-onay-15.sbs^
 ||turkcell.guvenli-siparis-onay-20.sbs^
 ||turkcell.guvenli-siparis-onay-25.sbs^
+||turkcell.guvenli-siparis-onay-30.sbs^
+||turkcell.guvenli-siparis-onay-35.sbs^
 ||turkcell.imperum.online^
 ||turkcell.islemlerin-sepet-10.sbs^
 ||turkcell.islemlerin-sepet-15.sbs^
@@ -505,6 +512,8 @@
 ||turktelekom.guvenli-siparis-onay-15.sbs^
 ||turktelekom.guvenli-siparis-onay-20.sbs^
 ||turktelekom.guvenli-siparis-onay-25.sbs^
+||turktelekom.guvenli-siparis-onay-30.sbs^
+||turktelekom.guvenli-siparis-onay-35.sbs^
 ||turktelekom.guvenlialimhizmetleriniz.online^
 ||turktelekom.islemlerin-sepet-10.sbs^
 ||turktelekom.islemlerin-sepet-15.sbs^
@@ -549,6 +558,8 @@
 ||vodafone.guvenli-siparis-onay-15.sbs^
 ||vodafone.guvenli-siparis-onay-20.sbs^
 ||vodafone.guvenli-siparis-onay-25.sbs^
+||vodafone.guvenli-siparis-onay-30.sbs^
+||vodafone.guvenli-siparis-onay-35.sbs^
 ||vodafone.hediyemo.com^
 ||vodafone.islemlerin-sepet-10.sbs^
 ||vodafone.islemlerin-sepet-15.sbs^
@@ -628,7 +639,6 @@
 ||www.sahibinden-getilan.webtr-islemler-tr-getalisveris.online^
 ||www.sahibinden.mobil-odemesepeti822.com^
 ||www.sahibinden.mobilsepetin-tr.online^
-||www.secure-web3-binance.com^
 ||www.seller-trendyol.shop^
 ||www.sponsorlu-paribu.live^
 ||www.trendyol.13brave.online^
@@ -661,6 +671,8 @@
 ||yurtici-kargo.guvenli-siparis-onay-15.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-20.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-25.sbs^
+||yurtici-kargo.guvenli-siparis-onay-30.sbs^
+||yurtici-kargo.guvenli-siparis-onay-35.sbs^
 ||yurtici-kargo.islemlerin-sepet-10.sbs^
 ||yurtici-kargo.islemlerin-sepet-15.sbs^
 ||yurtici-kargo.islemlerin-sepet-25.sbs^
@@ -688,5 +700,4 @@
 ||ziraatbank-sy.org^
 ||ziraatbankasi.digital^
 ||ziraatbankasiai-de.live^
-||ziraatbankasiprojesi.click^
 ||ziraatyatirimborsahesabi.pro^
