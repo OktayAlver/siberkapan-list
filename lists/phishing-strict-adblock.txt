@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-09T03:45:08Z
+! Last modified: 2026-12-09T20:47:32Z
 ! Expires: 6 hours
-! Number of entries: 687
+! Number of entries: 686
 !
 ||589329-login-binance.com^
 ||akbank-odeme.online^
@@ -44,6 +44,7 @@
 ||btcturk-cekilisi.com^
 ||btcturk.mixapi.store^
 ||btcturkcekilisi.co^
+||btparibu-girisnoktasi.site^
 ||c.btcturk-cekilis.co^
 ||cekilis--binance.com^
 ||cekilisbinance.com^
@@ -53,7 +54,6 @@
 ||denizbank.bonusbasvur.cfd^
 ||denizbank.turkiyecep.cfd^
 ||destek-binance.com^
-||edevlet-ai.com^
 ||edevlet-hesap.com^
 ||edevlet-system.live^
 ||edevletplatformu.sbs^
@@ -103,10 +103,11 @@
 ||hepsiburada.alisverisepetler-10.sbs^
 ||hepsiburada.apps.tecof.site^
 ||hepsiburada.cyon.site^
+||hepsiburada.dk-zamowienie920745.top^
 ||hepsiburada.e-hizmetler-35.sbs^
 ||hepsiburada.e-hizmetler-40.sbs^
+||hepsiburada.getbonus.shop^
 ||hepsiburada.guvenli-siparis-onay-15.sbs^
-||hepsiburada.guvenli-siparis-onay-20.sbs^
 ||hepsiburada.guvenli-siparis-onay-25.sbs^
 ||hepsiburada.guvenli-siparis-onay-30.sbs^
 ||hepsiburada.guvenli-siparis-onay-35.sbs^
@@ -123,6 +124,8 @@
 ||hepsiburada.islemsepetler-15.sbs^
 ||hepsiburada.islemsepetler-20.sbs^
 ||hepsiburada.jetilanservisim.online^
+||hepsiburada.pl11118.top^
+||hepsiburada.pl32285.top^
 ||hepsiburada.servisepetin-15.sbs^
 ||hepsiburada.servisinguvenli-15.sbs^
 ||hepsiburada.servisinguvenli-67.sbs^
@@ -276,7 +279,6 @@
 ||pazarama.hizlialisverislerim.com^
 ||pazarama.hizlikargolama.com^
 ||pazarama.hizlisiparishizmeti.com^
-||pazarama.ilekargotakibim.com^
 ||pazarama.jetsiparislerim.com^
 ||pazarama.kargoguvende.com^
 ||pazarama.kargohizi.com^
@@ -306,7 +308,6 @@
 ||sahibinden-get.e-hizmetler-35.sbs^
 ||sahibinden-get.e-hizmetler-40.sbs^
 ||sahibinden-get.guvenli-siparis-onay-15.sbs^
-||sahibinden-get.guvenli-siparis-onay-20.sbs^
 ||sahibinden-get.guvenli-siparis-onay-25.sbs^
 ||sahibinden-get.guvenli-siparis-onay-30.sbs^
 ||sahibinden-get.guvenli-siparis-onay-35.sbs^
@@ -363,7 +364,6 @@
 ||sahibinden.get-guvenliodeme.online^
 ||sahibinden.guvendealimlarimiz.com^
 ||sahibinden.guvenli-odemeler.online^
-||sahibinden.guvenliodeme-get.online^
 ||sahibinden.guvenliodemeget.online^
 ||sahibinden.hemen-al-islem.sbs^
 ||sahibinden.ileservishizmetleri.com^
@@ -412,12 +412,13 @@
 ||trendyol.alisverisepetler-10.sbs^
 ||trendyol.apps.tecof.site^
 ||trendyol.bilgi.sbs^
+||trendyol.dk-zamowienie920745.top^
 ||trendyol.e-hizmetler-35.sbs^
 ||trendyol.e-hizmetler-40.sbs^
+||trendyol.getbonus.shop^
 ||trendyol.guvendealisveris.shop^
 ||trendyol.guvendesiparis.online^
 ||trendyol.guvenli-siparis-onay-15.sbs^
-||trendyol.guvenli-siparis-onay-20.sbs^
 ||trendyol.guvenli-siparis-onay-25.sbs^
 ||trendyol.guvenli-siparis-onay-30.sbs^
 ||trendyol.guvenli-siparis-onay-35.sbs^
@@ -444,6 +445,8 @@
 ||trendyol.ladyistanbul.shop^
 ||trendyol.onlinealisveris.live^
 ||trendyol.patai.tech^
+||trendyol.pl11118.top^
+||trendyol.pl32285.top^
 ||trendyol.servisepetin-15.sbs^
 ||trendyol.servisepetin-20.sbs^
 ||trendyol.servisinguvenli-15.sbs^
@@ -470,7 +473,6 @@
 ||turkcell.e-hizmetler-35.sbs^
 ||turkcell.e-hizmetler-40.sbs^
 ||turkcell.guvenli-siparis-onay-15.sbs^
-||turkcell.guvenli-siparis-onay-20.sbs^
 ||turkcell.guvenli-siparis-onay-25.sbs^
 ||turkcell.guvenli-siparis-onay-30.sbs^
 ||turkcell.guvenli-siparis-onay-35.sbs^
@@ -506,7 +508,6 @@
 ||turktelekom.e-hizmetler-35.sbs^
 ||turktelekom.e-hizmetler-40.sbs^
 ||turktelekom.guvenli-siparis-onay-15.sbs^
-||turktelekom.guvenli-siparis-onay-20.sbs^
 ||turktelekom.guvenli-siparis-onay-25.sbs^
 ||turktelekom.guvenli-siparis-onay-30.sbs^
 ||turktelekom.guvenli-siparis-onay-35.sbs^
@@ -551,7 +552,6 @@
 ||vodafone.alisverisepet-islem-10.sbs^
 ||vodafone.alisverisepetler-10.sbs^
 ||vodafone.guvenli-siparis-onay-15.sbs^
-||vodafone.guvenli-siparis-onay-20.sbs^
 ||vodafone.guvenli-siparis-onay-25.sbs^
 ||vodafone.guvenli-siparis-onay-30.sbs^
 ||vodafone.guvenli-siparis-onay-35.sbs^
@@ -664,7 +664,6 @@
 ||yurtici-kargo.e-hizmetler-35.sbs^
 ||yurtici-kargo.e-hizmetler-40.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-15.sbs^
-||yurtici-kargo.guvenli-siparis-onay-20.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-25.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-30.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-35.sbs^
