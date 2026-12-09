@@ -5,12 +5,11 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-08T18:13:57Z
+! Last modified: 2026-12-09T03:45:08Z
 ! Expires: 6 hours
-! Number of entries: 695
+! Number of entries: 687
 !
 ||589329-login-binance.com^
-||akbank-bireyselli.ph^
 ||akbank-odeme.online^
 ||akbank-trkiye.top^
 ||api-trendyol.patai.tech^
@@ -106,12 +105,12 @@
 ||hepsiburada.cyon.site^
 ||hepsiburada.e-hizmetler-35.sbs^
 ||hepsiburada.e-hizmetler-40.sbs^
-||hepsiburada.guvenli-siparis-onay-10.sbs^
 ||hepsiburada.guvenli-siparis-onay-15.sbs^
 ||hepsiburada.guvenli-siparis-onay-20.sbs^
 ||hepsiburada.guvenli-siparis-onay-25.sbs^
 ||hepsiburada.guvenli-siparis-onay-30.sbs^
 ||hepsiburada.guvenli-siparis-onay-35.sbs^
+||hepsiburada.islem-ticaret-sepet-45.sbs^
 ||hepsiburada.islemlerin-sepet-10.sbs^
 ||hepsiburada.islemlerin-sepet-15.sbs^
 ||hepsiburada.islemlerin-sepet-25.sbs^
@@ -124,7 +123,6 @@
 ||hepsiburada.islemsepetler-15.sbs^
 ||hepsiburada.islemsepetler-20.sbs^
 ||hepsiburada.jetilanservisim.online^
-||hepsiburada.servisepetin-10.sbs^
 ||hepsiburada.servisepetin-15.sbs^
 ||hepsiburada.servisinguvenli-15.sbs^
 ||hepsiburada.servisinguvenli-67.sbs^
@@ -135,6 +133,8 @@
 ||hizli-garanti-kredi.cloud^
 ||ingbank.doc-share.online^
 ||isbank.deepin.space^
+||isbankas.club^
+||isbankas.top^
 ||kep-hepsiburada.com^
 ||kurumsal-denizbank.com^
 ||kurumsal-ziraatbank.com^
@@ -176,7 +176,6 @@
 ||paribu--araba.live^
 ||paribu--cekilis.live^
 ||paribu-ai.live^
-||paribu-app.digital^
 ||paribu-araba-cekilis.live^
 ||paribu-araba-cekilis.online^
 ||paribu-araba-cekilisi.live^
@@ -292,7 +291,6 @@
 ||pazarama.siparislerkapimda.com^
 ||pazaramakapinda.com^
 ||pttkargo-app.btstaging.site^
-||qnb-trust.secure-documents.link^
 ||qnbfinansiibank.ph^
 ||s-sahibinden.xyz^
 ||sa-trendyol.shop^
@@ -307,7 +305,6 @@
 ||sahibinden-get.bireyselonlineservisler.com^
 ||sahibinden-get.e-hizmetler-35.sbs^
 ||sahibinden-get.e-hizmetler-40.sbs^
-||sahibinden-get.guvenli-siparis-onay-10.sbs^
 ||sahibinden-get.guvenli-siparis-onay-15.sbs^
 ||sahibinden-get.guvenli-siparis-onay-20.sbs^
 ||sahibinden-get.guvenli-siparis-onay-25.sbs^
@@ -315,6 +312,7 @@
 ||sahibinden-get.guvenli-siparis-onay-35.sbs^
 ||sahibinden-get.hementeslimatlar.com^
 ||sahibinden-get.hizlikargolama.com^
+||sahibinden-get.islem-ticaret-sepet-45.sbs^
 ||sahibinden-get.islemlerin-sepet-10.sbs^
 ||sahibinden-get.islemlerin-sepet-15.sbs^
 ||sahibinden-get.islemlerin-sepet-25.sbs^
@@ -329,7 +327,6 @@
 ||sahibinden-get.islemsepetler-20.sbs^
 ||sahibinden-get.islemsepetler-25.sbs^
 ||sahibinden-get.mobilservisler-8.sbs^
-||sahibinden-get.servisepetin-10.sbs^
 ||sahibinden-get.servisepetin-15.sbs^
 ||sahibinden-get.servisepetin-20.sbs^
 ||sahibinden-get.servisinguvenli-15.sbs^
@@ -419,7 +416,6 @@
 ||trendyol.e-hizmetler-40.sbs^
 ||trendyol.guvendealisveris.shop^
 ||trendyol.guvendesiparis.online^
-||trendyol.guvenli-siparis-onay-10.sbs^
 ||trendyol.guvenli-siparis-onay-15.sbs^
 ||trendyol.guvenli-siparis-onay-20.sbs^
 ||trendyol.guvenli-siparis-onay-25.sbs^
@@ -430,6 +426,7 @@
 ||trendyol.ilanservis-odemehizmetler.online^
 ||trendyol.ileservishzmetleri.sbs^
 ||trendyol.ishhar.site^
+||trendyol.islem-ticaret-sepet-45.sbs^
 ||trendyol.islemlerin-sepet-10.sbs^
 ||trendyol.islemlerin-sepet-15.sbs^
 ||trendyol.islemlerin-sepet-25.sbs^
@@ -447,7 +444,6 @@
 ||trendyol.ladyistanbul.shop^
 ||trendyol.onlinealisveris.live^
 ||trendyol.patai.tech^
-||trendyol.servisepetin-10.sbs^
 ||trendyol.servisepetin-15.sbs^
 ||trendyol.servisepetin-20.sbs^
 ||trendyol.servisinguvenli-15.sbs^
@@ -473,13 +469,13 @@
 ||turkcell.alisverisepetler-10.sbs^
 ||turkcell.e-hizmetler-35.sbs^
 ||turkcell.e-hizmetler-40.sbs^
-||turkcell.guvenli-siparis-onay-10.sbs^
 ||turkcell.guvenli-siparis-onay-15.sbs^
 ||turkcell.guvenli-siparis-onay-20.sbs^
 ||turkcell.guvenli-siparis-onay-25.sbs^
 ||turkcell.guvenli-siparis-onay-30.sbs^
 ||turkcell.guvenli-siparis-onay-35.sbs^
 ||turkcell.imperum.online^
+||turkcell.islem-ticaret-sepet-45.sbs^
 ||turkcell.islemlerin-sepet-10.sbs^
 ||turkcell.islemlerin-sepet-15.sbs^
 ||turkcell.islemlerin-sepet-25.sbs^
@@ -493,7 +489,6 @@
 ||turkcell.islemsepetler-15.sbs^
 ||turkcell.islemsepetler-20.sbs^
 ||turkcell.islemsepetler-25.sbs^
-||turkcell.servisepetin-10.sbs^
 ||turkcell.servisepetin-15.sbs^
 ||turkcell.servisepetin-20.sbs^
 ||turkcell.servisinguvenli-15.sbs^
@@ -510,13 +505,13 @@
 ||turktelekom.alisverisepet-islem-10.sbs^
 ||turktelekom.e-hizmetler-35.sbs^
 ||turktelekom.e-hizmetler-40.sbs^
-||turktelekom.guvenli-siparis-onay-10.sbs^
 ||turktelekom.guvenli-siparis-onay-15.sbs^
 ||turktelekom.guvenli-siparis-onay-20.sbs^
 ||turktelekom.guvenli-siparis-onay-25.sbs^
 ||turktelekom.guvenli-siparis-onay-30.sbs^
 ||turktelekom.guvenli-siparis-onay-35.sbs^
 ||turktelekom.guvenlialimhizmetleriniz.online^
+||turktelekom.islem-ticaret-sepet-45.sbs^
 ||turktelekom.islemlerin-sepet-10.sbs^
 ||turktelekom.islemlerin-sepet-15.sbs^
 ||turktelekom.islemlerin-sepet-25.sbs^
@@ -532,7 +527,6 @@
 ||turktelekom.islemsepetler-25.sbs^
 ||turktelekom.jetilanservisim.online^
 ||turktelekom.montajdestek.com^
-||turktelekom.servisepetin-10.sbs^
 ||turktelekom.servisepetin-15.sbs^
 ||turktelekom.servisepetin-20.sbs^
 ||turktelekom.servisinguvenli-15.sbs^
@@ -556,13 +550,13 @@
 ||vodafone.alisveris-sepetinde-10.sbs^
 ||vodafone.alisverisepet-islem-10.sbs^
 ||vodafone.alisverisepetler-10.sbs^
-||vodafone.guvenli-siparis-onay-10.sbs^
 ||vodafone.guvenli-siparis-onay-15.sbs^
 ||vodafone.guvenli-siparis-onay-20.sbs^
 ||vodafone.guvenli-siparis-onay-25.sbs^
 ||vodafone.guvenli-siparis-onay-30.sbs^
 ||vodafone.guvenli-siparis-onay-35.sbs^
 ||vodafone.hediyemo.com^
+||vodafone.islem-ticaret-sepet-45.sbs^
 ||vodafone.islemlerin-sepet-10.sbs^
 ||vodafone.islemlerin-sepet-15.sbs^
 ||vodafone.islemlerin-sepet-25.sbs^
@@ -576,7 +570,6 @@
 ||vodafone.islemsepetler-15.sbs^
 ||vodafone.islemsepetler-20.sbs^
 ||vodafone.islemsepetler-25.sbs^
-||vodafone.servisepetin-10.sbs^
 ||vodafone.servisepetin-20.sbs^
 ||vodafone.servisinguvenli-15.sbs^
 ||vodafone.servisinguvenli-67.sbs^
@@ -670,12 +663,12 @@
 ||yurtici-kargo.alisverisepetler-10.sbs^
 ||yurtici-kargo.e-hizmetler-35.sbs^
 ||yurtici-kargo.e-hizmetler-40.sbs^
-||yurtici-kargo.guvenli-siparis-onay-10.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-15.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-20.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-25.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-30.sbs^
 ||yurtici-kargo.guvenli-siparis-onay-35.sbs^
+||yurtici-kargo.islem-ticaret-sepet-45.sbs^
 ||yurtici-kargo.islemlerin-sepet-10.sbs^
 ||yurtici-kargo.islemlerin-sepet-15.sbs^
 ||yurtici-kargo.islemlerin-sepet-25.sbs^
@@ -687,7 +680,6 @@
 ||yurtici-kargo.islemlerinmobil-17.sbs^
 ||yurtici-kargo.islemsepetler-15.sbs^
 ||yurtici-kargo.islemsepetler-25.sbs^
-||yurtici-kargo.servisepetin-10.sbs^
 ||yurtici-kargo.servisepetin-15.sbs^
 ||yurtici-kargo.servisepetin-20.sbs^
 ||yurtici-kargo.servisinguvenli-15.sbs^

@@ -5,12 +5,11 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-08T18:13:57Z
+# Last modified: 2026-12-09T03:45:08Z
 # Expires: 6 hours
-# Number of entries: 695
+# Number of entries: 687
 #
 0.0.0.0 589329-login-binance.com
-0.0.0.0 akbank-bireyselli.ph
 0.0.0.0 akbank-odeme.online
 0.0.0.0 akbank-trkiye.top
 0.0.0.0 api-trendyol.patai.tech
@@ -106,12 +105,12 @@
 0.0.0.0 hepsiburada.cyon.site
 0.0.0.0 hepsiburada.e-hizmetler-35.sbs
 0.0.0.0 hepsiburada.e-hizmetler-40.sbs
-0.0.0.0 hepsiburada.guvenli-siparis-onay-10.sbs
 0.0.0.0 hepsiburada.guvenli-siparis-onay-15.sbs
 0.0.0.0 hepsiburada.guvenli-siparis-onay-20.sbs
 0.0.0.0 hepsiburada.guvenli-siparis-onay-25.sbs
 0.0.0.0 hepsiburada.guvenli-siparis-onay-30.sbs
 0.0.0.0 hepsiburada.guvenli-siparis-onay-35.sbs
+0.0.0.0 hepsiburada.islem-ticaret-sepet-45.sbs
 0.0.0.0 hepsiburada.islemlerin-sepet-10.sbs
 0.0.0.0 hepsiburada.islemlerin-sepet-15.sbs
 0.0.0.0 hepsiburada.islemlerin-sepet-25.sbs
@@ -124,7 +123,6 @@
 0.0.0.0 hepsiburada.islemsepetler-15.sbs
 0.0.0.0 hepsiburada.islemsepetler-20.sbs
 0.0.0.0 hepsiburada.jetilanservisim.online
-0.0.0.0 hepsiburada.servisepetin-10.sbs
 0.0.0.0 hepsiburada.servisepetin-15.sbs
 0.0.0.0 hepsiburada.servisinguvenli-15.sbs
 0.0.0.0 hepsiburada.servisinguvenli-67.sbs
@@ -135,6 +133,8 @@
 0.0.0.0 hizli-garanti-kredi.cloud
 0.0.0.0 ingbank.doc-share.online
 0.0.0.0 isbank.deepin.space
+0.0.0.0 isbankas.club
+0.0.0.0 isbankas.top
 0.0.0.0 kep-hepsiburada.com
 0.0.0.0 kurumsal-denizbank.com
 0.0.0.0 kurumsal-ziraatbank.com
@@ -176,7 +176,6 @@
 0.0.0.0 paribu--araba.live
 0.0.0.0 paribu--cekilis.live
 0.0.0.0 paribu-ai.live
-0.0.0.0 paribu-app.digital
 0.0.0.0 paribu-araba-cekilis.live
 0.0.0.0 paribu-araba-cekilis.online
 0.0.0.0 paribu-araba-cekilisi.live
@@ -292,7 +291,6 @@
 0.0.0.0 pazarama.siparislerkapimda.com
 0.0.0.0 pazaramakapinda.com
 0.0.0.0 pttkargo-app.btstaging.site
-0.0.0.0 qnb-trust.secure-documents.link
 0.0.0.0 qnbfinansiibank.ph
 0.0.0.0 s-sahibinden.xyz
 0.0.0.0 sa-trendyol.shop
@@ -307,7 +305,6 @@
 0.0.0.0 sahibinden-get.bireyselonlineservisler.com
 0.0.0.0 sahibinden-get.e-hizmetler-35.sbs
 0.0.0.0 sahibinden-get.e-hizmetler-40.sbs
-0.0.0.0 sahibinden-get.guvenli-siparis-onay-10.sbs
 0.0.0.0 sahibinden-get.guvenli-siparis-onay-15.sbs
 0.0.0.0 sahibinden-get.guvenli-siparis-onay-20.sbs
 0.0.0.0 sahibinden-get.guvenli-siparis-onay-25.sbs
@@ -315,6 +312,7 @@
 0.0.0.0 sahibinden-get.guvenli-siparis-onay-35.sbs
 0.0.0.0 sahibinden-get.hementeslimatlar.com
 0.0.0.0 sahibinden-get.hizlikargolama.com
+0.0.0.0 sahibinden-get.islem-ticaret-sepet-45.sbs
 0.0.0.0 sahibinden-get.islemlerin-sepet-10.sbs
 0.0.0.0 sahibinden-get.islemlerin-sepet-15.sbs
 0.0.0.0 sahibinden-get.islemlerin-sepet-25.sbs
@@ -329,7 +327,6 @@
 0.0.0.0 sahibinden-get.islemsepetler-20.sbs
 0.0.0.0 sahibinden-get.islemsepetler-25.sbs
 0.0.0.0 sahibinden-get.mobilservisler-8.sbs
-0.0.0.0 sahibinden-get.servisepetin-10.sbs
 0.0.0.0 sahibinden-get.servisepetin-15.sbs
 0.0.0.0 sahibinden-get.servisepetin-20.sbs
 0.0.0.0 sahibinden-get.servisinguvenli-15.sbs
@@ -419,7 +416,6 @@
 0.0.0.0 trendyol.e-hizmetler-40.sbs
 0.0.0.0 trendyol.guvendealisveris.shop
 0.0.0.0 trendyol.guvendesiparis.online
-0.0.0.0 trendyol.guvenli-siparis-onay-10.sbs
 0.0.0.0 trendyol.guvenli-siparis-onay-15.sbs
 0.0.0.0 trendyol.guvenli-siparis-onay-20.sbs
 0.0.0.0 trendyol.guvenli-siparis-onay-25.sbs
@@ -430,6 +426,7 @@
 0.0.0.0 trendyol.ilanservis-odemehizmetler.online
 0.0.0.0 trendyol.ileservishzmetleri.sbs
 0.0.0.0 trendyol.ishhar.site
+0.0.0.0 trendyol.islem-ticaret-sepet-45.sbs
 0.0.0.0 trendyol.islemlerin-sepet-10.sbs
 0.0.0.0 trendyol.islemlerin-sepet-15.sbs
 0.0.0.0 trendyol.islemlerin-sepet-25.sbs
@@ -447,7 +444,6 @@
 0.0.0.0 trendyol.ladyistanbul.shop
 0.0.0.0 trendyol.onlinealisveris.live
 0.0.0.0 trendyol.patai.tech
-0.0.0.0 trendyol.servisepetin-10.sbs
 0.0.0.0 trendyol.servisepetin-15.sbs
 0.0.0.0 trendyol.servisepetin-20.sbs
 0.0.0.0 trendyol.servisinguvenli-15.sbs
@@ -473,13 +469,13 @@
 0.0.0.0 turkcell.alisverisepetler-10.sbs
 0.0.0.0 turkcell.e-hizmetler-35.sbs
 0.0.0.0 turkcell.e-hizmetler-40.sbs
-0.0.0.0 turkcell.guvenli-siparis-onay-10.sbs
 0.0.0.0 turkcell.guvenli-siparis-onay-15.sbs
 0.0.0.0 turkcell.guvenli-siparis-onay-20.sbs
 0.0.0.0 turkcell.guvenli-siparis-onay-25.sbs
 0.0.0.0 turkcell.guvenli-siparis-onay-30.sbs
 0.0.0.0 turkcell.guvenli-siparis-onay-35.sbs
 0.0.0.0 turkcell.imperum.online
+0.0.0.0 turkcell.islem-ticaret-sepet-45.sbs
 0.0.0.0 turkcell.islemlerin-sepet-10.sbs
 0.0.0.0 turkcell.islemlerin-sepet-15.sbs
 0.0.0.0 turkcell.islemlerin-sepet-25.sbs
@@ -493,7 +489,6 @@
 0.0.0.0 turkcell.islemsepetler-15.sbs
 0.0.0.0 turkcell.islemsepetler-20.sbs
 0.0.0.0 turkcell.islemsepetler-25.sbs
-0.0.0.0 turkcell.servisepetin-10.sbs
 0.0.0.0 turkcell.servisepetin-15.sbs
 0.0.0.0 turkcell.servisepetin-20.sbs
 0.0.0.0 turkcell.servisinguvenli-15.sbs
@@ -510,13 +505,13 @@
 0.0.0.0 turktelekom.alisverisepet-islem-10.sbs
 0.0.0.0 turktelekom.e-hizmetler-35.sbs
 0.0.0.0 turktelekom.e-hizmetler-40.sbs
-0.0.0.0 turktelekom.guvenli-siparis-onay-10.sbs
 0.0.0.0 turktelekom.guvenli-siparis-onay-15.sbs
 0.0.0.0 turktelekom.guvenli-siparis-onay-20.sbs
 0.0.0.0 turktelekom.guvenli-siparis-onay-25.sbs
 0.0.0.0 turktelekom.guvenli-siparis-onay-30.sbs
 0.0.0.0 turktelekom.guvenli-siparis-onay-35.sbs
 0.0.0.0 turktelekom.guvenlialimhizmetleriniz.online
+0.0.0.0 turktelekom.islem-ticaret-sepet-45.sbs
 0.0.0.0 turktelekom.islemlerin-sepet-10.sbs
 0.0.0.0 turktelekom.islemlerin-sepet-15.sbs
 0.0.0.0 turktelekom.islemlerin-sepet-25.sbs
@@ -532,7 +527,6 @@
 0.0.0.0 turktelekom.islemsepetler-25.sbs
 0.0.0.0 turktelekom.jetilanservisim.online
 0.0.0.0 turktelekom.montajdestek.com
-0.0.0.0 turktelekom.servisepetin-10.sbs
 0.0.0.0 turktelekom.servisepetin-15.sbs
 0.0.0.0 turktelekom.servisepetin-20.sbs
 0.0.0.0 turktelekom.servisinguvenli-15.sbs
@@ -556,13 +550,13 @@
 0.0.0.0 vodafone.alisveris-sepetinde-10.sbs
 0.0.0.0 vodafone.alisverisepet-islem-10.sbs
 0.0.0.0 vodafone.alisverisepetler-10.sbs
-0.0.0.0 vodafone.guvenli-siparis-onay-10.sbs
 0.0.0.0 vodafone.guvenli-siparis-onay-15.sbs
 0.0.0.0 vodafone.guvenli-siparis-onay-20.sbs
 0.0.0.0 vodafone.guvenli-siparis-onay-25.sbs
 0.0.0.0 vodafone.guvenli-siparis-onay-30.sbs
 0.0.0.0 vodafone.guvenli-siparis-onay-35.sbs
 0.0.0.0 vodafone.hediyemo.com
+0.0.0.0 vodafone.islem-ticaret-sepet-45.sbs
 0.0.0.0 vodafone.islemlerin-sepet-10.sbs
 0.0.0.0 vodafone.islemlerin-sepet-15.sbs
 0.0.0.0 vodafone.islemlerin-sepet-25.sbs
@@ -576,7 +570,6 @@
 0.0.0.0 vodafone.islemsepetler-15.sbs
 0.0.0.0 vodafone.islemsepetler-20.sbs
 0.0.0.0 vodafone.islemsepetler-25.sbs
-0.0.0.0 vodafone.servisepetin-10.sbs
 0.0.0.0 vodafone.servisepetin-20.sbs
 0.0.0.0 vodafone.servisinguvenli-15.sbs
 0.0.0.0 vodafone.servisinguvenli-67.sbs
@@ -670,12 +663,12 @@
 0.0.0.0 yurtici-kargo.alisverisepetler-10.sbs
 0.0.0.0 yurtici-kargo.e-hizmetler-35.sbs
 0.0.0.0 yurtici-kargo.e-hizmetler-40.sbs
-0.0.0.0 yurtici-kargo.guvenli-siparis-onay-10.sbs
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-15.sbs
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-20.sbs
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-25.sbs
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-30.sbs
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-35.sbs
+0.0.0.0 yurtici-kargo.islem-ticaret-sepet-45.sbs
 0.0.0.0 yurtici-kargo.islemlerin-sepet-10.sbs
 0.0.0.0 yurtici-kargo.islemlerin-sepet-15.sbs
 0.0.0.0 yurtici-kargo.islemlerin-sepet-25.sbs
@@ -687,7 +680,6 @@
 0.0.0.0 yurtici-kargo.islemlerinmobil-17.sbs
 0.0.0.0 yurtici-kargo.islemsepetler-15.sbs
 0.0.0.0 yurtici-kargo.islemsepetler-25.sbs
-0.0.0.0 yurtici-kargo.servisepetin-10.sbs
 0.0.0.0 yurtici-kargo.servisepetin-15.sbs
 0.0.0.0 yurtici-kargo.servisepetin-20.sbs
 0.0.0.0 yurtici-kargo.servisinguvenli-15.sbs
