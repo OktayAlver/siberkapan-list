@@ -5,10 +5,11 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-09T20:47:32Z
+# Last modified: 2026-12-10T14:23:02Z
 # Expires: 6 hours
-# Number of entries: 686
+# Number of entries: 702
 #
+0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 589329-login-binance.com
 0.0.0.0 akbank-odeme.online
 0.0.0.0 akbank-trkiye.top
@@ -39,6 +40,7 @@
 0.0.0.0 binance.wallet-login.com
 0.0.0.0 binancecekilisi.com
 0.0.0.0 binancetrcekilis.com
+0.0.0.0 bireyselgarantifirsatlari.ph
 0.0.0.0 bonus-binance.com
 0.0.0.0 btcturk-cekilis.co
 0.0.0.0 btcturk-cekilisi.com
@@ -46,6 +48,7 @@
 0.0.0.0 btcturkcekilisi.co
 0.0.0.0 btparibu-girisnoktasi.site
 0.0.0.0 c.btcturk-cekilis.co
+0.0.0.0 caller-mhrs.keceno.xyz
 0.0.0.0 cekilis--binance.com
 0.0.0.0 cekilisbinance.com
 0.0.0.0 ciceksepeti.rabaty.site
@@ -104,8 +107,10 @@
 0.0.0.0 hepsiburada.apps.tecof.site
 0.0.0.0 hepsiburada.cyon.site
 0.0.0.0 hepsiburada.dk-zamowienie920745.top
+0.0.0.0 hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.e-hizmetler-35.sbs
 0.0.0.0 hepsiburada.e-hizmetler-40.sbs
+0.0.0.0 hepsiburada.galaxus.pl32285.top
 0.0.0.0 hepsiburada.getbonus.shop
 0.0.0.0 hepsiburada.guvenli-siparis-onay-15.sbs
 0.0.0.0 hepsiburada.guvenli-siparis-onay-25.sbs
@@ -126,6 +131,7 @@
 0.0.0.0 hepsiburada.jetilanservisim.online
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.pl32285.top
+0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.servisepetin-15.sbs
 0.0.0.0 hepsiburada.servisinguvenli-15.sbs
 0.0.0.0 hepsiburada.servisinguvenli-67.sbs
@@ -137,7 +143,6 @@
 0.0.0.0 ingbank.doc-share.online
 0.0.0.0 isbank.deepin.space
 0.0.0.0 isbankas.club
-0.0.0.0 isbankas.top
 0.0.0.0 kep-hepsiburada.com
 0.0.0.0 kurumsal-denizbank.com
 0.0.0.0 kurumsal-ziraatbank.com
@@ -167,11 +172,13 @@
 0.0.0.0 mhrs-gecelrburas.sbs
 0.0.0.0 mhrs-onlinerndvu.sbs
 0.0.0.0 mhrs-yenidenoo.sbs
+0.0.0.0 mhrs.keceno.xyz
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
 0.0.0.0 online-garanti-kredi-basvuru.net
 0.0.0.0 onlinecont-garantibbva.com
 0.0.0.0 onlineuat.ziraatbank-sa.com
+0.0.0.0 panel-mhrs.keceno.xyz
 0.0.0.0 papara-bahis-siteleri.bond
 0.0.0.0 papara-game.space
 0.0.0.0 parabet-ziraat.website
@@ -413,8 +420,10 @@
 0.0.0.0 trendyol.apps.tecof.site
 0.0.0.0 trendyol.bilgi.sbs
 0.0.0.0 trendyol.dk-zamowienie920745.top
+0.0.0.0 trendyol.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 trendyol.e-hizmetler-35.sbs
 0.0.0.0 trendyol.e-hizmetler-40.sbs
+0.0.0.0 trendyol.galaxus.pl32285.top
 0.0.0.0 trendyol.getbonus.shop
 0.0.0.0 trendyol.guvendealisveris.shop
 0.0.0.0 trendyol.guvendesiparis.online
@@ -447,6 +456,7 @@
 0.0.0.0 trendyol.patai.tech
 0.0.0.0 trendyol.pl11118.top
 0.0.0.0 trendyol.pl32285.top
+0.0.0.0 trendyol.sephora.dk-zamowienie920745.top
 0.0.0.0 trendyol.servisepetin-15.sbs
 0.0.0.0 trendyol.servisepetin-20.sbs
 0.0.0.0 trendyol.servisinguvenli-15.sbs
@@ -590,6 +600,9 @@
 0.0.0.0 www.halkbank-intl.com
 0.0.0.0 www.halkbank-ticari.kosgebkrediler.com
 0.0.0.0 www.hepsiburada.cyon.site
+0.0.0.0 www.hepsiburada.dk-zamowienie920745.top
+0.0.0.0 www.hepsiburada.pl11118.top
+0.0.0.0 www.hepsiburada.pl32285.top
 0.0.0.0 www.internetbireysel-sube-acikdenizv2denizbank.com
 0.0.0.0 www.kurumsal-denizbank.com
 0.0.0.0 www.kurumsal-ziraatbank.com
@@ -639,6 +652,9 @@
 0.0.0.0 www.sponsorlu-paribu.live
 0.0.0.0 www.trendyol.13brave.online
 0.0.0.0 www.trendyol.bilgi.sbs
+0.0.0.0 www.trendyol.dk-zamowienie920745.top
+0.0.0.0 www.trendyol.pl11118.top
+0.0.0.0 www.trendyol.pl32285.top
 0.0.0.0 www.trendyol.sitecin.rest
 0.0.0.0 www.trendyol.wefood.info
 0.0.0.0 www.turktelekom-basvuru.vip

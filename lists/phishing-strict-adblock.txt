@@ -5,10 +5,11 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-09T20:47:32Z
+! Last modified: 2026-12-10T14:23:02Z
 ! Expires: 6 hours
-! Number of entries: 686
+! Number of entries: 702
 !
+||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||589329-login-binance.com^
 ||akbank-odeme.online^
 ||akbank-trkiye.top^
@@ -39,6 +40,7 @@
 ||binance.wallet-login.com^
 ||binancecekilisi.com^
 ||binancetrcekilis.com^
+||bireyselgarantifirsatlari.ph^
 ||bonus-binance.com^
 ||btcturk-cekilis.co^
 ||btcturk-cekilisi.com^
@@ -46,6 +48,7 @@
 ||btcturkcekilisi.co^
 ||btparibu-girisnoktasi.site^
 ||c.btcturk-cekilis.co^
+||caller-mhrs.keceno.xyz^
 ||cekilis--binance.com^
 ||cekilisbinance.com^
 ||ciceksepeti.rabaty.site^
@@ -104,8 +107,10 @@
 ||hepsiburada.apps.tecof.site^
 ||hepsiburada.cyon.site^
 ||hepsiburada.dk-zamowienie920745.top^
+||hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||hepsiburada.e-hizmetler-35.sbs^
 ||hepsiburada.e-hizmetler-40.sbs^
+||hepsiburada.galaxus.pl32285.top^
 ||hepsiburada.getbonus.shop^
 ||hepsiburada.guvenli-siparis-onay-15.sbs^
 ||hepsiburada.guvenli-siparis-onay-25.sbs^
@@ -126,6 +131,7 @@
 ||hepsiburada.jetilanservisim.online^
 ||hepsiburada.pl11118.top^
 ||hepsiburada.pl32285.top^
+||hepsiburada.sephora.dk-zamowienie920745.top^
 ||hepsiburada.servisepetin-15.sbs^
 ||hepsiburada.servisinguvenli-15.sbs^
 ||hepsiburada.servisinguvenli-67.sbs^
@@ -137,7 +143,6 @@
 ||ingbank.doc-share.online^
 ||isbank.deepin.space^
 ||isbankas.club^
-||isbankas.top^
 ||kep-hepsiburada.com^
 ||kurumsal-denizbank.com^
 ||kurumsal-ziraatbank.com^
@@ -167,11 +172,13 @@
 ||mhrs-gecelrburas.sbs^
 ||mhrs-onlinerndvu.sbs^
 ||mhrs-yenidenoo.sbs^
+||mhrs.keceno.xyz^
 ||mobilpapara.app^
 ||mta-sts.halkbank-intl.com^
 ||online-garanti-kredi-basvuru.net^
 ||onlinecont-garantibbva.com^
 ||onlineuat.ziraatbank-sa.com^
+||panel-mhrs.keceno.xyz^
 ||papara-bahis-siteleri.bond^
 ||papara-game.space^
 ||parabet-ziraat.website^
@@ -413,8 +420,10 @@
 ||trendyol.apps.tecof.site^
 ||trendyol.bilgi.sbs^
 ||trendyol.dk-zamowienie920745.top^
+||trendyol.douglasitaly.dk-zamowienie920745.top^
 ||trendyol.e-hizmetler-35.sbs^
 ||trendyol.e-hizmetler-40.sbs^
+||trendyol.galaxus.pl32285.top^
 ||trendyol.getbonus.shop^
 ||trendyol.guvendealisveris.shop^
 ||trendyol.guvendesiparis.online^
@@ -447,6 +456,7 @@
 ||trendyol.patai.tech^
 ||trendyol.pl11118.top^
 ||trendyol.pl32285.top^
+||trendyol.sephora.dk-zamowienie920745.top^
 ||trendyol.servisepetin-15.sbs^
 ||trendyol.servisepetin-20.sbs^
 ||trendyol.servisinguvenli-15.sbs^
@@ -590,6 +600,9 @@
 ||www.halkbank-intl.com^
 ||www.halkbank-ticari.kosgebkrediler.com^
 ||www.hepsiburada.cyon.site^
+||www.hepsiburada.dk-zamowienie920745.top^
+||www.hepsiburada.pl11118.top^
+||www.hepsiburada.pl32285.top^
 ||www.internetbireysel-sube-acikdenizv2denizbank.com^
 ||www.kurumsal-denizbank.com^
 ||www.kurumsal-ziraatbank.com^
@@ -639,6 +652,9 @@
 ||www.sponsorlu-paribu.live^
 ||www.trendyol.13brave.online^
 ||www.trendyol.bilgi.sbs^
+||www.trendyol.dk-zamowienie920745.top^
+||www.trendyol.pl11118.top^
+||www.trendyol.pl32285.top^
 ||www.trendyol.sitecin.rest^
 ||www.trendyol.wefood.info^
 ||www.turktelekom-basvuru.vip^
