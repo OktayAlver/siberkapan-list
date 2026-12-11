@@ -5,11 +5,15 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-10T14:23:02Z
+! Last modified: 2026-12-11T09:11:19Z
 ! Expires: 6 hours
-! Number of entries: 702
+! Number of entries: 706
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
+||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
+||210hepsiburada.douglasitaly.dk-zamowienie920745.top^
+||3210hepsiburada.douglasitaly.dk-zamowienie920745.top^
+||43210hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||589329-login-binance.com^
 ||akbank-odeme.online^
 ||akbank-trkiye.top^
@@ -63,6 +67,7 @@
 ||emniyet.playsuperseed.online^
 ||en.garantibbva4all.ro^
 ||fatura.vodafone-topangebote.com^
+||gaf.btcturk-cekilis.co^
 ||garanti-borc-cozumu.cloud^
 ||garanti-finans-basvuru.cloud^
 ||garanti-finansal-destek.cloud^
@@ -93,7 +98,6 @@
 ||getir.kibrisciceksepetim.com^
 ||giris-garanti.com^
 ||giris-ziraatmobile.com^
-||guvenlik-binance.com^
 ||halkbank-fqsvla.rest^
 ||halkbank-intl.com^
 ||halkbank-ticari.kosgebkrediler.com^
