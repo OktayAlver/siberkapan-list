@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-12T05:49:29Z
+# Last modified: 2026-12-12T22:01:35Z
 # Expires: 6 hours
-# Number of entries: 735
+# Number of entries: 738
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -139,6 +139,7 @@ hepsiburada.islemlerinmobil-17.sbs
 hepsiburada.islemsepetler-15.sbs
 hepsiburada.islemsepetler-20.sbs
 hepsiburada.jetilanservisim.online
+hepsiburada.kotsovolos.pl11118.top
 hepsiburada.mediaworld.dk-zamowienie920745.top
 hepsiburada.mediaworld.pl11118.top
 hepsiburada.pl11118.top
@@ -470,6 +471,7 @@ trendyol.islemsepetler-15.sbs
 trendyol.islemsepetler-20.sbs
 trendyol.islemsepetler-25.sbs
 trendyol.kargo-takip.site
+trendyol.kotsovolos.pl11118.top
 trendyol.ladyistanbul.shop
 trendyol.mediaworld.dk-zamowienie920745.top
 trendyol.mediaworld.pl11118.top
@@ -744,3 +746,4 @@ ziraatbank-sy.org
 ziraatbankasi.digital
 ziraatbankasiai-de.live
 ziraatyatirimborsahesabi.pro
+zjaf.binance-verify.com
