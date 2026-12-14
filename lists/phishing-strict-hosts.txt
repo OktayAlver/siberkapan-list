@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-13T13:19:47Z
+# Last modified: 2026-12-14T07:48:01Z
 # Expires: 6 hours
-# Number of entries: 738
+# Number of entries: 737
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -368,7 +368,6 @@
 0.0.0.0 sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
 0.0.0.0 sahibinden-getilan.webtr-islemler-tr-getalisveris.online
 0.0.0.0 sahibinden-ilan.ileservishzmetleri.sbs
-0.0.0.0 sahibinden-mobil.xyz
 0.0.0.0 sahibinden-online-sozlesme.sartlarimiz.sbs
 0.0.0.0 sahibinden-param-guvende-get-lin.limandeniz.site
 0.0.0.0 sahibinden-param-guvende.ilan-siparishzmetleri.sbs
