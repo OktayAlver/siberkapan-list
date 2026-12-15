@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-14T07:48:01Z
+# Last modified: 2026-12-15T10:01:13Z
 # Expires: 6 hours
-# Number of entries: 737
+# Number of entries: 744
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -40,6 +40,7 @@
 0.0.0.0 binance-bonus.best
 0.0.0.0 binance-cekilisi.com
 0.0.0.0 binance-cekilisleri.com
+0.0.0.0 binance-cyber-secure.com
 0.0.0.0 binance-secure-site.com
 0.0.0.0 binance-secure-wallet.com
 0.0.0.0 binance-tr-cekilis.com
@@ -57,7 +58,6 @@
 0.0.0.0 btcturkcekilisi.co
 0.0.0.0 btparibu-girisnoktasi.site
 0.0.0.0 c.btcturk-cekilis.co
-0.0.0.0 caller-mhrs.keceno.xyz
 0.0.0.0 cekilis--binance.com
 0.0.0.0 cekilisbinance.com
 0.0.0.0 ciceksepeti.rabaty.site
@@ -146,13 +146,14 @@
 0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.servis-islemleri-guvende-22.sbs
 0.0.0.0 hepsiburada.servis-islemleri-guvende-26.sbs
+0.0.0.0 hepsiburada.servis-islemleri-guvende-41.sbs
+0.0.0.0 hepsiburada.servis-islemleri-guvende-89.sbs
 0.0.0.0 hepsiburada.servisepetin-15.sbs
 0.0.0.0 hepsiburada.servisinguvenli-15.sbs
 0.0.0.0 hepsiburada.servisinguvenli-67.sbs
 0.0.0.0 hepsiburada.servisinguvenli-75.sbs
 0.0.0.0 hepsiburada.servisinguvenli-80.sbs
 0.0.0.0 hepsiburada.sklavenitis.dk-zamowienie920745.top
-0.0.0.0 hepsiburada.x-mobil-islem-guvenceli.com
 0.0.0.0 hepsiburada1cdn.website
 0.0.0.0 hizli-garanti-kredi.cloud
 0.0.0.0 ingbank.doc-share.online
@@ -188,13 +189,11 @@
 0.0.0.0 mhrs-gecelrburas.sbs
 0.0.0.0 mhrs-onlinerndvu.sbs
 0.0.0.0 mhrs-yenidenoo.sbs
-0.0.0.0 mhrs.keceno.xyz
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
 0.0.0.0 online-garanti-kredi-basvuru.net
 0.0.0.0 onlinecont-garantibbva.com
 0.0.0.0 onlineuat.ziraatbank-sa.com
-0.0.0.0 panel-mhrs.keceno.xyz
 0.0.0.0 papara-bahis-siteleri.bond
 0.0.0.0 papara-game.space
 0.0.0.0 parabet-ziraat.website
@@ -290,7 +289,6 @@
 0.0.0.0 paribusponsorlugundacekils.online
 0.0.0.0 paribusponsorluhediyekampanyalari.online
 0.0.0.0 paribusponsporlucekilisi.live
-0.0.0.0 pazarama-app.btstaging.site
 0.0.0.0 pazarama-bireysel-siparisim.com
 0.0.0.0 pazarama-hemen-siparis.com
 0.0.0.0 pazarama-online-siparis.com
@@ -299,6 +297,7 @@
 0.0.0.0 pazarama.guvenlipazar.com
 0.0.0.0 pazarama.guvenliservisler.com
 0.0.0.0 pazarama.hementeslimatlar.com
+0.0.0.0 pazarama.hizli-kargolarim.com
 0.0.0.0 pazarama.hizlialisverislerim.com
 0.0.0.0 pazarama.hizlikargolama.com
 0.0.0.0 pazarama.hizlisiparishizmeti.com
@@ -315,8 +314,6 @@
 0.0.0.0 pazarama.siparislerkapida.com
 0.0.0.0 pazarama.siparislerkapimda.com
 0.0.0.0 pazaramakapinda.com
-0.0.0.0 pttkargo-app.btstaging.site
-0.0.0.0 qnbfinansiibank.ph
 0.0.0.0 s-sahibinden.xyz
 0.0.0.0 sa-trendyol.shop
 0.0.0.0 sahibinden-cmqvns.info
@@ -354,6 +351,8 @@
 0.0.0.0 sahibinden-get.mobilservisler-8.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-22.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-26.sbs
+0.0.0.0 sahibinden-get.servis-islemleri-guvende-41.sbs
+0.0.0.0 sahibinden-get.servis-islemleri-guvende-89.sbs
 0.0.0.0 sahibinden-get.servisepetin-15.sbs
 0.0.0.0 sahibinden-get.servisepetin-20.sbs
 0.0.0.0 sahibinden-get.servisinguvenli-15.sbs
@@ -363,7 +362,6 @@
 0.0.0.0 sahibinden-get.siparisguvende.com
 0.0.0.0 sahibinden-get.siparisimhizli.com
 0.0.0.0 sahibinden-get.siparisislemleri.com
-0.0.0.0 sahibinden-get.x-mobil-islem-guvenceli.com
 0.0.0.0 sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
 0.0.0.0 sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
 0.0.0.0 sahibinden-getilan.webtr-islemler-tr-getalisveris.online
@@ -410,6 +408,7 @@
 0.0.0.0 sahibindensigorta.click
 0.0.0.0 sahibindensigorta.quest
 0.0.0.0 secure-vault-binance.com
+0.0.0.0 secure.binance-kalp.com
 0.0.0.0 secure.prix-garanti.com
 0.0.0.0 secure.vodafone-dsl-flat.de
 0.0.0.0 secure.vodafone-dsl-flatrate.de
@@ -480,6 +479,8 @@
 0.0.0.0 trendyol.sephora.dk-zamowienie920745.top
 0.0.0.0 trendyol.servis-islemleri-guvende-22.sbs
 0.0.0.0 trendyol.servis-islemleri-guvende-26.sbs
+0.0.0.0 trendyol.servis-islemleri-guvende-41.sbs
+0.0.0.0 trendyol.servis-islemleri-guvende-89.sbs
 0.0.0.0 trendyol.servisepetin-15.sbs
 0.0.0.0 trendyol.servisepetin-20.sbs
 0.0.0.0 trendyol.servisinguvenli-15.sbs
@@ -491,7 +492,6 @@
 0.0.0.0 trendyol.sklavenitis.dk-zamowienie920745.top
 0.0.0.0 trendyol.ukus.site
 0.0.0.0 trendyol.wefood.info
-0.0.0.0 trendyol.x-mobil-islem-guvenceli.com
 0.0.0.0 trendyol0.sbs
 0.0.0.0 turkcell-ekranim-api.madde22.xyz
 0.0.0.0 turkcell-ekranim-backoffice.madde22.xyz
@@ -528,6 +528,8 @@
 0.0.0.0 turkcell.islemsepetler-25.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-22.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-26.sbs
+0.0.0.0 turkcell.servis-islemleri-guvende-41.sbs
+0.0.0.0 turkcell.servis-islemleri-guvende-89.sbs
 0.0.0.0 turkcell.servisepetin-15.sbs
 0.0.0.0 turkcell.servisepetin-20.sbs
 0.0.0.0 turkcell.servisinguvenli-15.sbs
@@ -567,6 +569,8 @@
 0.0.0.0 turktelekom.montajdestek.com
 0.0.0.0 turktelekom.servis-islemleri-guvende-22.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-26.sbs
+0.0.0.0 turktelekom.servis-islemleri-guvende-41.sbs
+0.0.0.0 turktelekom.servis-islemleri-guvende-89.sbs
 0.0.0.0 turktelekom.servisepetin-15.sbs
 0.0.0.0 turktelekom.servisepetin-20.sbs
 0.0.0.0 turktelekom.servisinguvenli-15.sbs
@@ -612,6 +616,8 @@
 0.0.0.0 vodafone.islemsepetler-25.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-22.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-26.sbs
+0.0.0.0 vodafone.servis-islemleri-guvende-41.sbs
+0.0.0.0 vodafone.servis-islemleri-guvende-89.sbs
 0.0.0.0 vodafone.servisepetin-20.sbs
 0.0.0.0 vodafone.servisinguvenli-15.sbs
 0.0.0.0 vodafone.servisinguvenli-67.sbs
@@ -645,7 +651,6 @@
 0.0.0.0 www.paribu-arabahediyem.info
 0.0.0.0 www.paribu-arabahediyen.info
 0.0.0.0 www.paribu-arabayakala.info
-0.0.0.0 www.paribu-cekilisim.live
 0.0.0.0 www.paribu-cekilislerim.live
 0.0.0.0 www.paribu-destek.org
 0.0.0.0 www.paribu-pepe-cekilis.info
@@ -682,6 +687,7 @@
 0.0.0.0 www.sahibinden.mobilsepetin-tr.online
 0.0.0.0 www.seller-trendyol.shop
 0.0.0.0 www.sponsorlu-paribu.live
+0.0.0.0 www.ticketmaster-ziraatbank-sharepoint.com.ph
 0.0.0.0 www.trendyol.13brave.online
 0.0.0.0 www.trendyol.bilgi.sbs
 0.0.0.0 www.trendyol.dk-zamowienie920745.top
@@ -700,7 +706,6 @@
 0.0.0.0 www.ziraatbank-sa.com
 0.0.0.0 www.ziraatbank-sy.com
 0.0.0.0 www.ziraatbank-sy.org
-0.0.0.0 yurtici-app.btstaging.site
 0.0.0.0 yurtici-kargo.alisveris-sepet-guvende-15.sbs
 0.0.0.0 yurtici-kargo.alisveris-sepeti-guvende-20.sbs
 0.0.0.0 yurtici-kargo.alisveris-sepeti-guvende-25.sbs
@@ -729,6 +734,8 @@
 0.0.0.0 yurtici-kargo.islemsepetler-25.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-26.sbs
+0.0.0.0 yurtici-kargo.servis-islemleri-guvende-41.sbs
+0.0.0.0 yurtici-kargo.servis-islemleri-guvende-89.sbs
 0.0.0.0 yurtici-kargo.servisepetin-15.sbs
 0.0.0.0 yurtici-kargo.servisepetin-20.sbs
 0.0.0.0 yurtici-kargo.servisinguvenli-15.sbs

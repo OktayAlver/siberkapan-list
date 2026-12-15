@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-14T07:47:59Z
+# Last modified: 2026-12-15T10:01:12Z
 # Expires: 6 hours
-# Number of entries: 737
+# Number of entries: 744
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -40,6 +40,7 @@ binance--cekilisleri.com
 binance-bonus.best
 binance-cekilisi.com
 binance-cekilisleri.com
+binance-cyber-secure.com
 binance-secure-site.com
 binance-secure-wallet.com
 binance-tr-cekilis.com
@@ -57,7 +58,6 @@ btcturk.mixapi.store
 btcturkcekilisi.co
 btparibu-girisnoktasi.site
 c.btcturk-cekilis.co
-caller-mhrs.keceno.xyz
 cekilis--binance.com
 cekilisbinance.com
 ciceksepeti.rabaty.site
@@ -146,13 +146,14 @@ hepsiburada.pl11118.top
 hepsiburada.sephora.dk-zamowienie920745.top
 hepsiburada.servis-islemleri-guvende-22.sbs
 hepsiburada.servis-islemleri-guvende-26.sbs
+hepsiburada.servis-islemleri-guvende-41.sbs
+hepsiburada.servis-islemleri-guvende-89.sbs
 hepsiburada.servisepetin-15.sbs
 hepsiburada.servisinguvenli-15.sbs
 hepsiburada.servisinguvenli-67.sbs
 hepsiburada.servisinguvenli-75.sbs
 hepsiburada.servisinguvenli-80.sbs
 hepsiburada.sklavenitis.dk-zamowienie920745.top
-hepsiburada.x-mobil-islem-guvenceli.com
 hepsiburada1cdn.website
 hizli-garanti-kredi.cloud
 ingbank.doc-share.online
@@ -188,13 +189,11 @@ mhrs-frager.sbs
 mhrs-gecelrburas.sbs
 mhrs-onlinerndvu.sbs
 mhrs-yenidenoo.sbs
-mhrs.keceno.xyz
 mobilpapara.app
 mta-sts.halkbank-intl.com
 online-garanti-kredi-basvuru.net
 onlinecont-garantibbva.com
 onlineuat.ziraatbank-sa.com
-panel-mhrs.keceno.xyz
 papara-bahis-siteleri.bond
 papara-game.space
 parabet-ziraat.website
@@ -290,7 +289,6 @@ paribusponsorlugundacekilisim.online
 paribusponsorlugundacekils.online
 paribusponsorluhediyekampanyalari.online
 paribusponsporlucekilisi.live
-pazarama-app.btstaging.site
 pazarama-bireysel-siparisim.com
 pazarama-hemen-siparis.com
 pazarama-online-siparis.com
@@ -299,6 +297,7 @@ pazarama.guvenlialisveris-odeme.com
 pazarama.guvenlipazar.com
 pazarama.guvenliservisler.com
 pazarama.hementeslimatlar.com
+pazarama.hizli-kargolarim.com
 pazarama.hizlialisverislerim.com
 pazarama.hizlikargolama.com
 pazarama.hizlisiparishizmeti.com
@@ -315,8 +314,6 @@ pazarama.siparisislemleri.com
 pazarama.siparislerkapida.com
 pazarama.siparislerkapimda.com
 pazaramakapinda.com
-pttkargo-app.btstaging.site
-qnbfinansiibank.ph
 s-sahibinden.xyz
 sa-trendyol.shop
 sahibinden-cmqvns.info
@@ -354,6 +351,8 @@ sahibinden-get.islemsepetler-25.sbs
 sahibinden-get.mobilservisler-8.sbs
 sahibinden-get.servis-islemleri-guvende-22.sbs
 sahibinden-get.servis-islemleri-guvende-26.sbs
+sahibinden-get.servis-islemleri-guvende-41.sbs
+sahibinden-get.servis-islemleri-guvende-89.sbs
 sahibinden-get.servisepetin-15.sbs
 sahibinden-get.servisepetin-20.sbs
 sahibinden-get.servisinguvenli-15.sbs
@@ -363,7 +362,6 @@ sahibinden-get.servisinguvenli-80.sbs
 sahibinden-get.siparisguvende.com
 sahibinden-get.siparisimhizli.com
 sahibinden-get.siparisislemleri.com
-sahibinden-get.x-mobil-islem-guvenceli.com
 sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
 sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
 sahibinden-getilan.webtr-islemler-tr-getalisveris.online
@@ -410,6 +408,7 @@ sahibindensatis.xyz
 sahibindensigorta.click
 sahibindensigorta.quest
 secure-vault-binance.com
+secure.binance-kalp.com
 secure.prix-garanti.com
 secure.vodafone-dsl-flat.de
 secure.vodafone-dsl-flatrate.de
@@ -480,6 +479,8 @@ trendyol.pl11118.top
 trendyol.sephora.dk-zamowienie920745.top
 trendyol.servis-islemleri-guvende-22.sbs
 trendyol.servis-islemleri-guvende-26.sbs
+trendyol.servis-islemleri-guvende-41.sbs
+trendyol.servis-islemleri-guvende-89.sbs
 trendyol.servisepetin-15.sbs
 trendyol.servisepetin-20.sbs
 trendyol.servisinguvenli-15.sbs
@@ -491,7 +492,6 @@ trendyol.sitecin.rest
 trendyol.sklavenitis.dk-zamowienie920745.top
 trendyol.ukus.site
 trendyol.wefood.info
-trendyol.x-mobil-islem-guvenceli.com
 trendyol0.sbs
 turkcell-ekranim-api.madde22.xyz
 turkcell-ekranim-backoffice.madde22.xyz
@@ -528,6 +528,8 @@ turkcell.islemsepetler-20.sbs
 turkcell.islemsepetler-25.sbs
 turkcell.servis-islemleri-guvende-22.sbs
 turkcell.servis-islemleri-guvende-26.sbs
+turkcell.servis-islemleri-guvende-41.sbs
+turkcell.servis-islemleri-guvende-89.sbs
 turkcell.servisepetin-15.sbs
 turkcell.servisepetin-20.sbs
 turkcell.servisinguvenli-15.sbs
@@ -567,6 +569,8 @@ turktelekom.jetilanservisim.online
 turktelekom.montajdestek.com
 turktelekom.servis-islemleri-guvende-22.sbs
 turktelekom.servis-islemleri-guvende-26.sbs
+turktelekom.servis-islemleri-guvende-41.sbs
+turktelekom.servis-islemleri-guvende-89.sbs
 turktelekom.servisepetin-15.sbs
 turktelekom.servisepetin-20.sbs
 turktelekom.servisinguvenli-15.sbs
@@ -612,6 +616,8 @@ vodafone.islemsepetler-20.sbs
 vodafone.islemsepetler-25.sbs
 vodafone.servis-islemleri-guvende-22.sbs
 vodafone.servis-islemleri-guvende-26.sbs
+vodafone.servis-islemleri-guvende-41.sbs
+vodafone.servis-islemleri-guvende-89.sbs
 vodafone.servisepetin-20.sbs
 vodafone.servisinguvenli-15.sbs
 vodafone.servisinguvenli-67.sbs
@@ -645,7 +651,6 @@ www.paribu-araba-cekilis.online
 www.paribu-arabahediyem.info
 www.paribu-arabahediyen.info
 www.paribu-arabayakala.info
-www.paribu-cekilisim.live
 www.paribu-cekilislerim.live
 www.paribu-destek.org
 www.paribu-pepe-cekilis.info
@@ -682,6 +687,7 @@ www.sahibinden.mobil-odemesepeti822.com
 www.sahibinden.mobilsepetin-tr.online
 www.seller-trendyol.shop
 www.sponsorlu-paribu.live
+www.ticketmaster-ziraatbank-sharepoint.com.ph
 www.trendyol.13brave.online
 www.trendyol.bilgi.sbs
 www.trendyol.dk-zamowienie920745.top
@@ -700,7 +706,6 @@ www.ziraatbank-kosova.com
 www.ziraatbank-sa.com
 www.ziraatbank-sy.com
 www.ziraatbank-sy.org
-yurtici-app.btstaging.site
 yurtici-kargo.alisveris-sepet-guvende-15.sbs
 yurtici-kargo.alisveris-sepeti-guvende-20.sbs
 yurtici-kargo.alisveris-sepeti-guvende-25.sbs
@@ -729,6 +734,8 @@ yurtici-kargo.islemsepetler-15.sbs
 yurtici-kargo.islemsepetler-25.sbs
 yurtici-kargo.servis-islemleri-guvende-22.sbs
 yurtici-kargo.servis-islemleri-guvende-26.sbs
+yurtici-kargo.servis-islemleri-guvende-41.sbs
+yurtici-kargo.servis-islemleri-guvende-89.sbs
 yurtici-kargo.servisepetin-15.sbs
 yurtici-kargo.servisepetin-20.sbs
 yurtici-kargo.servisinguvenli-15.sbs
