@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-16T05:54:16Z
+# Last modified: 2026-12-16T17:08:21Z
 # Expires: 6 hours
-# Number of entries: 760
+# Number of entries: 766
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -53,7 +53,6 @@
 0.0.0.0 binance.wallet-login.com
 0.0.0.0 binancecekilisi.com
 0.0.0.0 binancetrcekilis.com
-0.0.0.0 bireyselgarantifirsatlari.ph
 0.0.0.0 bonus-binance.com
 0.0.0.0 btcturk-cekilis.co
 0.0.0.0 btcturk-cekilisi.com
@@ -152,6 +151,7 @@
 0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.servis-islemleri-guvende-22.sbs
 0.0.0.0 hepsiburada.servis-islemleri-guvende-26.sbs
+0.0.0.0 hepsiburada.servis-islemleri-guvende-37.sbs
 0.0.0.0 hepsiburada.servis-islemleri-guvende-41.sbs
 0.0.0.0 hepsiburada.servis-islemleri-guvende-89.sbs
 0.0.0.0 hepsiburada.servisepetin-15.sbs
@@ -176,8 +176,8 @@
 0.0.0.0 letgo.sahibinden-get-ilan.cyou
 0.0.0.0 login-binance.app
 0.0.0.0 login.abc-binance.com.cn
-0.0.0.0 login.binance-kalp.com
 0.0.0.0 login.binance-logins.com
+0.0.0.0 login.binance-th.work
 0.0.0.0 login.binance3.com
 0.0.0.0 login.k-binance.com.cn
 0.0.0.0 login.oop-binance.com.cn
@@ -362,6 +362,7 @@
 0.0.0.0 sahibinden-get.mobilservisler-8.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-22.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-26.sbs
+0.0.0.0 sahibinden-get.servis-islemleri-guvende-37.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-41.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-89.sbs
 0.0.0.0 sahibinden-get.servisepetin-15.sbs
@@ -494,6 +495,7 @@
 0.0.0.0 trendyol.sephora.dk-zamowienie920745.top
 0.0.0.0 trendyol.servis-islemleri-guvende-22.sbs
 0.0.0.0 trendyol.servis-islemleri-guvende-26.sbs
+0.0.0.0 trendyol.servis-islemleri-guvende-37.sbs
 0.0.0.0 trendyol.servis-islemleri-guvende-41.sbs
 0.0.0.0 trendyol.servis-islemleri-guvende-89.sbs
 0.0.0.0 trendyol.servisepetin-15.sbs
@@ -543,6 +545,7 @@
 0.0.0.0 turkcell.islemsepetler-25.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-22.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-26.sbs
+0.0.0.0 turkcell.servis-islemleri-guvende-37.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-41.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-89.sbs
 0.0.0.0 turkcell.servisepetin-15.sbs
@@ -584,6 +587,7 @@
 0.0.0.0 turktelekom.montajdestek.com
 0.0.0.0 turktelekom.servis-islemleri-guvende-22.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-26.sbs
+0.0.0.0 turktelekom.servis-islemleri-guvende-37.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-41.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-89.sbs
 0.0.0.0 turktelekom.servisepetin-15.sbs
@@ -631,6 +635,7 @@
 0.0.0.0 vodafone.islemsepetler-25.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-22.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-26.sbs
+0.0.0.0 vodafone.servis-islemleri-guvende-37.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-41.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-89.sbs
 0.0.0.0 vodafone.servisepetin-20.sbs
@@ -750,6 +755,7 @@
 0.0.0.0 yurtici-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-26.sbs
+0.0.0.0 yurtici-kargo.servis-islemleri-guvende-37.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-41.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-89.sbs
 0.0.0.0 yurtici-kargo.servisepetin-15.sbs
