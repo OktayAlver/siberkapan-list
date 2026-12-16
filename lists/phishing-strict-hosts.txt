@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-16T17:08:21Z
+# Last modified: 2026-12-16T23:59:55Z
 # Expires: 6 hours
-# Number of entries: 766
+# Number of entries: 771
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -146,6 +146,7 @@
 0.0.0.0 hepsiburada.kotsovolos.pl11118.top
 0.0.0.0 hepsiburada.mediaworld.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.mediaworld.pl11118.top
+0.0.0.0 hepsiburada.online-alisveris-onayin15.sbs
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.sahibinden-get-ilan.cyou
 0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
@@ -360,6 +361,7 @@
 0.0.0.0 sahibinden-get.islemsepetler-20.sbs
 0.0.0.0 sahibinden-get.islemsepetler-25.sbs
 0.0.0.0 sahibinden-get.mobilservisler-8.sbs
+0.0.0.0 sahibinden-get.online-alisveris-onayin15.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-22.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-26.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -421,7 +423,6 @@
 0.0.0.0 sahibindensigorta.click
 0.0.0.0 sahibindensigorta.quest
 0.0.0.0 secure-vault-binance.com
-0.0.0.0 secure.binance-kalp.com
 0.0.0.0 secure.prix-garanti.com
 0.0.0.0 secure.vodafone-dsl-flat.de
 0.0.0.0 secure.vodafone-dsl-flatrate.de
@@ -488,6 +489,7 @@
 0.0.0.0 trendyol.ladyistanbul.shop
 0.0.0.0 trendyol.mediaworld.dk-zamowienie920745.top
 0.0.0.0 trendyol.mediaworld.pl11118.top
+0.0.0.0 trendyol.online-alisveris-onayin15.sbs
 0.0.0.0 trendyol.onlinealisveris.live
 0.0.0.0 trendyol.patai.tech
 0.0.0.0 trendyol.pl11118.top
@@ -543,6 +545,7 @@
 0.0.0.0 turkcell.islemsepetler-15.sbs
 0.0.0.0 turkcell.islemsepetler-20.sbs
 0.0.0.0 turkcell.islemsepetler-25.sbs
+0.0.0.0 turkcell.online-alisveris-onayin15.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-22.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-26.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-37.sbs
@@ -585,6 +588,7 @@
 0.0.0.0 turktelekom.islemsepetler-25.sbs
 0.0.0.0 turktelekom.jetilanservisim.online
 0.0.0.0 turktelekom.montajdestek.com
+0.0.0.0 turktelekom.online-alisveris-onayin15.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-22.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-26.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-37.sbs
@@ -752,6 +756,7 @@
 0.0.0.0 yurtici-kargo.islemlerinmobil-17.sbs
 0.0.0.0 yurtici-kargo.islemsepetler-15.sbs
 0.0.0.0 yurtici-kargo.islemsepetler-25.sbs
+0.0.0.0 yurtici-kargo.online-alisveris-onayin15.sbs
 0.0.0.0 yurtici-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-26.sbs
