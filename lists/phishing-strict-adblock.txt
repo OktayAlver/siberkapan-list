@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-15T10:01:12Z
+! Last modified: 2026-12-16T05:54:16Z
 ! Expires: 6 hours
-! Number of entries: 744
+! Number of entries: 760
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -20,10 +20,13 @@
 ||76543210hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||876543210hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||9876543210hepsiburada.douglasitaly.dk-zamowienie920745.top^
+||a101.sahibinden-get-ilan.cyou^
 ||akbank-odeme.online^
 ||akbank-trkiye.top^
+||amazon.sahibinden-get-ilan.cyou^
 ||api-trendyol.patai.tech^
 ||araba--paribu.live^
+||aras-kargo.sahibinden-get-ilan.cyou^
 ||araskargo.apps.tecof.site^
 ||araskargo.sol.site^
 ||araskargo.svetw.top^
@@ -63,9 +66,11 @@
 ||ciceksepeti.rabaty.site^
 ||confirm-binance.com^
 ||denizbank-frankfurt.de^
+||denizbank-sync.com^
 ||denizbank.bonusbasvur.cfd^
 ||denizbank.turkiyecep.cfd^
 ||destek-binance.com^
+||dolap.sahibinden-get-ilan.cyou^
 ||edevlet-hesap.com^
 ||edevlet-system.live^
 ||edevletplatformu.sbs^
@@ -143,6 +148,7 @@
 ||hepsiburada.mediaworld.dk-zamowienie920745.top^
 ||hepsiburada.mediaworld.pl11118.top^
 ||hepsiburada.pl11118.top^
+||hepsiburada.sahibinden-get-ilan.cyou^
 ||hepsiburada.sephora.dk-zamowienie920745.top^
 ||hepsiburada.servis-islemleri-guvende-22.sbs^
 ||hepsiburada.servis-islemleri-guvende-26.sbs^
@@ -167,6 +173,7 @@
 ||kuveytturk-vision.optade.online^
 ||kuveytturk.optade.online^
 ||lcwaikikii.shop^
+||letgo.sahibinden-get-ilan.cyou^
 ||login-binance.app^
 ||login.abc-binance.com.cn^
 ||login.binance-kalp.com^
@@ -184,6 +191,7 @@
 ||loginbinance-tr.online^
 ||mail.halkbank-intl.com^
 ||mail.hepsiburada.cyon.site^
+||mediamarkt.sahibinden-get-ilan.cyou^
 ||mhrs-art.fun^
 ||mhrs-frager.sbs^
 ||mhrs-gecelrburas.sbs^
@@ -314,9 +322,12 @@
 ||pazarama.siparislerkapida.com^
 ||pazarama.siparislerkapimda.com^
 ||pazaramakapinda.com^
+||ptt-kargo.sahibinden-get-ilan.cyou^
+||pttavm.sahibinden-get-ilan.cyou^
 ||s-sahibinden.xyz^
 ||sa-trendyol.shop^
 ||sahibinden-cmqvns.info^
+||sahibinden-get-ilan.cyou^
 ||sahibinden-get.alisveris-sepet-guvende-15.sbs^
 ||sahibinden-get.alisveris-sepet-guvende-20.sbs^
 ||sahibinden-get.alisveris-sepeti-guvende-25.sbs^
@@ -398,6 +409,7 @@
 ||sahibinden.paranguvende-get.sbs^
 ||sahibinden.paranguvende-getodeme.my^
 ||sahibinden.ruhat2.online^
+||sahibinden.sahibinden-get-ilan.cyou^
 ||sahibinden.sepetimdealisveris.online^
 ||sahibinden.sepetimdeonline.shop^
 ||sahibinden.sozlesme-islemleri-online.com^
@@ -421,10 +433,12 @@
 ||sponsorlu-paribu.live^
 ||staging.qnb-update-dv.com^
 ||staging.qnb-update-iz.com^
+||surat-kargo.sahibinden-get-ilan.cyou^
 ||test.qnb-new-update.com^
 ||test.qnb-update-cards.com^
 ||tr-binancelogin.net^
 ||tracker-trendyol.live^
+||trendyol-codes.xyz^
 ||trendyol-match.timucin.poke.site^
 ||trendyol.13brave.online^
 ||trendyol.alisveris-sepet-guvende-15.sbs^
@@ -476,6 +490,7 @@
 ||trendyol.onlinealisveris.live^
 ||trendyol.patai.tech^
 ||trendyol.pl11118.top^
+||trendyol.sahibinden-get-ilan.cyou^
 ||trendyol.sephora.dk-zamowienie920745.top^
 ||trendyol.servis-islemleri-guvende-22.sbs^
 ||trendyol.servis-islemleri-guvende-26.sbs^
@@ -732,6 +747,7 @@
 ||yurtici-kargo.islemlerinmobil-17.sbs^
 ||yurtici-kargo.islemsepetler-15.sbs^
 ||yurtici-kargo.islemsepetler-25.sbs^
+||yurtici-kargo.sahibinden-get-ilan.cyou^
 ||yurtici-kargo.servis-islemleri-guvende-22.sbs^
 ||yurtici-kargo.servis-islemleri-guvende-26.sbs^
 ||yurtici-kargo.servis-islemleri-guvende-41.sbs^

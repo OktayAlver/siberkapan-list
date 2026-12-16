@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-15T10:01:13Z
+# Last modified: 2026-12-16T05:54:16Z
 # Expires: 6 hours
-# Number of entries: 744
+# Number of entries: 760
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -20,10 +20,13 @@
 0.0.0.0 76543210hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 876543210hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 9876543210hepsiburada.douglasitaly.dk-zamowienie920745.top
+0.0.0.0 a101.sahibinden-get-ilan.cyou
 0.0.0.0 akbank-odeme.online
 0.0.0.0 akbank-trkiye.top
+0.0.0.0 amazon.sahibinden-get-ilan.cyou
 0.0.0.0 api-trendyol.patai.tech
 0.0.0.0 araba--paribu.live
+0.0.0.0 aras-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 araskargo.apps.tecof.site
 0.0.0.0 araskargo.sol.site
 0.0.0.0 araskargo.svetw.top
@@ -63,9 +66,11 @@
 0.0.0.0 ciceksepeti.rabaty.site
 0.0.0.0 confirm-binance.com
 0.0.0.0 denizbank-frankfurt.de
+0.0.0.0 denizbank-sync.com
 0.0.0.0 denizbank.bonusbasvur.cfd
 0.0.0.0 denizbank.turkiyecep.cfd
 0.0.0.0 destek-binance.com
+0.0.0.0 dolap.sahibinden-get-ilan.cyou
 0.0.0.0 edevlet-hesap.com
 0.0.0.0 edevlet-system.live
 0.0.0.0 edevletplatformu.sbs
@@ -143,6 +148,7 @@
 0.0.0.0 hepsiburada.mediaworld.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.mediaworld.pl11118.top
 0.0.0.0 hepsiburada.pl11118.top
+0.0.0.0 hepsiburada.sahibinden-get-ilan.cyou
 0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.servis-islemleri-guvende-22.sbs
 0.0.0.0 hepsiburada.servis-islemleri-guvende-26.sbs
@@ -167,6 +173,7 @@
 0.0.0.0 kuveytturk-vision.optade.online
 0.0.0.0 kuveytturk.optade.online
 0.0.0.0 lcwaikikii.shop
+0.0.0.0 letgo.sahibinden-get-ilan.cyou
 0.0.0.0 login-binance.app
 0.0.0.0 login.abc-binance.com.cn
 0.0.0.0 login.binance-kalp.com
@@ -184,6 +191,7 @@
 0.0.0.0 loginbinance-tr.online
 0.0.0.0 mail.halkbank-intl.com
 0.0.0.0 mail.hepsiburada.cyon.site
+0.0.0.0 mediamarkt.sahibinden-get-ilan.cyou
 0.0.0.0 mhrs-art.fun
 0.0.0.0 mhrs-frager.sbs
 0.0.0.0 mhrs-gecelrburas.sbs
@@ -314,9 +322,12 @@
 0.0.0.0 pazarama.siparislerkapida.com
 0.0.0.0 pazarama.siparislerkapimda.com
 0.0.0.0 pazaramakapinda.com
+0.0.0.0 ptt-kargo.sahibinden-get-ilan.cyou
+0.0.0.0 pttavm.sahibinden-get-ilan.cyou
 0.0.0.0 s-sahibinden.xyz
 0.0.0.0 sa-trendyol.shop
 0.0.0.0 sahibinden-cmqvns.info
+0.0.0.0 sahibinden-get-ilan.cyou
 0.0.0.0 sahibinden-get.alisveris-sepet-guvende-15.sbs
 0.0.0.0 sahibinden-get.alisveris-sepet-guvende-20.sbs
 0.0.0.0 sahibinden-get.alisveris-sepeti-guvende-25.sbs
@@ -398,6 +409,7 @@
 0.0.0.0 sahibinden.paranguvende-get.sbs
 0.0.0.0 sahibinden.paranguvende-getodeme.my
 0.0.0.0 sahibinden.ruhat2.online
+0.0.0.0 sahibinden.sahibinden-get-ilan.cyou
 0.0.0.0 sahibinden.sepetimdealisveris.online
 0.0.0.0 sahibinden.sepetimdeonline.shop
 0.0.0.0 sahibinden.sozlesme-islemleri-online.com
@@ -421,10 +433,12 @@
 0.0.0.0 sponsorlu-paribu.live
 0.0.0.0 staging.qnb-update-dv.com
 0.0.0.0 staging.qnb-update-iz.com
+0.0.0.0 surat-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 test.qnb-new-update.com
 0.0.0.0 test.qnb-update-cards.com
 0.0.0.0 tr-binancelogin.net
 0.0.0.0 tracker-trendyol.live
+0.0.0.0 trendyol-codes.xyz
 0.0.0.0 trendyol-match.timucin.poke.site
 0.0.0.0 trendyol.13brave.online
 0.0.0.0 trendyol.alisveris-sepet-guvende-15.sbs
@@ -476,6 +490,7 @@
 0.0.0.0 trendyol.onlinealisveris.live
 0.0.0.0 trendyol.patai.tech
 0.0.0.0 trendyol.pl11118.top
+0.0.0.0 trendyol.sahibinden-get-ilan.cyou
 0.0.0.0 trendyol.sephora.dk-zamowienie920745.top
 0.0.0.0 trendyol.servis-islemleri-guvende-22.sbs
 0.0.0.0 trendyol.servis-islemleri-guvende-26.sbs
@@ -732,6 +747,7 @@
 0.0.0.0 yurtici-kargo.islemlerinmobil-17.sbs
 0.0.0.0 yurtici-kargo.islemsepetler-15.sbs
 0.0.0.0 yurtici-kargo.islemsepetler-25.sbs
+0.0.0.0 yurtici-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-26.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-41.sbs
