@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-16T23:59:54Z
+# Last modified: 2026-12-17T05:45:33Z
 # Expires: 6 hours
-# Number of entries: 771
+# Number of entries: 772
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -53,6 +53,7 @@ binance-verify.com
 binance.wallet-login.com
 binancecekilisi.com
 binancetrcekilis.com
+bireyselgarantifirsatlari.ph
 bonus-binance.com
 btcturk-cekilis.co
 btcturk-cekilisi.com
