@@ -1,7 +1,7 @@
 # SiberKapan Wazuh CDB List
 # https://siberkapan.org
-# Generated: 2026-12-17 12:55 UTC
-# Total: 11357 IPs (min_score=40)
+# Generated: 2026-12-17 21:59 UTC
+# Total: 11492 IPs (min_score=40)
 # Usage: place in /var/ossec/etc/lists/siberkapan-blocklist
 # Add to ossec.conf: <list>etc/lists/siberkapan-blocklist</list>
 
@@ -1384,6 +1384,7 @@
 37.32.5.252:score=100,country=IR,asn=AS202468
 36.64.190.82:score=100,country=ID,asn=AS7713
 103.200.25.79:score=100,country=VN,asn=AS131386
+153.117.15.160:score=100,country=PK,asn=AS9541
 62.60.134.142:score=100,country=IR,asn=AS209425
 43.133.249.60:score=100,country=KR,asn=AS132203
 135.119.19.134:score=100,country=US,asn=AS8075
@@ -1557,6 +1558,8 @@
 172.236.228.220:score=100,country=US,asn=AS63949
 24.106.43.27:score=100,country=US,asn=AS10796
 196.251.102.125:score=100,country=FR,asn=AS403005
+177.70.171.158:score=100,country=BR,asn=AS53019
+202.47.54.185:score=100,country=PK,asn=AS9541
 35.210.30.110:score=100,country=BE,asn=AS43515
 49.43.248.239:score=100,country=IN,asn=AS55836
 50.6.21.132:score=100,country=US,asn=AS31898
@@ -1588,6 +1591,7 @@
 195.158.108.67:score=100,country=MT,asn=AS15735
 165.101.118.102:score=100,country=PK,asn=AS142647
 58.136.85.206:score=100,country=TH,asn=AS133481
+103.226.152.202:score=100,country=HK,asn=AS135357
 78.46.19.238:score=100,country=DE,asn=AS24940
 159.196.165.180:score=100,country=AU,asn=AS4764
 45.144.212.158:score=100,country=NL,asn=AS51396
@@ -1808,6 +1812,7 @@
 160.30.192.42:score=100,country=VN,asn=AS150862
 88.147.153.10:score=100,country=RU,asn=AS12389
 181.215.115.186:score=100,country=NL,asn=AS212810
+113.137.40.250:score=100,country=CN,asn=AS134768
 185.38.218.100:score=100,country=UA,asn=AS13188
 88.99.61.238:score=100,country=DE,asn=AS24940
 20.225.107.116:score=100,country=US,asn=AS8075
@@ -2376,6 +2381,7 @@
 59.103.104.52:score=100,country=PK,asn=AS9541
 103.83.145.42:score=100,country=IN,asn=AS58965
 171.231.194.18:score=100,country=VN,asn=AS7552
+116.49.244.155:score=100,country=HK,asn=AS4760
 14.55.199.214:score=100,country=KR,asn=AS4766
 109.169.148.160:score=100,country=RU,asn=AS12389
 92.233.112.245:score=100,country=GB,asn=AS5089
@@ -2694,6 +2700,7 @@
 37.218.234.37:score=100,country=HU,asn=AS25274
 37.53.137.133:score=100,country=UA,asn=AS6849
 20.205.114.32:score=100,country=HK,asn=AS8075
+211.240.117.200:score=100,country=KR,asn=AS4663
 80.210.48.40:score=100,country=IR,asn=AS58224
 20.49.15.205:score=100,country=US,asn=AS8075
 188.40.217.163:score=100,country=DE,asn=AS24940
@@ -2715,6 +2722,7 @@
 106.74.26.168:score=100,country=CN,asn=AS133118
 189.100.69.164:score=100,country=BR,asn=AS28573
 180.93.99.118:score=100,country=VN,asn=AS7602
+129.121.146.202:score=100,country=SG,asn=AS31898
 43.153.172.242:score=100,country=JP,asn=AS132203
 64.43.158.230:score=100,country=IE,asn=AS15502
 187.132.134.205:score=100,country=MX,asn=AS8151
@@ -2934,8 +2942,24 @@
 113.221.58.145:score=100,country=CN,asn=AS4134
 190.109.252.23:score=100,country=BO,asn=AS52495
 120.57.123.209:score=100,country=IN,asn=AS17813
+103.214.74.137:score=100,country=JP,asn=unknown
 197.158.18.240:score=100,country=MZ,asn=AS30619
 20.59.221.51:score=100,country=US,asn=AS8075
+197.158.47.97:score=100,country=MZ,asn=AS30619
+171.231.180.140:score=100,country=VN,asn=AS7552
+59.180.147.130:score=100,country=IN,asn=AS17813
+178.151.46.186:score=100,country=UA,asn=AS13188
+176.39.15.143:score=100,country=UA,asn=AS202103
+194.190.24.117:score=100,country=RU,asn=AS49925
+160.178.26.172:score=100,country=MA,asn=AS36903
+177.70.171.159:score=100,country=BR,asn=AS53019
+166.142.204.112:score=100,country=US,asn=AS6167
+179.90.212.152:score=100,country=BR,asn=AS26599
+191.58.204.169:score=100,country=BR,asn=AS4230
+77.98.249.37:score=100,country=GB,asn=unknown
+91.247.182.119:score=100,country=UA,asn=unknown
+216.131.75.138:score=100,country=US,asn=unknown
+191.205.116.237:score=100,country=BR,asn=unknown
 91.92.47.41:score=99,country=NL,asn=AS197170
 187.190.35.163:score=98,country=MX,asn=AS22884
 20.115.99.68:score=98,country=US,asn=AS8075
@@ -3415,6 +3439,7 @@
 35.210.73.133:score=90,country=BE,asn=AS43515
 31.31.112.176:score=90,country=UA,asn=AS6876
 218.158.190.6:score=90,country=KR,asn=AS4766
+212.110.153.56:score=90,country=UA,asn=AS24685
 94.26.106.240:score=90,country=DE,asn=AS197170
 153.117.32.248:score=90,country=PK,asn=AS9541
 35.206.133.147:score=90,country=BE,asn=AS43515
@@ -3475,7 +3500,6 @@
 42.54.16.168:score=90,country=CN,asn=AS4837
 153.117.79.9:score=90,country=PK,asn=AS9541
 147.93.7.14:score=90,country=US,asn=AS40021
-113.137.40.250:score=90,country=CN,asn=AS134768
 34.50.78.119:score=90,country=ID,asn=AS396982
 221.15.5.174:score=90,country=CN,asn=AS4837
 103.162.40.238:score=90,country=PK,asn=AS132386
@@ -3680,6 +3704,8 @@
 35.221.138.107:score=90,country=TW,asn=AS396982
 113.228.114.180:score=90,country=CN,asn=AS4837
 153.117.33.8:score=90,country=PK,asn=AS9541
+49.229.72.68:score=90,country=TH,asn=AS45458
+64.227.158.204:score=90,country=IN,asn=AS14061
 174.45.8.116:score=90,country=US,asn=AS33588
 81.92.219.70:score=90,country=GB,asn=AS27176
 110.38.13.162:score=90,country=PK,asn=AS38264
@@ -3814,6 +3840,7 @@
 196.189.32.40:score=90,country=ET,asn=AS24757
 35.210.58.125:score=90,country=BE,asn=AS43515
 153.117.37.243:score=90,country=PK,asn=AS9541
+50.6.207.65:score=90,country=US,asn=AS31898
 153.117.26.141:score=90,country=PK,asn=AS9541
 196.189.198.206:score=90,country=ET,asn=AS24757
 5.172.15.35:score=90,country=RU,asn=AS28890
@@ -3891,6 +3918,7 @@
 210.172.166.75:score=90,country=JP,asn=AS7506
 181.208.27.40:score=90,country=VE,asn=AS21826
 202.47.49.7:score=90,country=PK,asn=AS9541
+35.210.41.8:score=90,country=BE,asn=AS43515
 5.138.66.154:score=90,country=RU,asn=AS12389
 119.204.110.172:score=90,country=KR,asn=AS4766
 103.26.86.173:score=90,country=PK,asn=AS9541
@@ -3902,6 +3930,7 @@
 151.237.50.80:score=90,country=BG,asn=AS48181
 194.110.115.55:score=90,country=BE,asn=AS9009
 89.148.42.138:score=90,country=BH,asn=AS5416
+103.147.40.248:score=90,country=BD,asn=AS139915
 109.63.138.164:score=90,country=RU,asn=AS12714
 34.133.144.168:score=90,country=US,asn=AS396982
 122.51.20.54:score=90,country=CN,asn=AS45090
@@ -3940,6 +3969,7 @@
 27.215.213.164:score=90,country=CN,asn=AS4837
 190.142.234.101:score=90,country=VE,asn=AS21826
 91.211.133.122:score=90,country=UA,asn=AS48589
+34.156.239.117:score=90,country=BE,asn=AS396982
 153.117.68.36:score=90,country=PK,asn=AS9541
 95.80.170.29:score=90,country=IR,asn=AS48431
 42.226.69.12:score=90,country=CN,asn=AS4837
@@ -3961,8 +3991,12 @@
 103.232.154.73:score=90,country=NP,asn=AS4007
 175.107.1.221:score=90,country=PK,asn=AS23888
 115.58.94.17:score=90,country=CN,asn=AS4837
-103.214.74.137:score=90,country=JP,asn=unknown
 183.212.244.49:score=90,country=CN,asn=AS56046
+143.198.202.211:score=90,country=SG,asn=AS14061
+36.91.5.102:score=90,country=ID,asn=AS7713
+103.230.155.18:score=90,country=IN,asn=AS133278
+153.117.48.24:score=90,country=PK,asn=AS9541
+202.70.139.94:score=90,country=PK,asn=unknown
 40.124.116.90:score=89,country=US,asn=AS8075
 80.94.92.130:score=88,country=NL,asn=AS47890
 88.214.25.125:score=88,country=HK,asn=AS35042
@@ -4020,7 +4054,6 @@
 222.116.33.135:score=88,country=KR,asn=AS4766
 115.64.191.133:score=88,country=AU,asn=AS7545
 177.22.41.16:score=88,country=BR,asn=AS52981
-103.226.152.202:score=88,country=HK,asn=AS135357
 211.23.219.107:score=88,country=TW,asn=AS3462
 202.47.53.203:score=88,country=PK,asn=AS9541
 59.103.104.129:score=88,country=PK,asn=AS9541
@@ -4125,6 +4158,7 @@
 4.197.158.170:score=85,country=AU,asn=AS8075
 35.210.250.71:score=85,country=BE,asn=AS43515
 64.89.160.221:score=85,country=SC,asn=AS403005
+40.76.121.113:score=85,country=US,asn=AS8075
 194.38.21.22:score=85,country=UA,asn=AS48693
 200.175.61.207:score=84,country=BR,asn=AS18881
 14.103.117.84:score=84,country=CN,asn=AS137718
@@ -4467,7 +4501,6 @@
 129.121.146.180:score=80,country=SG,asn=AS31898
 211.201.170.210:score=80,country=KR,asn=AS9318
 14.51.236.142:score=80,country=KR,asn=AS4766
-129.121.146.202:score=80,country=SG,asn=AS31898
 43.163.235.200:score=80,country=JP,asn=AS132203
 50.6.207.74:score=80,country=US,asn=AS31898
 182.156.1.170:score=80,country=IN,asn=AS45820
@@ -4477,6 +4510,8 @@
 165.154.69.123:score=80,country=HK,asn=AS135377
 189.244.87.82:score=80,country=MX,asn=AS8151
 129.121.147.118:score=80,country=SG,asn=AS31898
+192.241.145.150:score=80,country=US,asn=AS14061
+13.66.160.217:score=80,country=US,asn=AS8075
 195.178.110.132:score=79,country=AD,asn=AS48090
 104.248.229.49:score=79,country=US,asn=AS14061
 203.154.158.195:score=78,country=TH,asn=AS4618
@@ -4662,8 +4697,6 @@
 153.117.1.144:score=76,country=PK,asn=AS9541
 182.127.122.80:score=76,country=CN,asn=AS4837
 221.15.136.11:score=76,country=CN,asn=AS4837
-177.70.171.158:score=76,country=BR,asn=AS53019
-202.47.54.185:score=76,country=PK,asn=AS9541
 203.101.186.30:score=76,country=PK,asn=AS9541
 91.234.25.234:score=76,country=UA,asn=AS198356
 175.107.1.215:score=76,country=PK,asn=AS23888
@@ -5194,6 +5227,7 @@
 91.226.113.205:score=70,country=SK,asn=AS57248
 84.193.148.176:score=70,country=BE,asn=AS6848
 217.128.172.70:score=70,country=FR,asn=AS3215
+81.28.86.49:score=70,country=NL,asn=AS39647
 95.90.12.24:score=70,country=DE,asn=AS3209
 218.16.61.192:score=70,country=CN,asn=AS4134
 203.77.252.67:score=70,country=ID,asn=AS9228
@@ -7216,11 +7250,83 @@
 190.20.196.6:score=70,country=CL,asn=AS7418
 79.148.152.143:score=70,country=ES,asn=AS3352
 87.150.248.239:score=70,country=DE,asn=AS3320
-115.171.55.239:score=70,country=XX,asn=unknown
-153.215.159.85:score=70,country=XX,asn=unknown
-188.104.228.135:score=70,country=XX,asn=unknown
-118.210.152.69:score=70,country=XX,asn=unknown
-91.8.205.229:score=70,country=XX,asn=unknown
+115.171.55.239:score=70,country=CN,asn=AS4847
+153.215.159.85:score=70,country=JP,asn=AS4713
+188.104.228.135:score=70,country=DE,asn=AS3209
+118.210.152.69:score=70,country=AU,asn=AS7545
+91.8.205.229:score=70,country=DE,asn=AS3320
+217.251.137.113:score=70,country=DE,asn=AS3320
+79.148.152.100:score=70,country=ES,asn=AS3352
+85.50.153.27:score=70,country=ES,asn=AS12479
+88.207.219.169:score=70,country=LU,asn=AS6661
+87.179.112.252:score=70,country=DE,asn=AS3320
+123.204.251.108:score=70,country=TW,asn=AS4780
+190.20.206.130:score=70,country=CL,asn=AS7418
+91.44.142.89:score=70,country=DE,asn=AS3320
+190.20.217.131:score=70,country=CL,asn=AS7418
+87.166.89.110:score=70,country=DE,asn=AS3320
+117.63.251.225:score=70,country=CN,asn=AS140293
+36.228.66.169:score=70,country=TW,asn=AS3462
+188.104.228.173:score=70,country=DE,asn=AS3209
+84.181.88.225:score=70,country=DE,asn=AS3320
+190.20.212.101:score=70,country=CL,asn=AS7418
+188.104.228.25:score=70,country=DE,asn=AS3209
+88.3.175.76:score=70,country=ES,asn=AS3352
+115.193.150.103:score=70,country=CN,asn=AS4134
+84.181.95.182:score=70,country=DE,asn=AS3320
+81.9.131.108:score=70,country=ES,asn=AS12338
+36.233.70.212:score=70,country=TW,asn=AS3462
+101.9.235.200:score=70,country=TW,asn=AS24158
+87.166.93.54:score=70,country=DE,asn=AS3320
+222.148.32.18:score=70,country=JP,asn=AS4713
+84.181.85.53:score=70,country=DE,asn=AS3320
+79.148.152.63:score=70,country=ES,asn=AS3352
+153.215.157.12:score=70,country=JP,asn=AS4713
+190.20.214.211:score=70,country=CL,asn=AS7418
+87.150.242.178:score=70,country=DE,asn=AS3320
+41.89.183.119:score=70,country=KE,asn=AS36914
+36.239.13.88:score=70,country=TW,asn=AS3462
+153.215.109.146:score=70,country=JP,asn=AS4713
+115.171.53.132:score=70,country=CN,asn=AS4847
+87.166.91.97:score=70,country=DE,asn=AS3320
+91.18.9.242:score=70,country=DE,asn=AS3320
+84.171.145.58:score=70,country=DE,asn=AS3320
+190.20.205.66:score=70,country=CL,asn=AS7418
+37.6.222.54:score=70,country=GR,asn=AS25472
+153.215.144.180:score=70,country=JP,asn=AS4713
+87.150.240.239:score=70,country=DE,asn=AS3320
+106.37.143.147:score=70,country=CN,asn=AS4847
+188.104.229.150:score=70,country=DE,asn=AS3209
+183.251.22.186:score=70,country=CN,asn=AS9808
+190.20.197.13:score=70,country=CL,asn=AS7418
+41.89.183.118:score=70,country=KE,asn=AS36914
+91.57.141.80:score=70,country=DE,asn=AS3320
+222.148.32.28:score=70,country=JP,asn=AS4713
+112.5.170.238:score=70,country=CN,asn=AS9808
+115.205.137.216:score=70,country=CN,asn=AS4134
+84.181.82.178:score=70,country=DE,asn=AS3320
+178.213.44.37:score=70,country=XX,asn=unknown
+87.156.189.226:score=70,country=XX,asn=unknown
+87.150.246.89:score=70,country=XX,asn=unknown
+77.25.40.225:score=70,country=XX,asn=unknown
+217.249.188.159:score=70,country=XX,asn=unknown
+123.120.5.150:score=70,country=XX,asn=unknown
+223.181.47.12:score=70,country=XX,asn=unknown
+41.89.183.117:score=70,country=XX,asn=unknown
+151.40.205.176:score=70,country=XX,asn=unknown
+79.148.152.40:score=70,country=XX,asn=unknown
+41.89.183.115:score=70,country=XX,asn=unknown
+151.40.214.89:score=70,country=XX,asn=unknown
+153.224.239.91:score=70,country=XX,asn=unknown
+91.57.130.164:score=70,country=XX,asn=unknown
+151.40.220.28:score=70,country=XX,asn=unknown
+124.122.61.192:score=70,country=XX,asn=unknown
+114.27.96.250:score=70,country=XX,asn=unknown
+123.120.12.181:score=70,country=XX,asn=unknown
+84.181.93.175:score=70,country=XX,asn=unknown
+106.37.149.209:score=70,country=XX,asn=unknown
+188.104.229.219:score=70,country=XX,asn=unknown
+87.179.124.153:score=70,country=XX,asn=unknown
 20.12.242.206:score=69,country=US,asn=AS8075
 120.28.196.250:score=68,country=PH,asn=AS132199
 97.93.43.157:score=68,country=US,asn=AS20115
@@ -7238,6 +7344,7 @@
 80.87.206.148:score=68,country=FR,asn=AS16276
 203.192.232.180:score=68,country=IN,asn=AS17665
 66.116.237.85:score=68,country=US,asn=AS31898
+43.230.94.186:score=68,country=PK,asn=AS140900
 121.15.140.235:score=68,country=CN,asn=AS4134
 152.32.235.6:score=68,country=US,asn=AS135377
 104.46.209.135:score=68,country=JP,asn=AS8075
@@ -7552,6 +7659,7 @@
 77.216.227.236:score=65,country=FR,asn=AS51167
 34.76.213.10:score=65,country=BE,asn=AS396982
 16.171.47.80:score=65,country=SE,asn=AS16509
+185.19.40.34:score=65,country=RO,asn=unknown
 186.38.26.5:score=64,country=AR,asn=AS22927
 119.203.251.187:score=64,country=KR,asn=AS4766
 135.235.138.43:score=64,country=IN,asn=AS8075
@@ -8057,7 +8165,6 @@
 183.252.126.17:score=60,country=CN,asn=AS9808
 178.151.150.81:score=60,country=UA,asn=AS13188
 119.204.122.94:score=60,country=KR,asn=AS4766
-212.110.153.56:score=60,country=UA,asn=AS24685
 45.131.195.219:score=60,country=US,asn=AS62240
 2.90.91.105:score=60,country=SA,asn=AS39891
 35.210.119.249:score=60,country=BE,asn=AS43515
@@ -8288,6 +8395,7 @@
 197.158.20.81:score=60,country=MZ,asn=AS30619
 95.133.160.94:score=60,country=RO,asn=AS200651
 41.223.139.111:score=60,country=NG,asn=AS37077
+103.109.213.254:score=60,country=BD,asn=AS135346
 197.158.20.72:score=60,country=MZ,asn=AS30619
 185.42.212.207:score=60,country=IR,asn=AS204203
 178.105.191.27:score=60,country=DE,asn=AS24940
@@ -8306,8 +8414,6 @@
 87.236.146.179:score=60,country=CZ,asn=AS62212
 45.181.197.4:score=60,country=BR,asn=AS269197
 180.93.230.74:score=60,country=VN,asn=AS7602
-49.229.72.68:score=60,country=TH,asn=AS45458
-64.227.158.204:score=60,country=IN,asn=AS14061
 206.245.153.129:score=60,country=NL,asn=AS211019
 120.53.228.231:score=60,country=CN,asn=AS45090
 123.165.83.172:score=60,country=CN,asn=AS4134
@@ -8344,7 +8450,6 @@
 96.225.102.181:score=60,country=US,asn=AS701
 187.94.255.209:score=60,country=BR,asn=AS262766
 128.0.137.76:score=60,country=RU,asn=AS25513
-116.49.244.155:score=60,country=HK,asn=AS4760
 185.192.71.111:score=60,country=GB,asn=AS206092
 104.28.237.111:score=60,country=US,asn=AS13335
 104.28.205.111:score=60,country=US,asn=AS13335
@@ -8428,6 +8533,7 @@
 190.66.66.239:score=60,country=CO,asn=AS3816
 57.154.25.149:score=60,country=US,asn=AS8075
 23.101.145.208:score=60,country=US,asn=AS8075
+179.43.171.130:score=60,country=CH,asn=AS51852
 194.44.96.208:score=60,country=UA,asn=AS59497
 154.124.43.217:score=60,country=SN,asn=AS8346
 182.44.4.202:score=60,country=CN,asn=AS58519
@@ -8527,7 +8633,6 @@
 207.154.250.116:score=60,country=DE,asn=AS14061
 34.62.190.82:score=60,country=BE,asn=AS396982
 161.35.70.152:score=60,country=DE,asn=AS14061
-211.240.117.200:score=60,country=KR,asn=AS4663
 41.138.96.126:score=60,country=BF,asn=AS25543
 151.33.231.11:score=60,country=IT,asn=AS1267
 193.47.62.112:score=60,country=AD,asn=AS216014
@@ -8575,7 +8680,6 @@
 216.147.123.116:score=60,country=AZ,asn=AS14593
 117.242.204.107:score=60,country=IN,asn=AS9829
 172.245.89.35:score=60,country=US,asn=AS36352
-40.76.121.113:score=60,country=US,asn=AS8075
 117.211.2.133:score=60,country=IN,asn=AS9829
 122.178.15.240:score=60,country=IN,asn=AS24560
 43.157.188.74:score=60,country=BR,asn=AS132203
@@ -8595,7 +8699,6 @@
 216.244.255.180:score=60,country=AR,asn=AS10617
 156.225.1.64:score=60,country=HK,asn=AS9465
 47.88.87.97:score=60,country=US,asn=AS45102
-35.210.41.8:score=60,country=BE,asn=AS43515
 35.210.237.56:score=60,country=BE,asn=AS43515
 35.210.53.51:score=60,country=BE,asn=AS43515
 35.210.198.165:score=60,country=BE,asn=AS43515
@@ -8618,7 +8721,6 @@
 14.102.84.83:score=60,country=ID,asn=AS137409
 170.245.251.51:score=60,country=BR,asn=AS266032
 193.111.235.143:score=60,country=IR,asn=AS210820
-103.147.40.248:score=60,country=BD,asn=AS139915
 78.142.231.126:score=60,country=NL,asn=AS3214
 34.34.177.236:score=60,country=BE,asn=AS396982
 34.62.23.77:score=60,country=BE,asn=AS396982
@@ -8678,7 +8780,6 @@
 34.80.149.227:score=60,country=TW,asn=AS396982
 154.85.40.235:score=60,country=US,asn=AS55967
 126.209.79.232:score=60,country=PH,asn=AS135607
-34.156.239.117:score=60,country=BE,asn=AS396982
 95.190.75.119:score=60,country=RU,asn=AS12389
 176.65.132.42:score=60,country=NL,asn=AS197170
 85.208.156.67:score=60,country=US,asn=AS40021
@@ -8696,19 +8797,28 @@
 167.99.151.152:score=60,country=US,asn=AS14061
 35.210.112.129:score=60,country=BE,asn=AS43515
 45.74.28.163:score=60,country=NL,asn=AS219326
+164.90.234.249:score=60,country=DE,asn=AS14061
 102.135.110.39:score=60,country=US,asn=AS219509
 170.64.147.66:score=60,country=AU,asn=AS14061
 181.224.223.242:score=60,country=AR,asn=AS272090
+85.11.167.33:score=60,country=NL,asn=AS197170
 103.31.100.165:score=60,country=PK,asn=AS9541
 153.117.34.223:score=60,country=PK,asn=AS9541
 130.49.171.102:score=60,country=UZ,asn=AS43647
 106.51.174.122:score=60,country=IN,asn=AS24309
+34.35.115.180:score=60,country=ZA,asn=AS396982
 219.155.208.109:score=60,country=CN,asn=AS4837
+34.174.95.55:score=60,country=US,asn=AS396982
+34.175.255.169:score=60,country=ES,asn=AS396982
 199.245.176.42:score=60,country=US,asn=AS213186
 179.157.226.178:score=60,country=BR,asn=AS28573
+85.155.14.97:score=60,country=NL,asn=AS199457
+34.38.10.57:score=60,country=BE,asn=AS396982
 186.14.13.60:score=60,country=VE,asn=AS21826
+34.68.5.146:score=60,country=US,asn=AS396982
 182.44.10.126:score=60,country=CN,asn=AS58519
 185.177.190.103:score=60,country=UA,asn=AS51784
+34.217.33.214:score=60,country=US,asn=AS16509
 50.6.206.62:score=60,country=US,asn=AS31898
 179.96.190.10:score=60,country=BR,asn=AS52711
 37.54.33.90:score=60,country=UA,asn=AS6849
@@ -8721,6 +8831,23 @@
 178.161.70.39:score=60,country=KW,asn=AS42961
 170.239.84.32:score=60,country=CL,asn=AS52368
 181.80.25.20:score=60,country=AR,asn=AS7303
+206.189.44.37:score=60,country=SG,asn=AS14061
+165.22.253.81:score=60,country=SG,asn=AS14061
+143.198.220.164:score=60,country=SG,asn=AS14061
+159.89.203.170:score=60,country=SG,asn=AS14061
+167.71.198.30:score=60,country=SG,asn=AS14061
+206.189.38.142:score=60,country=SG,asn=AS14061
+157.230.46.73:score=60,country=SG,asn=AS14061
+153.117.13.232:score=60,country=PK,asn=AS9541
+167.71.198.36:score=60,country=SG,asn=AS14061
+139.59.100.150:score=60,country=SG,asn=AS14061
+177.106.60.193:score=60,country=BR,asn=AS53006
+46.135.107.228:score=60,country=CZ,asn=AS16019
+2.63.200.155:score=60,country=RU,asn=AS12389
+103.214.74.138:score=60,country=JP,asn=unknown
+153.117.15.242:score=60,country=PK,asn=unknown
+200.8.56.68:score=60,country=VE,asn=unknown
+187.31.100.0:score=60,country=BR,asn=unknown
 20.64.98.50:score=59,country=US,asn=AS8075
 177.104.137.235:score=59,country=BR,asn=AS53107
 34.38.252.135:score=59,country=BE,asn=AS396982
@@ -9563,7 +9690,6 @@
 101.53.225.79:score=50,country=PK,asn=AS9541
 109.187.228.57:score=50,country=RU,asn=AS28812
 153.117.68.236:score=50,country=PK,asn=AS9541
-153.117.15.160:score=50,country=PK,asn=AS9541
 27.19.237.31:score=50,country=CN,asn=AS137266
 115.63.52.247:score=50,country=CN,asn=AS4837
 39.34.187.244:score=50,country=PK,asn=AS132165
@@ -9655,6 +9781,7 @@
 154.94.236.165:score=50,country=US,asn=AS401701
 35.243.96.37:score=50,country=JP,asn=AS396982
 35.238.47.216:score=50,country=US,asn=AS396982
+20.127.165.112:score=50,country=US,asn=AS8075
 120.230.180.176:score=50,country=CN,asn=AS9808
 209.99.191.148:score=50,country=CH,asn=AS402253
 113.89.55.11:score=50,country=CN,asn=AS4134
@@ -10110,6 +10237,7 @@
 38.43.254.168:score=46,country=VE,asn=AS269820
 78.182.164.59:score=46,country=TR,asn=AS9121
 91.211.134.164:score=46,country=UA,asn=AS48589
+177.70.171.157:score=46,country=BR,asn=AS53019
 109.78.107.38:score=46,country=IE,asn=AS15502
 210.195.155.221:score=46,country=MY,asn=AS4788
 123.117.152.61:score=46,country=CN,asn=AS4808
@@ -10162,6 +10290,7 @@
 115.216.112.56:score=46,country=CN,asn=AS4134
 45.14.225.216:score=46,country=NL,asn=AS62068
 86.104.84.103:score=46,country=IR,asn=AS58224
+177.70.171.156:score=46,country=BR,asn=AS53019
 79.127.13.31:score=46,country=IR,asn=AS43754
 82.229.17.147:score=46,country=FR,asn=AS12322
 27.211.61.169:score=46,country=CN,asn=AS4837
@@ -10197,7 +10326,6 @@
 34.81.202.138:score=45,country=TW,asn=AS396982
 174.138.91.191:score=45,country=US,asn=AS14061
 196.251.102.77:score=45,country=FR,asn=AS403005
-179.43.171.130:score=45,country=CH,asn=AS51852
 136.118.113.152:score=45,country=US,asn=AS396982
 34.182.196.139:score=45,country=US,asn=AS396982
 34.23.111.248:score=45,country=US,asn=AS396982
@@ -10226,6 +10354,7 @@
 37.19.220.195:score=45,country=US,asn=AS212238
 118.24.78.208:score=45,country=CN,asn=AS45090
 134.122.76.100:score=45,country=DE,asn=AS14061
+172.169.239.50:score=45,country=US,asn=AS8075
 41.90.100.147:score=44,country=KE,asn=AS37061
 121.229.191.90:score=44,country=CN,asn=AS134756
 190.60.242.28:score=44,country=CO,asn=AS18747
@@ -11362,3 +11491,9 @@
 103.106.103.225:score=40,country=IN,asn=AS137144
 154.125.253.191:score=40,country=SN,asn=AS8346
 154.124.67.109:score=40,country=SN,asn=AS8346
+77.239.124.247:score=40,country=FR,asn=AS198364
+182.10.168.164:score=40,country=ID,asn=AS23693
+129.121.147.3:score=40,country=SG,asn=AS31898
+213.232.114.108:score=40,country=NL,asn=AS3214
+187.170.156.131:score=40,country=MX,asn=AS8151
+77.239.124.214:score=40,country=FR,asn=AS198364
