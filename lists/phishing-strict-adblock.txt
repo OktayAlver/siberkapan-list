@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-17T05:45:34Z
+! Last modified: 2026-12-17T12:46:32Z
 ! Expires: 6 hours
-! Number of entries: 772
+! Number of entries: 780
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -145,9 +145,11 @@
 ||hepsiburada.islemsepetler-20.sbs^
 ||hepsiburada.jetilanservisim.online^
 ||hepsiburada.kotsovolos.pl11118.top^
+||hepsiburada.legami.dk-zamowienie920745.top^
 ||hepsiburada.mediaworld.dk-zamowienie920745.top^
 ||hepsiburada.mediaworld.pl11118.top^
 ||hepsiburada.online-alisveris-onayin15.sbs^
+||hepsiburada.online-alisveris-onayin19.sbs^
 ||hepsiburada.pl11118.top^
 ||hepsiburada.sahibinden-get-ilan.cyou^
 ||hepsiburada.sephora.dk-zamowienie920745.top^
@@ -363,6 +365,7 @@
 ||sahibinden-get.islemsepetler-25.sbs^
 ||sahibinden-get.mobilservisler-8.sbs^
 ||sahibinden-get.online-alisveris-onayin15.sbs^
+||sahibinden-get.online-alisveris-onayin19.sbs^
 ||sahibinden-get.servis-islemleri-guvende-22.sbs^
 ||sahibinden-get.servis-islemleri-guvende-26.sbs^
 ||sahibinden-get.servis-islemleri-guvende-37.sbs^
@@ -488,9 +491,11 @@
 ||trendyol.kargo-takip.site^
 ||trendyol.kotsovolos.pl11118.top^
 ||trendyol.ladyistanbul.shop^
+||trendyol.legami.dk-zamowienie920745.top^
 ||trendyol.mediaworld.dk-zamowienie920745.top^
 ||trendyol.mediaworld.pl11118.top^
 ||trendyol.online-alisveris-onayin15.sbs^
+||trendyol.online-alisveris-onayin19.sbs^
 ||trendyol.onlinealisveris.live^
 ||trendyol.patai.tech^
 ||trendyol.pl11118.top^
@@ -547,6 +552,7 @@
 ||turkcell.islemsepetler-20.sbs^
 ||turkcell.islemsepetler-25.sbs^
 ||turkcell.online-alisveris-onayin15.sbs^
+||turkcell.online-alisveris-onayin19.sbs^
 ||turkcell.servis-islemleri-guvende-22.sbs^
 ||turkcell.servis-islemleri-guvende-26.sbs^
 ||turkcell.servis-islemleri-guvende-37.sbs^
@@ -590,6 +596,7 @@
 ||turktelekom.jetilanservisim.online^
 ||turktelekom.montajdestek.com^
 ||turktelekom.online-alisveris-onayin15.sbs^
+||turktelekom.online-alisveris-onayin19.sbs^
 ||turktelekom.servis-islemleri-guvende-22.sbs^
 ||turktelekom.servis-islemleri-guvende-26.sbs^
 ||turktelekom.servis-islemleri-guvende-37.sbs^
@@ -758,6 +765,7 @@
 ||yurtici-kargo.islemsepetler-15.sbs^
 ||yurtici-kargo.islemsepetler-25.sbs^
 ||yurtici-kargo.online-alisveris-onayin15.sbs^
+||yurtici-kargo.online-alisveris-onayin19.sbs^
 ||yurtici-kargo.sahibinden-get-ilan.cyou^
 ||yurtici-kargo.servis-islemleri-guvende-22.sbs^
 ||yurtici-kargo.servis-islemleri-guvende-26.sbs^
