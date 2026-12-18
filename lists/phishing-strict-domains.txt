@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-17T21:59:51Z
+# Last modified: 2026-12-18T05:12:58Z
 # Expires: 6 hours
-# Number of entries: 793
+# Number of entries: 794
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -388,6 +388,7 @@ sahibinden-get.siparisislemleri.com
 sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
 sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
 sahibinden-getilan.webtr-islemler-tr-getalisveris.online
+sahibinden-guvenli-alisveris-sistemi.com
 sahibinden-ilan.ileservishzmetleri.sbs
 sahibinden-online-sozlesme.sartlarimiz.sbs
 sahibinden-param-guvende-get-lin.limandeniz.site
@@ -397,7 +398,6 @@ sahibinden-param-guvende.ilan-siparishzmetleri.sbs
 sahibinden-paramguvende-al-get.limandeniz.site
 sahibinden-paramguvende.limandeniz.site
 sahibinden-sepet.guvendesepetimnet.shop
-sahibinden-sepet.guvendesistemnet.shop
 sahibinden-sepet.guvendesistemnet.store
 sahibinden-sepet.onlinesepetimde.shop
 sahibinden-sepet.sepetimonaycom.surf
@@ -725,6 +725,7 @@ www.sahibinden-get.mobilservisler-8.sbs
 www.sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
 www.sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
 www.sahibinden-getilan.webtr-islemler-tr-getalisveris.online
+www.sahibinden-guvenli-alisveris-sistemi.com
 www.sahibinden-param-guvende.ilan-servisi-tr.online
 www.sahibinden-param-guvende.ilan-servisi.online
 www.sahibinden.mobil-odemesepeti822.com
