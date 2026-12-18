@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-18T05:12:58Z
+! Last modified: 2026-12-18T12:36:38Z
 ! Expires: 6 hours
-! Number of entries: 794
+! Number of entries: 802
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -119,6 +119,7 @@
 ||hepsiburada.alisveris-sepeti-guvende-30.sbs^
 ||hepsiburada.alisverisepet-islem-10.sbs^
 ||hepsiburada.alisverisepetler-10.sbs^
+||hepsiburada.americanas.pl11118.top^
 ||hepsiburada.apps.tecof.site^
 ||hepsiburada.cyon.site^
 ||hepsiburada.dk-zamowienie920745.top^
@@ -152,6 +153,7 @@
 ||hepsiburada.online-alisveris-onayin15.sbs^
 ||hepsiburada.online-alisveris-onayin19.sbs^
 ||hepsiburada.online-alisveris-onayin22.sbs^
+||hepsiburada.online-alisveris-onayin31.sbs^
 ||hepsiburada.pl11118.top^
 ||hepsiburada.sahibinden-get-ilan.cyou^
 ||hepsiburada.sephora.dk-zamowienie920745.top^
@@ -371,6 +373,7 @@
 ||sahibinden-get.online-alisveris-onayin15.sbs^
 ||sahibinden-get.online-alisveris-onayin19.sbs^
 ||sahibinden-get.online-alisveris-onayin22.sbs^
+||sahibinden-get.online-alisveris-onayin31.sbs^
 ||sahibinden-get.servis-islemleri-guvende-22.sbs^
 ||sahibinden-get.servis-islemleri-guvende-26.sbs^
 ||sahibinden-get.servis-islemleri-guvende-37.sbs^
@@ -404,8 +407,8 @@
 ||sahibinden-sepet.sepetteonline.click^
 ||sahibinden-sepet.sepetteonline.online^
 ||sahibinden-sepet.sepetteonline.store^
-||sahibinden-sepetim.guvendesistemnet.shop^
 ||sahibinden-sepetim.sepetimdeonline.shop^
+||sahibinden-sepetim.sepettesistemnet.store^
 ||sahibinden-siparis.guvendesepetim.online^
 ||sahibinden-verification.cfd^
 ||sahibinden-verification.sbs^
@@ -460,6 +463,7 @@
 ||trendyol.alisveris-sepetinde-10.sbs^
 ||trendyol.alisverisepet-islem-10.sbs^
 ||trendyol.alisverisepetler-10.sbs^
+||trendyol.americanas.pl11118.top^
 ||trendyol.apps.tecof.site^
 ||trendyol.bilgi.sbs^
 ||trendyol.dk-zamowienie920745.top^
@@ -503,6 +507,7 @@
 ||trendyol.online-alisveris-onayin15.sbs^
 ||trendyol.online-alisveris-onayin19.sbs^
 ||trendyol.online-alisveris-onayin22.sbs^
+||trendyol.online-alisveris-onayin31.sbs^
 ||trendyol.onlinealisveris.live^
 ||trendyol.patai.tech^
 ||trendyol.pl11118.top^
@@ -561,6 +566,7 @@
 ||turkcell.online-alisveris-onayin15.sbs^
 ||turkcell.online-alisveris-onayin19.sbs^
 ||turkcell.online-alisveris-onayin22.sbs^
+||turkcell.online-alisveris-onayin31.sbs^
 ||turkcell.servis-islemleri-guvende-22.sbs^
 ||turkcell.servis-islemleri-guvende-26.sbs^
 ||turkcell.servis-islemleri-guvende-37.sbs^
@@ -606,6 +612,7 @@
 ||turktelekom.online-alisveris-onayin15.sbs^
 ||turktelekom.online-alisveris-onayin19.sbs^
 ||turktelekom.online-alisveris-onayin22.sbs^
+||turktelekom.online-alisveris-onayin31.sbs^
 ||turktelekom.servis-islemleri-guvende-22.sbs^
 ||turktelekom.servis-islemleri-guvende-26.sbs^
 ||turktelekom.servis-islemleri-guvende-37.sbs^
@@ -780,6 +787,7 @@
 ||yurtici-kargo.online-alisveris-onayin15.sbs^
 ||yurtici-kargo.online-alisveris-onayin19.sbs^
 ||yurtici-kargo.online-alisveris-onayin22.sbs^
+||yurtici-kargo.online-alisveris-onayin31.sbs^
 ||yurtici-kargo.sahibinden-get-ilan.cyou^
 ||yurtici-kargo.servis-islemleri-guvende-22.sbs^
 ||yurtici-kargo.servis-islemleri-guvende-26.sbs^
