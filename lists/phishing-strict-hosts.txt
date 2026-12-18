@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-18T12:36:38Z
+# Last modified: 2026-12-18T21:49:49Z
 # Expires: 6 hours
-# Number of entries: 802
+# Number of entries: 816
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -20,12 +20,15 @@
 0.0.0.0 76543210hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 876543210hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 9876543210hepsiburada.douglasitaly.dk-zamowienie920745.top
+0.0.0.0 a101.get-sahibinden.online
 0.0.0.0 a101.sahibinden-get-ilan.cyou
 0.0.0.0 akbank-odeme.online
 0.0.0.0 akbank-trkiye.top
+0.0.0.0 amazon.get-sahibinden.online
 0.0.0.0 amazon.sahibinden-get-ilan.cyou
 0.0.0.0 api-trendyol.patai.tech
 0.0.0.0 araba--paribu.live
+0.0.0.0 aras-kargo.get-sahibinden.online
 0.0.0.0 aras-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 araskargo.apps.tecof.site
 0.0.0.0 araskargo.sol.site
@@ -70,6 +73,7 @@
 0.0.0.0 denizbank.bonusbasvur.cfd
 0.0.0.0 denizbank.turkiyecep.cfd
 0.0.0.0 destek-binance.com
+0.0.0.0 dolap.get-sahibinden.online
 0.0.0.0 dolap.sahibinden-get-ilan.cyou
 0.0.0.0 edevlet-hesap.com
 0.0.0.0 edevlet-system.live
@@ -127,6 +131,7 @@
 0.0.0.0 hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.e-hizmetler-35.sbs
 0.0.0.0 hepsiburada.e-hizmetler-40.sbs
+0.0.0.0 hepsiburada.get-sahibinden.online
 0.0.0.0 hepsiburada.getbonus.shop
 0.0.0.0 hepsiburada.guvenli-siparis-onay-15.sbs
 0.0.0.0 hepsiburada.guvenli-siparis-onay-25.sbs
@@ -154,6 +159,7 @@
 0.0.0.0 hepsiburada.online-alisveris-onayin19.sbs
 0.0.0.0 hepsiburada.online-alisveris-onayin22.sbs
 0.0.0.0 hepsiburada.online-alisveris-onayin31.sbs
+0.0.0.0 hepsiburada.oreon.sbs
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.sahibinden-get-ilan.cyou
 0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
@@ -181,13 +187,13 @@
 0.0.0.0 kuveytturk-vision.optade.online
 0.0.0.0 kuveytturk.optade.online
 0.0.0.0 lcwaikikii.shop
+0.0.0.0 letgo.get-sahibinden.online
 0.0.0.0 letgo.sahibinden-get-ilan.cyou
 0.0.0.0 login-binance.app
 0.0.0.0 login.abc-binance.com.cn
 0.0.0.0 login.binance-logins.com
 0.0.0.0 login.binance-th.work
 0.0.0.0 login.binance3.com
-0.0.0.0 login.k-binance.com.cn
 0.0.0.0 login.oop-binance.com.cn
 0.0.0.0 login.ppq-binance.com.cn
 0.0.0.0 login.vodafone-assistenza-ygn.cyou
@@ -201,6 +207,7 @@
 0.0.0.0 mail.hepsiburada.cyon.site
 0.0.0.0 mail.sahibinden-param-guvende.ilan-servisi-tr.online
 0.0.0.0 mail.sahibinden-param-guvende.ilan-servisi.online
+0.0.0.0 mediamarkt.get-sahibinden.online
 0.0.0.0 mediamarkt.sahibinden-get-ilan.cyou
 0.0.0.0 mhrs-art.fun
 0.0.0.0 mhrs-frager.sbs
@@ -332,9 +339,12 @@
 0.0.0.0 pazarama.siparislerkapida.com
 0.0.0.0 pazarama.siparislerkapimda.com
 0.0.0.0 pazaramakapinda.com
+0.0.0.0 ptt-kargo.get-sahibinden.online
 0.0.0.0 ptt-kargo.sahibinden-get-ilan.cyou
+0.0.0.0 pttavm.get-sahibinden.online
 0.0.0.0 pttavm.sahibinden-get-ilan.cyou
 0.0.0.0 s-sahibinden.xyz
+0.0.0.0 s.get-sahibinden.online
 0.0.0.0 sa-trendyol.shop
 0.0.0.0 sahibinden-cmqvns.info
 0.0.0.0 sahibinden-get-ilan.cyou
@@ -448,6 +458,7 @@
 0.0.0.0 sponsorlu-paribu.live
 0.0.0.0 staging.qnb-update-dv.com
 0.0.0.0 staging.qnb-update-iz.com
+0.0.0.0 surat-kargo.get-sahibinden.online
 0.0.0.0 surat-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 test.qnb-new-update.com
 0.0.0.0 test.qnb-update-cards.com
@@ -471,6 +482,7 @@
 0.0.0.0 trendyol.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 trendyol.e-hizmetler-35.sbs
 0.0.0.0 trendyol.e-hizmetler-40.sbs
+0.0.0.0 trendyol.get-sahibinden.online
 0.0.0.0 trendyol.getbonus.shop
 0.0.0.0 trendyol.guvendealisveris.shop
 0.0.0.0 trendyol.guvendesiparis.online
@@ -509,6 +521,7 @@
 0.0.0.0 trendyol.online-alisveris-onayin22.sbs
 0.0.0.0 trendyol.online-alisveris-onayin31.sbs
 0.0.0.0 trendyol.onlinealisveris.live
+0.0.0.0 trendyol.oreon.sbs
 0.0.0.0 trendyol.patai.tech
 0.0.0.0 trendyol.pl11118.top
 0.0.0.0 trendyol.sahibinden-get-ilan.cyou
@@ -767,6 +780,7 @@
 0.0.0.0 yurtici-kargo.alisverisepetler-10.sbs
 0.0.0.0 yurtici-kargo.e-hizmetler-35.sbs
 0.0.0.0 yurtici-kargo.e-hizmetler-40.sbs
+0.0.0.0 yurtici-kargo.get-sahibinden.online
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-15.sbs
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-25.sbs
 0.0.0.0 yurtici-kargo.guvenli-siparis-onay-30.sbs

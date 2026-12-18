@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-18T12:36:37Z
+# Last modified: 2026-12-18T21:49:49Z
 # Expires: 6 hours
-# Number of entries: 802
+# Number of entries: 816
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -20,12 +20,15 @@
 76543210hepsiburada.douglasitaly.dk-zamowienie920745.top
 876543210hepsiburada.douglasitaly.dk-zamowienie920745.top
 9876543210hepsiburada.douglasitaly.dk-zamowienie920745.top
+a101.get-sahibinden.online
 a101.sahibinden-get-ilan.cyou
 akbank-odeme.online
 akbank-trkiye.top
+amazon.get-sahibinden.online
 amazon.sahibinden-get-ilan.cyou
 api-trendyol.patai.tech
 araba--paribu.live
+aras-kargo.get-sahibinden.online
 aras-kargo.sahibinden-get-ilan.cyou
 araskargo.apps.tecof.site
 araskargo.sol.site
@@ -70,6 +73,7 @@ denizbank-sync.com
 denizbank.bonusbasvur.cfd
 denizbank.turkiyecep.cfd
 destek-binance.com
+dolap.get-sahibinden.online
 dolap.sahibinden-get-ilan.cyou
 edevlet-hesap.com
 edevlet-system.live
@@ -127,6 +131,7 @@ hepsiburada.docmorris.pl11118.top
 hepsiburada.douglasitaly.dk-zamowienie920745.top
 hepsiburada.e-hizmetler-35.sbs
 hepsiburada.e-hizmetler-40.sbs
+hepsiburada.get-sahibinden.online
 hepsiburada.getbonus.shop
 hepsiburada.guvenli-siparis-onay-15.sbs
 hepsiburada.guvenli-siparis-onay-25.sbs
@@ -154,6 +159,7 @@ hepsiburada.online-alisveris-onayin15.sbs
 hepsiburada.online-alisveris-onayin19.sbs
 hepsiburada.online-alisveris-onayin22.sbs
 hepsiburada.online-alisveris-onayin31.sbs
+hepsiburada.oreon.sbs
 hepsiburada.pl11118.top
 hepsiburada.sahibinden-get-ilan.cyou
 hepsiburada.sephora.dk-zamowienie920745.top
@@ -181,13 +187,13 @@ kuveytturk-api.nightwatch.live
 kuveytturk-vision.optade.online
 kuveytturk.optade.online
 lcwaikikii.shop
+letgo.get-sahibinden.online
 letgo.sahibinden-get-ilan.cyou
 login-binance.app
 login.abc-binance.com.cn
 login.binance-logins.com
 login.binance-th.work
 login.binance3.com
-login.k-binance.com.cn
 login.oop-binance.com.cn
 login.ppq-binance.com.cn
 login.vodafone-assistenza-ygn.cyou
@@ -201,6 +207,7 @@ mail.halkbank-intl.com
 mail.hepsiburada.cyon.site
 mail.sahibinden-param-guvende.ilan-servisi-tr.online
 mail.sahibinden-param-guvende.ilan-servisi.online
+mediamarkt.get-sahibinden.online
 mediamarkt.sahibinden-get-ilan.cyou
 mhrs-art.fun
 mhrs-frager.sbs
@@ -332,9 +339,12 @@ pazarama.siparisislemleri.com
 pazarama.siparislerkapida.com
 pazarama.siparislerkapimda.com
 pazaramakapinda.com
+ptt-kargo.get-sahibinden.online
 ptt-kargo.sahibinden-get-ilan.cyou
+pttavm.get-sahibinden.online
 pttavm.sahibinden-get-ilan.cyou
 s-sahibinden.xyz
+s.get-sahibinden.online
 sa-trendyol.shop
 sahibinden-cmqvns.info
 sahibinden-get-ilan.cyou
@@ -448,6 +458,7 @@ sponsorlu-cekilis-paribu.online
 sponsorlu-paribu.live
 staging.qnb-update-dv.com
 staging.qnb-update-iz.com
+surat-kargo.get-sahibinden.online
 surat-kargo.sahibinden-get-ilan.cyou
 test.qnb-new-update.com
 test.qnb-update-cards.com
@@ -471,6 +482,7 @@ trendyol.docmorris.pl11118.top
 trendyol.douglasitaly.dk-zamowienie920745.top
 trendyol.e-hizmetler-35.sbs
 trendyol.e-hizmetler-40.sbs
+trendyol.get-sahibinden.online
 trendyol.getbonus.shop
 trendyol.guvendealisveris.shop
 trendyol.guvendesiparis.online
@@ -509,6 +521,7 @@ trendyol.online-alisveris-onayin19.sbs
 trendyol.online-alisveris-onayin22.sbs
 trendyol.online-alisveris-onayin31.sbs
 trendyol.onlinealisveris.live
+trendyol.oreon.sbs
 trendyol.patai.tech
 trendyol.pl11118.top
 trendyol.sahibinden-get-ilan.cyou
@@ -767,6 +780,7 @@ yurtici-kargo.alisverisepet-islem-10.sbs
 yurtici-kargo.alisverisepetler-10.sbs
 yurtici-kargo.e-hizmetler-35.sbs
 yurtici-kargo.e-hizmetler-40.sbs
+yurtici-kargo.get-sahibinden.online
 yurtici-kargo.guvenli-siparis-onay-15.sbs
 yurtici-kargo.guvenli-siparis-onay-25.sbs
 yurtici-kargo.guvenli-siparis-onay-30.sbs
