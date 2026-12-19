@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-19T11:57:03Z
+# Last modified: 2026-12-19T16:58:30Z
 # Expires: 6 hours
-# Number of entries: 813
+# Number of entries: 812
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -401,7 +401,6 @@
 0.0.0.0 sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
 0.0.0.0 sahibinden-getilan.webtr-islemler-tr-getalisveris.online
 0.0.0.0 sahibinden-guvenli-alisveris-sistemi.com
-0.0.0.0 sahibinden-ilan.ileservishzmetleri.sbs
 0.0.0.0 sahibinden-online-sozlesme.sartlarimiz.sbs
 0.0.0.0 sahibinden-param-guvende-get-lin.limandeniz.site
 0.0.0.0 sahibinden-param-guvende.ilan-servisi-tr.online
@@ -491,7 +490,6 @@
 0.0.0.0 trendyol.guvenlihizmet.shop
 0.0.0.0 trendyol.hemen-al-islem.sbs
 0.0.0.0 trendyol.ilanservis-odemehizmetler.online
-0.0.0.0 trendyol.ileservishzmetleri.sbs
 0.0.0.0 trendyol.ishhar.site
 0.0.0.0 trendyol.islem-ticaret-sepet-45.sbs
 0.0.0.0 trendyol.islem-ticaret-sepet-64.sbs
@@ -700,6 +698,7 @@
 0.0.0.0 www.hepsiburada.dk-zamowienie920745.top
 0.0.0.0 www.hepsiburada.pl11118.top
 0.0.0.0 www.internetbireysel-sube-acikdenizv2denizbank.com
+0.0.0.0 www.isbankasi24.com
 0.0.0.0 www.kurumsal-denizbank.com
 0.0.0.0 www.kurumsal-ziraatbank.com
 0.0.0.0 www.login.vodafone-assistenza-ygn.cyou
