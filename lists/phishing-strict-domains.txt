@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-18T21:49:49Z
+# Last modified: 2026-12-19T05:01:33Z
 # Expires: 6 hours
-# Number of entries: 816
+# Number of entries: 813
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -206,7 +206,6 @@ loginbinance-tr.online
 mail.halkbank-intl.com
 mail.hepsiburada.cyon.site
 mail.sahibinden-param-guvende.ilan-servisi-tr.online
-mail.sahibinden-param-guvende.ilan-servisi.online
 mediamarkt.get-sahibinden.online
 mediamarkt.sahibinden-get-ilan.cyou
 mhrs-art.fun
@@ -406,7 +405,6 @@ sahibinden-ilan.ileservishzmetleri.sbs
 sahibinden-online-sozlesme.sartlarimiz.sbs
 sahibinden-param-guvende-get-lin.limandeniz.site
 sahibinden-param-guvende.ilan-servisi-tr.online
-sahibinden-param-guvende.ilan-servisi.online
 sahibinden-param-guvende.ilan-siparishzmetleri.sbs
 sahibinden-paramguvende-al-get.limandeniz.site
 sahibinden-paramguvende.limandeniz.site
@@ -747,7 +745,6 @@ www.sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
 www.sahibinden-getilan.webtr-islemler-tr-getalisveris.online
 www.sahibinden-guvenli-alisveris-sistemi.com
 www.sahibinden-param-guvende.ilan-servisi-tr.online
-www.sahibinden-param-guvende.ilan-servisi.online
 www.sahibinden.mobil-odemesepeti822.com
 www.sahibinden.mobilsepetin-tr.online
 www.seller-trendyol.shop
