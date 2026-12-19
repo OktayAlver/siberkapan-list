@@ -5,7 +5,7 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-19T05:03:06Z
+# Last modified: 2026-12-19T11:57:03Z
 # Expires: 6 hours
 # Number of entries: 813
 #
