@@ -1,5 +1,5 @@
 # SiberKapan FortiGate Feed - Community Submitted IPs
 # https://siberkapan.org/fortigate-feed
-# Generated: 2026-12-20 04:53 UTC
+# Generated: 2026-12-20 12:04 UTC
 # Total: 0
 #

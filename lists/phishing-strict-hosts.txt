@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-20T04:53:20Z
+# Last modified: 2026-12-20T12:04:32Z
 # Expires: 6 hours
-# Number of entries: 813
+# Number of entries: 817
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -128,6 +128,7 @@
 0.0.0.0 hepsiburada.apps.tecof.site
 0.0.0.0 hepsiburada.cyon.site
 0.0.0.0 hepsiburada.dk-zamowienie920745.top
+0.0.0.0 hepsiburada.docmorris.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.docmorris.pl11118.top
 0.0.0.0 hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.e-hizmetler-35.sbs
@@ -217,6 +218,7 @@
 0.0.0.0 mhrs-yenidenoo.sbs
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
+0.0.0.0 odemefinansbank.ph
 0.0.0.0 online-garanti-kredi-basvuru.net
 0.0.0.0 onlinecont-garantibbva.com
 0.0.0.0 onlineuat.ziraatbank-sa.com
@@ -344,6 +346,7 @@
 0.0.0.0 ptt-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 pttavm.get-sahibinden.online
 0.0.0.0 pttavm.sahibinden-get-ilan.cyou
+0.0.0.0 qnbfinansbankcepte.ph
 0.0.0.0 s-sahibinden.xyz
 0.0.0.0 s.get-sahibinden.online
 0.0.0.0 sa-trendyol.shop
@@ -476,6 +479,7 @@
 0.0.0.0 trendyol.apps.tecof.site
 0.0.0.0 trendyol.bilgi.sbs
 0.0.0.0 trendyol.dk-zamowienie920745.top
+0.0.0.0 trendyol.docmorris.dk-zamowienie920745.top
 0.0.0.0 trendyol.docmorris.pl11118.top
 0.0.0.0 trendyol.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 trendyol.e-hizmetler-35.sbs
