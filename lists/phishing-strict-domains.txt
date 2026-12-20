@@ -5,7 +5,7 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-20T17:16:13Z
+# Last modified: 2026-12-20T21:31:17Z
 # Expires: 6 hours
 # Number of entries: 816
 #
@@ -646,7 +646,6 @@ verify.vodafone-topangebote.com
 verify.vodafone-topangebote.net
 vodafone-facturen.login-service.nl
 vodafone-master.limit-cash.com
-vodafone-term.secure-reviews.com
 vodafone.alisveris-sepet-guvende-15.sbs
 vodafone.alisveris-sepeti-guvende-20.sbs
 vodafone.alisveris-sepeti-guvende-25.sbs
@@ -814,6 +813,7 @@ yurtici-kargo.servisinguvenli-15.sbs
 yurtici-kargo.servisinguvenli-67.sbs
 yurtici-kargo.servisinguvenli-75.sbs
 yurtici-kargo.servisinguvenli-80.sbs
+zacrm.turkcell.exposide.online
 ziraat-bank-giris.online
 ziraat-ticari.kosgebkrediler.com
 ziraatbank-kktc.com
