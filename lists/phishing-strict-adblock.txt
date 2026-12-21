@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-21T05:29:02Z
+! Last modified: 2026-12-21T15:01:38Z
 ! Expires: 6 hours
-! Number of entries: 817
+! Number of entries: 819
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -175,6 +175,7 @@
 ||hepsiburada.servisinguvenli-75.sbs^
 ||hepsiburada.servisinguvenli-80.sbs^
 ||hepsiburada.sklavenitis.dk-zamowienie920745.top^
+||hepsiburada.sklavenitis.pl11118.top^
 ||hepsiburada1cdn.website^
 ||hizli-garanti-kredi.cloud^
 ||ingbank.doc-share.online^
@@ -541,6 +542,7 @@
 ||trendyol.sinifbutce.xyz^
 ||trendyol.sitecin.rest^
 ||trendyol.sklavenitis.dk-zamowienie920745.top^
+||trendyol.sklavenitis.pl11118.top^
 ||trendyol.ukus.site^
 ||trendyol.wefood.info^
 ||trendyol0.sbs^
