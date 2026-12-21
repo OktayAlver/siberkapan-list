@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-20T21:31:17Z
+# Last modified: 2026-12-21T05:22:08Z
 # Expires: 6 hours
-# Number of entries: 816
+# Number of entries: 817
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -208,6 +208,7 @@ loginbinance-tr.online
 mail.halkbank-intl.com
 mail.hepsiburada.cyon.site
 mail.sahibinden-param-guvende.ilan-servisi-tr.online
+mails-binance-secure.com
 mediamarkt.get-sahibinden.online
 mediamarkt.sahibinden-get-ilan.cyou
 mhrs-art.fun
