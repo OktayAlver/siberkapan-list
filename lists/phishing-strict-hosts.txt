@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-22T00:28:17Z
+# Last modified: 2026-12-22T13:54:08Z
 # Expires: 6 hours
-# Number of entries: 820
+# Number of entries: 823
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -127,6 +127,7 @@
 0.0.0.0 hepsiburada.alisverisepetler-10.sbs
 0.0.0.0 hepsiburada.americanas.pl11118.top
 0.0.0.0 hepsiburada.apps.tecof.site
+0.0.0.0 hepsiburada.coppel.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.cyon.site
 0.0.0.0 hepsiburada.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.docmorris.dk-zamowienie920745.top
@@ -426,6 +427,7 @@
 0.0.0.0 sahibinden-verification.cfd
 0.0.0.0 sahibinden-verification.sbs
 0.0.0.0 sahibinden.get-guvenliodeme.online
+0.0.0.0 sahibinden.guvende-ilans-get.xyz
 0.0.0.0 sahibinden.guvendealimlarimiz.com
 0.0.0.0 sahibinden.guvenli-odemeler.online
 0.0.0.0 sahibinden.guvenliodemeget.online
@@ -480,6 +482,7 @@
 0.0.0.0 trendyol.americanas.pl11118.top
 0.0.0.0 trendyol.apps.tecof.site
 0.0.0.0 trendyol.bilgi.sbs
+0.0.0.0 trendyol.coppel.dk-zamowienie920745.top
 0.0.0.0 trendyol.dk-zamowienie920745.top
 0.0.0.0 trendyol.docmorris.dk-zamowienie920745.top
 0.0.0.0 trendyol.docmorris.pl11118.top
