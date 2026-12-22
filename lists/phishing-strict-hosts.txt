@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-22T13:54:08Z
+# Last modified: 2026-12-22T22:59:50Z
 # Expires: 6 hours
-# Number of entries: 823
+# Number of entries: 829
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -163,6 +163,7 @@
 0.0.0.0 hepsiburada.online-alisveris-onayin19.sbs
 0.0.0.0 hepsiburada.online-alisveris-onayin22.sbs
 0.0.0.0 hepsiburada.online-alisveris-onayin31.sbs
+0.0.0.0 hepsiburada.online-alisveris-onayin457.sbs
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.sahibinden-get-ilan.cyou
 0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
@@ -181,6 +182,7 @@
 0.0.0.0 hepsiburada1cdn.website
 0.0.0.0 hizli-garanti-kredi.cloud
 0.0.0.0 ingbank.doc-share.online
+0.0.0.0 isbank-smartdoc.eforms.tech
 0.0.0.0 isbank.deepin.space
 0.0.0.0 isbankas.club
 0.0.0.0 isbankasi24.com
@@ -391,6 +393,7 @@
 0.0.0.0 sahibinden-get.online-alisveris-onayin19.sbs
 0.0.0.0 sahibinden-get.online-alisveris-onayin22.sbs
 0.0.0.0 sahibinden-get.online-alisveris-onayin31.sbs
+0.0.0.0 sahibinden-get.online-alisveris-onayin457.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-22.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-26.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -427,7 +430,6 @@
 0.0.0.0 sahibinden-verification.cfd
 0.0.0.0 sahibinden-verification.sbs
 0.0.0.0 sahibinden.get-guvenliodeme.online
-0.0.0.0 sahibinden.guvende-ilans-get.xyz
 0.0.0.0 sahibinden.guvendealimlarimiz.com
 0.0.0.0 sahibinden.guvenli-odemeler.online
 0.0.0.0 sahibinden.guvenliodemeget.online
@@ -526,6 +528,7 @@
 0.0.0.0 trendyol.online-alisveris-onayin19.sbs
 0.0.0.0 trendyol.online-alisveris-onayin22.sbs
 0.0.0.0 trendyol.online-alisveris-onayin31.sbs
+0.0.0.0 trendyol.online-alisveris-onayin457.sbs
 0.0.0.0 trendyol.onlinealisveris.live
 0.0.0.0 trendyol.patai.tech
 0.0.0.0 trendyol.pl11118.top
@@ -586,6 +589,7 @@
 0.0.0.0 turkcell.online-alisveris-onayin19.sbs
 0.0.0.0 turkcell.online-alisveris-onayin22.sbs
 0.0.0.0 turkcell.online-alisveris-onayin31.sbs
+0.0.0.0 turkcell.online-alisveris-onayin457.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-22.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-26.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-37.sbs
@@ -632,6 +636,7 @@
 0.0.0.0 turktelekom.online-alisveris-onayin19.sbs
 0.0.0.0 turktelekom.online-alisveris-onayin22.sbs
 0.0.0.0 turktelekom.online-alisveris-onayin31.sbs
+0.0.0.0 turktelekom.online-alisveris-onayin457.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-22.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-26.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-37.sbs
@@ -807,6 +812,7 @@
 0.0.0.0 yurtici-kargo.online-alisveris-onayin19.sbs
 0.0.0.0 yurtici-kargo.online-alisveris-onayin22.sbs
 0.0.0.0 yurtici-kargo.online-alisveris-onayin31.sbs
+0.0.0.0 yurtici-kargo.online-alisveris-onayin457.sbs
 0.0.0.0 yurtici-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-26.sbs
