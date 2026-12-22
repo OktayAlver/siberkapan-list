@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-21T15:01:38Z
+! Last modified: 2026-12-22T00:28:17Z
 ! Expires: 6 hours
-! Number of entries: 819
+! Number of entries: 820
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -81,6 +81,8 @@
 ||edevletplatformu.sbs^
 ||emniyet.playsuperseed.online^
 ||en.garantibbva4all.ro^
+||enpara-play.rest^
+||enpara-play.space^
 ||fatura.vodafone-topangebote.com^
 ||gaf.btcturk-cekilis.co^
 ||garanti-borc-cozumu.cloud^
@@ -160,7 +162,6 @@
 ||hepsiburada.online-alisveris-onayin19.sbs^
 ||hepsiburada.online-alisveris-onayin22.sbs^
 ||hepsiburada.online-alisveris-onayin31.sbs^
-||hepsiburada.oreon.sbs^
 ||hepsiburada.pl11118.top^
 ||hepsiburada.sahibinden-get-ilan.cyou^
 ||hepsiburada.sephora.dk-zamowienie920745.top^
@@ -523,7 +524,6 @@
 ||trendyol.online-alisveris-onayin22.sbs^
 ||trendyol.online-alisveris-onayin31.sbs^
 ||trendyol.onlinealisveris.live^
-||trendyol.oreon.sbs^
 ||trendyol.patai.tech^
 ||trendyol.pl11118.top^
 ||trendyol.sahibinden-get-ilan.cyou^
@@ -826,5 +826,6 @@
 ||ziraatbank-sy.org^
 ||ziraatbankasi.digital^
 ||ziraatbankasiai-de.live^
+||ziraatciftcilerle.xyz^
 ||ziraatyatirimborsahesabi.pro^
 ||zjaf.binance-verify.com^

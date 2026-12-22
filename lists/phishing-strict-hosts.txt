@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-21T15:02:47Z
+# Last modified: 2026-12-22T00:28:17Z
 # Expires: 6 hours
-# Number of entries: 819
+# Number of entries: 820
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -81,6 +81,8 @@
 0.0.0.0 edevletplatformu.sbs
 0.0.0.0 emniyet.playsuperseed.online
 0.0.0.0 en.garantibbva4all.ro
+0.0.0.0 enpara-play.rest
+0.0.0.0 enpara-play.space
 0.0.0.0 fatura.vodafone-topangebote.com
 0.0.0.0 gaf.btcturk-cekilis.co
 0.0.0.0 garanti-borc-cozumu.cloud
@@ -160,7 +162,6 @@
 0.0.0.0 hepsiburada.online-alisveris-onayin19.sbs
 0.0.0.0 hepsiburada.online-alisveris-onayin22.sbs
 0.0.0.0 hepsiburada.online-alisveris-onayin31.sbs
-0.0.0.0 hepsiburada.oreon.sbs
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.sahibinden-get-ilan.cyou
 0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
@@ -523,7 +524,6 @@
 0.0.0.0 trendyol.online-alisveris-onayin22.sbs
 0.0.0.0 trendyol.online-alisveris-onayin31.sbs
 0.0.0.0 trendyol.onlinealisveris.live
-0.0.0.0 trendyol.oreon.sbs
 0.0.0.0 trendyol.patai.tech
 0.0.0.0 trendyol.pl11118.top
 0.0.0.0 trendyol.sahibinden-get-ilan.cyou
@@ -826,5 +826,6 @@
 0.0.0.0 ziraatbank-sy.org
 0.0.0.0 ziraatbankasi.digital
 0.0.0.0 ziraatbankasiai-de.live
+0.0.0.0 ziraatciftcilerle.xyz
 0.0.0.0 ziraatyatirimborsahesabi.pro
 0.0.0.0 zjaf.binance-verify.com
