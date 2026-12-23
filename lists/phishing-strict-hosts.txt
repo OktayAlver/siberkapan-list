@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-22T22:59:50Z
+# Last modified: 2026-12-23T05:54:34Z
 # Expires: 6 hours
-# Number of entries: 829
+# Number of entries: 828
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -199,7 +199,6 @@
 0.0.0.0 login-binance.app
 0.0.0.0 login.abc-binance.com.cn
 0.0.0.0 login.binance-logins.com
-0.0.0.0 login.binance-th.work
 0.0.0.0 login.binance3.com
 0.0.0.0 login.oop-binance.com.cn
 0.0.0.0 login.ppq-binance.com.cn
