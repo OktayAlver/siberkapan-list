@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-23T05:54:34Z
+# Last modified: 2026-12-23T13:39:50Z
 # Expires: 6 hours
-# Number of entries: 828
+# Number of entries: 827
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -350,7 +350,6 @@
 0.0.0.0 ptt-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 pttavm.get-sahibinden.online
 0.0.0.0 pttavm.sahibinden-get-ilan.cyou
-0.0.0.0 qnbfinansbankcepte.ph
 0.0.0.0 s-sahibinden.xyz
 0.0.0.0 s.get-sahibinden.online
 0.0.0.0 sa-trendyol.shop
