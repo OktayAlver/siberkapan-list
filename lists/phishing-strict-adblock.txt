@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-23T13:39:50Z
+! Last modified: 2026-12-23T22:49:04Z
 ! Expires: 6 hours
-! Number of entries: 827
+! Number of entries: 838
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -164,6 +164,8 @@
 ||hepsiburada.online-alisveris-onayin22.sbs^
 ||hepsiburada.online-alisveris-onayin31.sbs^
 ||hepsiburada.online-alisveris-onayin457.sbs^
+||hepsiburada.online-alisveris-onayin70.sbs^
+||hepsiburada.online-alisveris-onayin89.sbs^
 ||hepsiburada.pl11118.top^
 ||hepsiburada.sahibinden-get-ilan.cyou^
 ||hepsiburada.sephora.dk-zamowienie920745.top^
@@ -392,6 +394,8 @@
 ||sahibinden-get.online-alisveris-onayin22.sbs^
 ||sahibinden-get.online-alisveris-onayin31.sbs^
 ||sahibinden-get.online-alisveris-onayin457.sbs^
+||sahibinden-get.online-alisveris-onayin70.sbs^
+||sahibinden-get.online-alisveris-onayin89.sbs^
 ||sahibinden-get.servis-islemleri-guvende-22.sbs^
 ||sahibinden-get.servis-islemleri-guvende-26.sbs^
 ||sahibinden-get.servis-islemleri-guvende-37.sbs^
@@ -467,7 +471,6 @@
 ||surat-kargo.sahibinden-get-ilan.cyou^
 ||test.qnb-new-update.com^
 ||test.qnb-update-cards.com^
-||tr-binancelogin.net^
 ||tracker-trendyol.live^
 ||trendyol-codes.xyz^
 ||trendyol-match.timucin.poke.site^
@@ -527,6 +530,8 @@
 ||trendyol.online-alisveris-onayin22.sbs^
 ||trendyol.online-alisveris-onayin31.sbs^
 ||trendyol.online-alisveris-onayin457.sbs^
+||trendyol.online-alisveris-onayin70.sbs^
+||trendyol.online-alisveris-onayin89.sbs^
 ||trendyol.onlinealisveris.live^
 ||trendyol.patai.tech^
 ||trendyol.pl11118.top^
@@ -588,6 +593,8 @@
 ||turkcell.online-alisveris-onayin22.sbs^
 ||turkcell.online-alisveris-onayin31.sbs^
 ||turkcell.online-alisveris-onayin457.sbs^
+||turkcell.online-alisveris-onayin70.sbs^
+||turkcell.online-alisveris-onayin89.sbs^
 ||turkcell.servis-islemleri-guvende-22.sbs^
 ||turkcell.servis-islemleri-guvende-26.sbs^
 ||turkcell.servis-islemleri-guvende-37.sbs^
@@ -635,6 +642,8 @@
 ||turktelekom.online-alisveris-onayin22.sbs^
 ||turktelekom.online-alisveris-onayin31.sbs^
 ||turktelekom.online-alisveris-onayin457.sbs^
+||turktelekom.online-alisveris-onayin70.sbs^
+||turktelekom.online-alisveris-onayin89.sbs^
 ||turktelekom.servis-islemleri-guvende-22.sbs^
 ||turktelekom.servis-islemleri-guvende-26.sbs^
 ||turktelekom.servis-islemleri-guvende-37.sbs^
@@ -811,6 +820,8 @@
 ||yurtici-kargo.online-alisveris-onayin22.sbs^
 ||yurtici-kargo.online-alisveris-onayin31.sbs^
 ||yurtici-kargo.online-alisveris-onayin457.sbs^
+||yurtici-kargo.online-alisveris-onayin70.sbs^
+||yurtici-kargo.online-alisveris-onayin89.sbs^
 ||yurtici-kargo.sahibinden-get-ilan.cyou^
 ||yurtici-kargo.servis-islemleri-guvende-22.sbs^
 ||yurtici-kargo.servis-islemleri-guvende-26.sbs^

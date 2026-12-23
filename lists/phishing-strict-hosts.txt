@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-23T13:39:50Z
+# Last modified: 2026-12-23T22:52:35Z
 # Expires: 6 hours
-# Number of entries: 827
+# Number of entries: 838
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -164,6 +164,8 @@
 0.0.0.0 hepsiburada.online-alisveris-onayin22.sbs
 0.0.0.0 hepsiburada.online-alisveris-onayin31.sbs
 0.0.0.0 hepsiburada.online-alisveris-onayin457.sbs
+0.0.0.0 hepsiburada.online-alisveris-onayin70.sbs
+0.0.0.0 hepsiburada.online-alisveris-onayin89.sbs
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.sahibinden-get-ilan.cyou
 0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
@@ -392,6 +394,8 @@
 0.0.0.0 sahibinden-get.online-alisveris-onayin22.sbs
 0.0.0.0 sahibinden-get.online-alisveris-onayin31.sbs
 0.0.0.0 sahibinden-get.online-alisveris-onayin457.sbs
+0.0.0.0 sahibinden-get.online-alisveris-onayin70.sbs
+0.0.0.0 sahibinden-get.online-alisveris-onayin89.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-22.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-26.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -467,7 +471,6 @@
 0.0.0.0 surat-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 test.qnb-new-update.com
 0.0.0.0 test.qnb-update-cards.com
-0.0.0.0 tr-binancelogin.net
 0.0.0.0 tracker-trendyol.live
 0.0.0.0 trendyol-codes.xyz
 0.0.0.0 trendyol-match.timucin.poke.site
@@ -527,6 +530,8 @@
 0.0.0.0 trendyol.online-alisveris-onayin22.sbs
 0.0.0.0 trendyol.online-alisveris-onayin31.sbs
 0.0.0.0 trendyol.online-alisveris-onayin457.sbs
+0.0.0.0 trendyol.online-alisveris-onayin70.sbs
+0.0.0.0 trendyol.online-alisveris-onayin89.sbs
 0.0.0.0 trendyol.onlinealisveris.live
 0.0.0.0 trendyol.patai.tech
 0.0.0.0 trendyol.pl11118.top
@@ -588,6 +593,8 @@
 0.0.0.0 turkcell.online-alisveris-onayin22.sbs
 0.0.0.0 turkcell.online-alisveris-onayin31.sbs
 0.0.0.0 turkcell.online-alisveris-onayin457.sbs
+0.0.0.0 turkcell.online-alisveris-onayin70.sbs
+0.0.0.0 turkcell.online-alisveris-onayin89.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-22.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-26.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-37.sbs
@@ -635,6 +642,8 @@
 0.0.0.0 turktelekom.online-alisveris-onayin22.sbs
 0.0.0.0 turktelekom.online-alisveris-onayin31.sbs
 0.0.0.0 turktelekom.online-alisveris-onayin457.sbs
+0.0.0.0 turktelekom.online-alisveris-onayin70.sbs
+0.0.0.0 turktelekom.online-alisveris-onayin89.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-22.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-26.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-37.sbs
@@ -811,6 +820,8 @@
 0.0.0.0 yurtici-kargo.online-alisveris-onayin22.sbs
 0.0.0.0 yurtici-kargo.online-alisveris-onayin31.sbs
 0.0.0.0 yurtici-kargo.online-alisveris-onayin457.sbs
+0.0.0.0 yurtici-kargo.online-alisveris-onayin70.sbs
+0.0.0.0 yurtici-kargo.online-alisveris-onayin89.sbs
 0.0.0.0 yurtici-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-26.sbs
