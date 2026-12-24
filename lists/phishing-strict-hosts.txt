@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-24T13:41:08Z
+# Last modified: 2026-12-24T22:48:48Z
 # Expires: 6 hours
-# Number of entries: 849
+# Number of entries: 873
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -24,6 +24,7 @@
 0.0.0.0 a101.sahibinden-get-ilan.cyou
 0.0.0.0 akbank-odeme.online
 0.0.0.0 akbank-trkiye.top
+0.0.0.0 alo188-enabiz-mhrs.lol
 0.0.0.0 amazon.get-sahibinden.online
 0.0.0.0 amazon.sahibinden-get-ilan.cyou
 0.0.0.0 api-trendyol.patai.tech
@@ -76,6 +77,8 @@
 0.0.0.0 destek-binance.com
 0.0.0.0 dolap.get-sahibinden.online
 0.0.0.0 dolap.sahibinden-get-ilan.cyou
+0.0.0.0 e-nabiz-mhrs-randevu.lol
+0.0.0.0 e-nabiz-mhrs-randevun.lol
 0.0.0.0 edevlet-hesap.com
 0.0.0.0 edevlet-system.live
 0.0.0.0 edevletplatformu.sbs
@@ -167,8 +170,12 @@
 0.0.0.0 hepsiburada.online-alisveris-onayin70.sbs
 0.0.0.0 hepsiburada.online-alisveris-onayin89.sbs
 0.0.0.0 hepsiburada.online-alisveris-onayin92.sbs
+0.0.0.0 hepsiburada.online-sepetin-siparis-15.sbs
+0.0.0.0 hepsiburada.online-sepetin-siparis-25.sbs
+0.0.0.0 hepsiburada.online-sepetin-siparis-35.sbs
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.sahibinden-get-ilan.cyou
+0.0.0.0 hepsiburada.satis-guvendesahibinden.online
 0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.servis-islemleri-guvende-22.sbs
 0.0.0.0 hepsiburada.servis-islemleri-guvende-26.sbs
@@ -224,7 +231,6 @@
 0.0.0.0 mhrs-yenidenoo.sbs
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
-0.0.0.0 odemefinansbank.ph
 0.0.0.0 online-garanti-kredi-basvuru.net
 0.0.0.0 onlinecont-garantibbva.com
 0.0.0.0 onlineuat.ziraatbank-sa.com
@@ -398,6 +404,9 @@
 0.0.0.0 sahibinden-get.online-alisveris-onayin70.sbs
 0.0.0.0 sahibinden-get.online-alisveris-onayin89.sbs
 0.0.0.0 sahibinden-get.online-alisveris-onayin92.sbs
+0.0.0.0 sahibinden-get.online-sepetin-siparis-15.sbs
+0.0.0.0 sahibinden-get.online-sepetin-siparis-25.sbs
+0.0.0.0 sahibinden-get.online-sepetin-siparis-35.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-22.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-26.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -413,8 +422,6 @@
 0.0.0.0 sahibinden-get.siparisimhizli.com
 0.0.0.0 sahibinden-get.siparisislemleri.com
 0.0.0.0 sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
-0.0.0.0 sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
-0.0.0.0 sahibinden-getilan.webtr-islemler-tr-getalisveris.online
 0.0.0.0 sahibinden-guvenli-alisveris-sistemi.com
 0.0.0.0 sahibinden-online-sozlesme.sartlarimiz.sbs
 0.0.0.0 sahibinden-param-guvende-get-lin.limandeniz.site
@@ -428,6 +435,7 @@
 0.0.0.0 sahibinden-sepet.sepetteonline.click
 0.0.0.0 sahibinden-sepet.sepetteonline.online
 0.0.0.0 sahibinden-sepet.sepetteonline.store
+0.0.0.0 sahibinden-sepet.sepettesistemnet.site
 0.0.0.0 sahibinden-sepetim.sepetimdeonline.shop
 0.0.0.0 sahibinden-sepetim.sepettesistemnet.store
 0.0.0.0 sahibinden-siparis.guvendesepetim.online
@@ -465,6 +473,7 @@
 0.0.0.0 secure.vodafone-topangebote.de
 0.0.0.0 secure.vodafone-topangebote.net
 0.0.0.0 sekerbankfinance.com
+0.0.0.0 servis-yurtici-kargo.update-your-data.com
 0.0.0.0 sponsorlu-cekilis-paribu.online
 0.0.0.0 sponsorlu-paribu.live
 0.0.0.0 staging.qnb-update-dv.com
@@ -537,10 +546,14 @@
 0.0.0.0 trendyol.online-alisveris-onayin70.sbs
 0.0.0.0 trendyol.online-alisveris-onayin89.sbs
 0.0.0.0 trendyol.online-alisveris-onayin92.sbs
+0.0.0.0 trendyol.online-sepetin-siparis-15.sbs
+0.0.0.0 trendyol.online-sepetin-siparis-25.sbs
+0.0.0.0 trendyol.online-sepetin-siparis-35.sbs
 0.0.0.0 trendyol.onlinealisveris.live
 0.0.0.0 trendyol.patai.tech
 0.0.0.0 trendyol.pl11118.top
 0.0.0.0 trendyol.sahibinden-get-ilan.cyou
+0.0.0.0 trendyol.satis-guvendesahibinden.online
 0.0.0.0 trendyol.sephora.dk-zamowienie920745.top
 0.0.0.0 trendyol.servis-islemleri-guvende-22.sbs
 0.0.0.0 trendyol.servis-islemleri-guvende-26.sbs
@@ -602,6 +615,9 @@
 0.0.0.0 turkcell.online-alisveris-onayin70.sbs
 0.0.0.0 turkcell.online-alisveris-onayin89.sbs
 0.0.0.0 turkcell.online-alisveris-onayin92.sbs
+0.0.0.0 turkcell.online-sepetin-siparis-15.sbs
+0.0.0.0 turkcell.online-sepetin-siparis-25.sbs
+0.0.0.0 turkcell.online-sepetin-siparis-35.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-22.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-26.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-37.sbs
@@ -653,6 +669,9 @@
 0.0.0.0 turktelekom.online-alisveris-onayin70.sbs
 0.0.0.0 turktelekom.online-alisveris-onayin89.sbs
 0.0.0.0 turktelekom.online-alisveris-onayin92.sbs
+0.0.0.0 turktelekom.online-sepetin-siparis-15.sbs
+0.0.0.0 turktelekom.online-sepetin-siparis-25.sbs
+0.0.0.0 turktelekom.online-sepetin-siparis-35.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-22.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-26.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-37.sbs
@@ -700,6 +719,9 @@
 0.0.0.0 vodafone.islemsepetler-15.sbs
 0.0.0.0 vodafone.islemsepetler-20.sbs
 0.0.0.0 vodafone.islemsepetler-25.sbs
+0.0.0.0 vodafone.online-sepetin-siparis-15.sbs
+0.0.0.0 vodafone.online-sepetin-siparis-25.sbs
+0.0.0.0 vodafone.online-sepetin-siparis-35.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-22.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-26.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-37.sbs
@@ -770,8 +792,6 @@
 0.0.0.0 www.sahibinden-cmqvns.info
 0.0.0.0 www.sahibinden-get.mobilservisler-8.sbs
 0.0.0.0 www.sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
-0.0.0.0 www.sahibinden-getilan.tr-webalisverisler-tr-getalisveris.online
-0.0.0.0 www.sahibinden-getilan.webtr-islemler-tr-getalisveris.online
 0.0.0.0 www.sahibinden-guvenli-alisveris-sistemi.com
 0.0.0.0 www.sahibinden-param-guvende.ilan-servisi-tr.online
 0.0.0.0 www.sahibinden.mobil-odemesepeti822.com
@@ -833,7 +853,11 @@
 0.0.0.0 yurtici-kargo.online-alisveris-onayin70.sbs
 0.0.0.0 yurtici-kargo.online-alisveris-onayin89.sbs
 0.0.0.0 yurtici-kargo.online-alisveris-onayin92.sbs
+0.0.0.0 yurtici-kargo.online-sepetin-siparis-15.sbs
+0.0.0.0 yurtici-kargo.online-sepetin-siparis-25.sbs
+0.0.0.0 yurtici-kargo.online-sepetin-siparis-35.sbs
 0.0.0.0 yurtici-kargo.sahibinden-get-ilan.cyou
+0.0.0.0 yurtici-kargo.satis-guvendesahibinden.online
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-26.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-37.sbs
