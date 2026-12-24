@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-23T22:52:35Z
+# Last modified: 2026-12-24T05:57:53Z
 # Expires: 6 hours
-# Number of entries: 838
+# Number of entries: 837
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -79,7 +79,6 @@
 0.0.0.0 edevlet-hesap.com
 0.0.0.0 edevlet-system.live
 0.0.0.0 edevletplatformu.sbs
-0.0.0.0 emniyet.playsuperseed.online
 0.0.0.0 en.garantibbva4all.ro
 0.0.0.0 enpara-play.rest
 0.0.0.0 enpara-play.space
@@ -186,7 +185,6 @@
 0.0.0.0 ingbank.doc-share.online
 0.0.0.0 isbank-smartdoc.eforms.tech
 0.0.0.0 isbank.deepin.space
-0.0.0.0 isbankas.club
 0.0.0.0 isbankasi24.com
 0.0.0.0 kep-hepsiburada.com
 0.0.0.0 kurumsal-denizbank.com
@@ -471,6 +469,7 @@
 0.0.0.0 surat-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 test.qnb-new-update.com
 0.0.0.0 test.qnb-update-cards.com
+0.0.0.0 tr-binancelogin.net
 0.0.0.0 tracker-trendyol.live
 0.0.0.0 trendyol-codes.xyz
 0.0.0.0 trendyol-match.timucin.poke.site
