@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-24T22:48:48Z
+! Last modified: 2026-12-25T05:53:56Z
 ! Expires: 6 hours
-! Number of entries: 873
+! Number of entries: 872
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -231,6 +231,7 @@
 ||mhrs-yenidenoo.sbs^
 ||mobilpapara.app^
 ||mta-sts.halkbank-intl.com^
+||odemefinansbank.ph^
 ||online-garanti-kredi-basvuru.net^
 ||onlinecont-garantibbva.com^
 ||onlineuat.ziraatbank-sa.com^
@@ -421,13 +422,13 @@
 ||sahibinden-get.siparisguvende.com^
 ||sahibinden-get.siparisimhizli.com^
 ||sahibinden-get.siparisislemleri.com^
-||sahibinden-getilan.tr-web-islemler-tr-getalisveris.online^
 ||sahibinden-guvenli-alisveris-sistemi.com^
 ||sahibinden-online-sozlesme.sartlarimiz.sbs^
 ||sahibinden-param-guvende-get-lin.limandeniz.site^
 ||sahibinden-param-guvende.ilan-servisi-tr.online^
 ||sahibinden-paramguvende-al-get.limandeniz.site^
 ||sahibinden-paramguvende.limandeniz.site^
+||sahibinden-paramguvende.sbs^
 ||sahibinden-sepet.guvendesepetimnet.shop^
 ||sahibinden-sepet.guvendesistemnet.store^
 ||sahibinden-sepet.onlinesepetimde.shop^
@@ -437,7 +438,6 @@
 ||sahibinden-sepet.sepetteonline.store^
 ||sahibinden-sepet.sepettesistemnet.site^
 ||sahibinden-sepetim.sepetimdeonline.shop^
-||sahibinden-sepetim.sepettesistemnet.store^
 ||sahibinden-siparis.guvendesepetim.online^
 ||sahibinden-verification.cfd^
 ||sahibinden-verification.sbs^
@@ -791,7 +791,6 @@
 ||www.sa-trendyol.shop^
 ||www.sahibinden-cmqvns.info^
 ||www.sahibinden-get.mobilservisler-8.sbs^
-||www.sahibinden-getilan.tr-web-islemler-tr-getalisveris.online^
 ||www.sahibinden-guvenli-alisveris-sistemi.com^
 ||www.sahibinden-param-guvende.ilan-servisi-tr.online^
 ||www.sahibinden.mobil-odemesepeti822.com^

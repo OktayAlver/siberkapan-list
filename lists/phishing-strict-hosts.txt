@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-24T22:48:48Z
+# Last modified: 2026-12-25T05:53:56Z
 # Expires: 6 hours
-# Number of entries: 873
+# Number of entries: 872
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -231,6 +231,7 @@
 0.0.0.0 mhrs-yenidenoo.sbs
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
+0.0.0.0 odemefinansbank.ph
 0.0.0.0 online-garanti-kredi-basvuru.net
 0.0.0.0 onlinecont-garantibbva.com
 0.0.0.0 onlineuat.ziraatbank-sa.com
@@ -421,13 +422,13 @@
 0.0.0.0 sahibinden-get.siparisguvende.com
 0.0.0.0 sahibinden-get.siparisimhizli.com
 0.0.0.0 sahibinden-get.siparisislemleri.com
-0.0.0.0 sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
 0.0.0.0 sahibinden-guvenli-alisveris-sistemi.com
 0.0.0.0 sahibinden-online-sozlesme.sartlarimiz.sbs
 0.0.0.0 sahibinden-param-guvende-get-lin.limandeniz.site
 0.0.0.0 sahibinden-param-guvende.ilan-servisi-tr.online
 0.0.0.0 sahibinden-paramguvende-al-get.limandeniz.site
 0.0.0.0 sahibinden-paramguvende.limandeniz.site
+0.0.0.0 sahibinden-paramguvende.sbs
 0.0.0.0 sahibinden-sepet.guvendesepetimnet.shop
 0.0.0.0 sahibinden-sepet.guvendesistemnet.store
 0.0.0.0 sahibinden-sepet.onlinesepetimde.shop
@@ -437,7 +438,6 @@
 0.0.0.0 sahibinden-sepet.sepetteonline.store
 0.0.0.0 sahibinden-sepet.sepettesistemnet.site
 0.0.0.0 sahibinden-sepetim.sepetimdeonline.shop
-0.0.0.0 sahibinden-sepetim.sepettesistemnet.store
 0.0.0.0 sahibinden-siparis.guvendesepetim.online
 0.0.0.0 sahibinden-verification.cfd
 0.0.0.0 sahibinden-verification.sbs
@@ -791,7 +791,6 @@
 0.0.0.0 www.sa-trendyol.shop
 0.0.0.0 www.sahibinden-cmqvns.info
 0.0.0.0 www.sahibinden-get.mobilservisler-8.sbs
-0.0.0.0 www.sahibinden-getilan.tr-web-islemler-tr-getalisveris.online
 0.0.0.0 www.sahibinden-guvenli-alisveris-sistemi.com
 0.0.0.0 www.sahibinden-param-guvende.ilan-servisi-tr.online
 0.0.0.0 www.sahibinden.mobil-odemesepeti822.com
