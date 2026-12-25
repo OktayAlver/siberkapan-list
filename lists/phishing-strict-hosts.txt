@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-25T05:53:56Z
+# Last modified: 2026-12-25T13:38:28Z
 # Expires: 6 hours
-# Number of entries: 872
+# Number of entries: 867
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -134,7 +134,6 @@
 0.0.0.0 hepsiburada.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.docmorris.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.docmorris.pl11118.top
-0.0.0.0 hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.e-hizmetler-35.sbs
 0.0.0.0 hepsiburada.e-hizmetler-40.sbs
 0.0.0.0 hepsiburada.get-sahibinden.online
@@ -297,7 +296,6 @@
 0.0.0.0 paribuaraba-kazandim.info
 0.0.0.0 paribuaraba-kazandim.link
 0.0.0.0 paribucark-alhediye.com
-0.0.0.0 paribucark-burada.info
 0.0.0.0 paribucark-geldi.info
 0.0.0.0 paribucark-hediye.com
 0.0.0.0 paribucark-surada.info
@@ -446,7 +444,6 @@
 0.0.0.0 sahibinden.guvenli-odemeler.online
 0.0.0.0 sahibinden.guvenliodemeget.online
 0.0.0.0 sahibinden.hemen-al-islem.sbs
-0.0.0.0 sahibinden.ileservishizmetleri.com
 0.0.0.0 sahibinden.islem-siparisver.com
 0.0.0.0 sahibinden.moedete.xyz
 0.0.0.0 sahibinden.muhasebedepartmani.shop
@@ -723,7 +720,6 @@
 0.0.0.0 vodafone.online-sepetin-siparis-25.sbs
 0.0.0.0 vodafone.online-sepetin-siparis-35.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-22.sbs
-0.0.0.0 vodafone.servis-islemleri-guvende-26.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-37.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-41.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-89.sbs
@@ -753,7 +749,6 @@
 0.0.0.0 www.isbankasi24.com
 0.0.0.0 www.kurumsal-denizbank.com
 0.0.0.0 www.kurumsal-ziraatbank.com
-0.0.0.0 www.login.vodafone-assistenza-ygn.cyou
 0.0.0.0 www.mhrs-art.fun
 0.0.0.0 www.mobilsube-akbank.xyz
 0.0.0.0 www.papara-bahis-siteleri.bond
