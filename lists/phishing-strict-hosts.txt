@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-25T13:38:28Z
+# Last modified: 2026-12-25T22:43:38Z
 # Expires: 6 hours
-# Number of entries: 867
+# Number of entries: 873
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -73,6 +73,7 @@
 0.0.0.0 denizbank-frankfurt.de
 0.0.0.0 denizbank-sync.com
 0.0.0.0 denizbank.bonusbasvur.cfd
+0.0.0.0 denizbank.kredibasit.com
 0.0.0.0 denizbank.turkiyecep.cfd
 0.0.0.0 destek-binance.com
 0.0.0.0 dolap.get-sahibinden.online
@@ -101,6 +102,7 @@
 0.0.0.0 garanti-oto-servis.xyz
 0.0.0.0 garanti-yatirim-destek.cloud
 0.0.0.0 garanti.aidatim.pro
+0.0.0.0 garanti.kredibasit.com
 0.0.0.0 garantibasvuru-girisekrani7986.sbs
 0.0.0.0 garantibbva-kredi-firsati2.cloud
 0.0.0.0 garantibbva-kredi-firsati3.cloud
@@ -193,6 +195,7 @@
 0.0.0.0 ingbank.doc-share.online
 0.0.0.0 isbank-smartdoc.eforms.tech
 0.0.0.0 isbank.deepin.space
+0.0.0.0 isbank.kredibasit.com
 0.0.0.0 isbankasi24.com
 0.0.0.0 kep-hepsiburada.com
 0.0.0.0 kurumsal-denizbank.com
@@ -228,6 +231,7 @@
 0.0.0.0 mhrs-gecelrburas.sbs
 0.0.0.0 mhrs-onlinerndvu.sbs
 0.0.0.0 mhrs-yenidenoo.sbs
+0.0.0.0 mhrsrandevu-edevlet.lol
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
 0.0.0.0 odemefinansbank.ph
@@ -811,6 +815,7 @@
 0.0.0.0 www.ziraatbank-sa.com
 0.0.0.0 www.ziraatbank-sy.com
 0.0.0.0 www.ziraatbank-sy.org
+0.0.0.0 yapikredi.kredibasit.com
 0.0.0.0 yurtici-kargo.alisveris-sepet-guvende-15.sbs
 0.0.0.0 yurtici-kargo.alisveris-sepeti-guvende-20.sbs
 0.0.0.0 yurtici-kargo.alisveris-sepeti-guvende-25.sbs
@@ -866,6 +871,7 @@
 0.0.0.0 zacrm.turkcell.exposide.online
 0.0.0.0 ziraat-bank-giris.online
 0.0.0.0 ziraat-ticari.kosgebkrediler.com
+0.0.0.0 ziraat.kredibasit.com
 0.0.0.0 ziraatbank-kktc.com
 0.0.0.0 ziraatbank-kosova.com
 0.0.0.0 ziraatbank-sa.com
