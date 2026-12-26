@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-25T22:49:00Z
+! Last modified: 2026-12-26T05:46:13Z
 ! Expires: 6 hours
-! Number of entries: 873
+! Number of entries: 876
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -136,6 +136,7 @@
 ||hepsiburada.dk-zamowienie920745.top^
 ||hepsiburada.docmorris.dk-zamowienie920745.top^
 ||hepsiburada.docmorris.pl11118.top^
+||hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||hepsiburada.e-hizmetler-35.sbs^
 ||hepsiburada.e-hizmetler-40.sbs^
 ||hepsiburada.get-sahibinden.online^
@@ -300,6 +301,7 @@
 ||paribuaraba-kazandim.info^
 ||paribuaraba-kazandim.link^
 ||paribucark-alhediye.com^
+||paribucark-burada.info^
 ||paribucark-geldi.info^
 ||paribucark-hediye.com^
 ||paribucark-surada.info^
@@ -724,6 +726,7 @@
 ||vodafone.online-sepetin-siparis-25.sbs^
 ||vodafone.online-sepetin-siparis-35.sbs^
 ||vodafone.servis-islemleri-guvende-22.sbs^
+||vodafone.servis-islemleri-guvende-26.sbs^
 ||vodafone.servis-islemleri-guvende-37.sbs^
 ||vodafone.servis-islemleri-guvende-41.sbs^
 ||vodafone.servis-islemleri-guvende-89.sbs^
@@ -753,6 +756,7 @@
 ||www.isbankasi24.com^
 ||www.kurumsal-denizbank.com^
 ||www.kurumsal-ziraatbank.com^
+||www.login.vodafone-assistenza-ygn.cyou^
 ||www.mhrs-art.fun^
 ||www.mobilsube-akbank.xyz^
 ||www.papara-bahis-siteleri.bond^
@@ -879,6 +883,5 @@
 ||ziraatbank-sy.org^
 ||ziraatbankasi.digital^
 ||ziraatbankasiai-de.live^
-||ziraatciftcilerle.xyz^
 ||ziraatyatirimborsahesabi.pro^
 ||zjaf.binance-verify.com^

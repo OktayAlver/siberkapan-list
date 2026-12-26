@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-25T22:43:38Z
+# Last modified: 2026-12-26T05:46:14Z
 # Expires: 6 hours
-# Number of entries: 873
+# Number of entries: 876
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -136,6 +136,7 @@
 0.0.0.0 hepsiburada.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.docmorris.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.docmorris.pl11118.top
+0.0.0.0 hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 hepsiburada.e-hizmetler-35.sbs
 0.0.0.0 hepsiburada.e-hizmetler-40.sbs
 0.0.0.0 hepsiburada.get-sahibinden.online
@@ -300,6 +301,7 @@
 0.0.0.0 paribuaraba-kazandim.info
 0.0.0.0 paribuaraba-kazandim.link
 0.0.0.0 paribucark-alhediye.com
+0.0.0.0 paribucark-burada.info
 0.0.0.0 paribucark-geldi.info
 0.0.0.0 paribucark-hediye.com
 0.0.0.0 paribucark-surada.info
@@ -724,6 +726,7 @@
 0.0.0.0 vodafone.online-sepetin-siparis-25.sbs
 0.0.0.0 vodafone.online-sepetin-siparis-35.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-22.sbs
+0.0.0.0 vodafone.servis-islemleri-guvende-26.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-37.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-41.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-89.sbs
@@ -753,6 +756,7 @@
 0.0.0.0 www.isbankasi24.com
 0.0.0.0 www.kurumsal-denizbank.com
 0.0.0.0 www.kurumsal-ziraatbank.com
+0.0.0.0 www.login.vodafone-assistenza-ygn.cyou
 0.0.0.0 www.mhrs-art.fun
 0.0.0.0 www.mobilsube-akbank.xyz
 0.0.0.0 www.papara-bahis-siteleri.bond
@@ -879,6 +883,5 @@
 0.0.0.0 ziraatbank-sy.org
 0.0.0.0 ziraatbankasi.digital
 0.0.0.0 ziraatbankasiai-de.live
-0.0.0.0 ziraatciftcilerle.xyz
 0.0.0.0 ziraatyatirimborsahesabi.pro
 0.0.0.0 zjaf.binance-verify.com
