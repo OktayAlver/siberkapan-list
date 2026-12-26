@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-26T05:46:13Z
+! Last modified: 2026-12-26T12:55:11Z
 ! Expires: 6 hours
-! Number of entries: 876
+! Number of entries: 879
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -132,6 +132,7 @@
 ||hepsiburada.americanas.pl11118.top^
 ||hepsiburada.apps.tecof.site^
 ||hepsiburada.coppel.dk-zamowienie920745.top^
+||hepsiburada.coppel.pl11118.top^
 ||hepsiburada.cyon.site^
 ||hepsiburada.dk-zamowienie920745.top^
 ||hepsiburada.docmorris.dk-zamowienie920745.top^
@@ -501,6 +502,7 @@
 ||trendyol.apps.tecof.site^
 ||trendyol.bilgi.sbs^
 ||trendyol.coppel.dk-zamowienie920745.top^
+||trendyol.coppel.pl11118.top^
 ||trendyol.dk-zamowienie920745.top^
 ||trendyol.docmorris.dk-zamowienie920745.top^
 ||trendyol.docmorris.pl11118.top^
@@ -553,6 +555,7 @@
 ||trendyol.online-sepetin-siparis-25.sbs^
 ||trendyol.online-sepetin-siparis-35.sbs^
 ||trendyol.onlinealisveris.live^
+||trendyol.order38131.shop^
 ||trendyol.patai.tech^
 ||trendyol.pl11118.top^
 ||trendyol.sahibinden-get-ilan.cyou^
