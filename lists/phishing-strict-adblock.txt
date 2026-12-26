@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-26T12:55:11Z
+! Last modified: 2026-12-26T21:44:30Z
 ! Expires: 6 hours
-! Number of entries: 879
+! Number of entries: 878
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -236,7 +236,6 @@
 ||mhrsrandevu-edevlet.lol^
 ||mobilpapara.app^
 ||mta-sts.halkbank-intl.com^
-||odemefinansbank.ph^
 ||online-garanti-kredi-basvuru.net^
 ||onlinecont-garantibbva.com^
 ||onlineuat.ziraatbank-sa.com^
