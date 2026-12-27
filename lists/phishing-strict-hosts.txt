@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-27T13:06:41Z
+# Last modified: 2026-12-27T22:11:01Z
 # Expires: 6 hours
-# Number of entries: 879
+# Number of entries: 882
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -24,7 +24,6 @@
 0.0.0.0 a101.sahibinden-get-ilan.cyou
 0.0.0.0 akbank-odeme.online
 0.0.0.0 akbank-trkiye.top
-0.0.0.0 alo188-enabiz-mhrs.lol
 0.0.0.0 amazon.get-sahibinden.online
 0.0.0.0 amazon.sahibinden-get-ilan.cyou
 0.0.0.0 api-trendyol.patai.tech
@@ -78,8 +77,6 @@
 0.0.0.0 destek-binance.com
 0.0.0.0 dolap.get-sahibinden.online
 0.0.0.0 dolap.sahibinden-get-ilan.cyou
-0.0.0.0 e-nabiz-mhrs-randevu.lol
-0.0.0.0 e-nabiz-mhrs-randevun.lol
 0.0.0.0 edevlet-hesap.com
 0.0.0.0 edevlet-system.live
 0.0.0.0 edevletplatformu.sbs
@@ -176,6 +173,7 @@
 0.0.0.0 hepsiburada.online-sepetin-siparis-15.sbs
 0.0.0.0 hepsiburada.online-sepetin-siparis-25.sbs
 0.0.0.0 hepsiburada.online-sepetin-siparis-35.sbs
+0.0.0.0 hepsiburada.online-sepetin-siparis-45.sbs
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.sahibinden-get-ilan.cyou
 0.0.0.0 hepsiburada.satis-guvendesahibinden.online
@@ -413,6 +411,7 @@
 0.0.0.0 sahibinden-get.online-sepetin-siparis-15.sbs
 0.0.0.0 sahibinden-get.online-sepetin-siparis-25.sbs
 0.0.0.0 sahibinden-get.online-sepetin-siparis-35.sbs
+0.0.0.0 sahibinden-get.online-sepetin-siparis-45.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-22.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-26.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -477,7 +476,6 @@
 0.0.0.0 secure.vodafone-topangebote.de
 0.0.0.0 secure.vodafone-topangebote.net
 0.0.0.0 sekerbankfinance.com
-0.0.0.0 servis-yurtici-kargo.update-your-data.com
 0.0.0.0 sponsorlu-cekilis-paribu.online
 0.0.0.0 sponsorlu-paribu.live
 0.0.0.0 staging.qnb-update-dv.com
@@ -554,6 +552,7 @@
 0.0.0.0 trendyol.online-sepetin-siparis-15.sbs
 0.0.0.0 trendyol.online-sepetin-siparis-25.sbs
 0.0.0.0 trendyol.online-sepetin-siparis-35.sbs
+0.0.0.0 trendyol.online-sepetin-siparis-45.sbs
 0.0.0.0 trendyol.onlinealisveris.live
 0.0.0.0 trendyol.order38131.shop
 0.0.0.0 trendyol.patai.tech
@@ -624,6 +623,7 @@
 0.0.0.0 turkcell.online-sepetin-siparis-15.sbs
 0.0.0.0 turkcell.online-sepetin-siparis-25.sbs
 0.0.0.0 turkcell.online-sepetin-siparis-35.sbs
+0.0.0.0 turkcell.online-sepetin-siparis-45.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-22.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-26.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-37.sbs
@@ -678,6 +678,7 @@
 0.0.0.0 turktelekom.online-sepetin-siparis-15.sbs
 0.0.0.0 turktelekom.online-sepetin-siparis-25.sbs
 0.0.0.0 turktelekom.online-sepetin-siparis-35.sbs
+0.0.0.0 turktelekom.online-sepetin-siparis-45.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-22.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-26.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-37.sbs
@@ -728,6 +729,7 @@
 0.0.0.0 vodafone.online-sepetin-siparis-15.sbs
 0.0.0.0 vodafone.online-sepetin-siparis-25.sbs
 0.0.0.0 vodafone.online-sepetin-siparis-35.sbs
+0.0.0.0 vodafone.online-sepetin-siparis-45.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-22.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-26.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-37.sbs
@@ -862,6 +864,7 @@
 0.0.0.0 yurtici-kargo.online-sepetin-siparis-15.sbs
 0.0.0.0 yurtici-kargo.online-sepetin-siparis-25.sbs
 0.0.0.0 yurtici-kargo.online-sepetin-siparis-35.sbs
+0.0.0.0 yurtici-kargo.online-sepetin-siparis-45.sbs
 0.0.0.0 yurtici-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 yurtici-kargo.satis-guvendesahibinden.online
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
