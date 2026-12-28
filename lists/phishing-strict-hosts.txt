@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-28T06:15:21Z
+# Last modified: 2026-12-28T16:47:23Z
 # Expires: 6 hours
-# Number of entries: 882
+# Number of entries: 900
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -22,6 +22,7 @@
 0.0.0.0 9876543210hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 a101.get-sahibinden.online
 0.0.0.0 a101.sahibinden-get-ilan.cyou
+0.0.0.0 akbank-kurumsal.com
 0.0.0.0 akbank-odeme.online
 0.0.0.0 akbank-trkiye.top
 0.0.0.0 amazon.get-sahibinden.online
@@ -72,7 +73,6 @@
 0.0.0.0 denizbank-frankfurt.de
 0.0.0.0 denizbank-sync.com
 0.0.0.0 denizbank.bonusbasvur.cfd
-0.0.0.0 denizbank.kredibasit.com
 0.0.0.0 denizbank.turkiyecep.cfd
 0.0.0.0 destek-binance.com
 0.0.0.0 dolap.get-sahibinden.online
@@ -99,7 +99,6 @@
 0.0.0.0 garanti-oto-servis.xyz
 0.0.0.0 garanti-yatirim-destek.cloud
 0.0.0.0 garanti.aidatim.pro
-0.0.0.0 garanti.kredibasit.com
 0.0.0.0 garantibasvuru-girisekrani7986.sbs
 0.0.0.0 garantibbva-kredi-firsati2.cloud
 0.0.0.0 garantibbva-kredi-firsati3.cloud
@@ -174,6 +173,9 @@
 0.0.0.0 hepsiburada.online-sepetin-siparis-25.sbs
 0.0.0.0 hepsiburada.online-sepetin-siparis-35.sbs
 0.0.0.0 hepsiburada.online-sepetin-siparis-45.sbs
+0.0.0.0 hepsiburada.online-sepetin-siparis-55.sbs
+0.0.0.0 hepsiburada.online-sepetin-siparis-65.sbs
+0.0.0.0 hepsiburada.online-sepetiniz-guvende-15.sbs
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.sahibinden-get-ilan.cyou
 0.0.0.0 hepsiburada.satis-guvendesahibinden.online
@@ -195,7 +197,6 @@
 0.0.0.0 ingbank.doc-share.online
 0.0.0.0 isbank-smartdoc.eforms.tech
 0.0.0.0 isbank.deepin.space
-0.0.0.0 isbank.kredibasit.com
 0.0.0.0 isbankasi24.com
 0.0.0.0 kep-hepsiburada.com
 0.0.0.0 kurumsal-denizbank.com
@@ -231,7 +232,6 @@
 0.0.0.0 mhrs-gecelrburas.sbs
 0.0.0.0 mhrs-onlinerndvu.sbs
 0.0.0.0 mhrs-yenidenoo.sbs
-0.0.0.0 mhrsrandevu-edevlet.lol
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
 0.0.0.0 odemefinansbank.ph
@@ -412,6 +412,9 @@
 0.0.0.0 sahibinden-get.online-sepetin-siparis-25.sbs
 0.0.0.0 sahibinden-get.online-sepetin-siparis-35.sbs
 0.0.0.0 sahibinden-get.online-sepetin-siparis-45.sbs
+0.0.0.0 sahibinden-get.online-sepetin-siparis-55.sbs
+0.0.0.0 sahibinden-get.online-sepetin-siparis-65.sbs
+0.0.0.0 sahibinden-get.online-sepetiniz-guvende-15.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-22.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-26.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -440,6 +443,7 @@
 0.0.0.0 sahibinden-sepet.sepetteonline.click
 0.0.0.0 sahibinden-sepet.sepetteonline.online
 0.0.0.0 sahibinden-sepet.sepetteonline.store
+0.0.0.0 sahibinden-sepet.sepettesistemnet.shop
 0.0.0.0 sahibinden-sepet.sepettesistemnet.site
 0.0.0.0 sahibinden-sepetim.sepetimdeonline.shop
 0.0.0.0 sahibinden-siparis.guvendesepetim.online
@@ -467,6 +471,7 @@
 0.0.0.0 sahibindensatis.xyz
 0.0.0.0 sahibindensigorta.click
 0.0.0.0 sahibindensigorta.quest
+0.0.0.0 satis-guvendesahibinden.online
 0.0.0.0 secure-vault-binance.com
 0.0.0.0 secure.prix-garanti.com
 0.0.0.0 secure.vodafone-dsl-flat.de
@@ -553,6 +558,9 @@
 0.0.0.0 trendyol.online-sepetin-siparis-25.sbs
 0.0.0.0 trendyol.online-sepetin-siparis-35.sbs
 0.0.0.0 trendyol.online-sepetin-siparis-45.sbs
+0.0.0.0 trendyol.online-sepetin-siparis-55.sbs
+0.0.0.0 trendyol.online-sepetin-siparis-65.sbs
+0.0.0.0 trendyol.online-sepetiniz-guvende-15.sbs
 0.0.0.0 trendyol.onlinealisveris.live
 0.0.0.0 trendyol.order38131.shop
 0.0.0.0 trendyol.patai.tech
@@ -624,6 +632,9 @@
 0.0.0.0 turkcell.online-sepetin-siparis-25.sbs
 0.0.0.0 turkcell.online-sepetin-siparis-35.sbs
 0.0.0.0 turkcell.online-sepetin-siparis-45.sbs
+0.0.0.0 turkcell.online-sepetin-siparis-55.sbs
+0.0.0.0 turkcell.online-sepetin-siparis-65.sbs
+0.0.0.0 turkcell.online-sepetiniz-guvende-15.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-22.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-26.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-37.sbs
@@ -679,6 +690,9 @@
 0.0.0.0 turktelekom.online-sepetin-siparis-25.sbs
 0.0.0.0 turktelekom.online-sepetin-siparis-35.sbs
 0.0.0.0 turktelekom.online-sepetin-siparis-45.sbs
+0.0.0.0 turktelekom.online-sepetin-siparis-55.sbs
+0.0.0.0 turktelekom.online-sepetin-siparis-65.sbs
+0.0.0.0 turktelekom.online-sepetiniz-guvende-15.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-22.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-26.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-37.sbs
@@ -730,6 +744,9 @@
 0.0.0.0 vodafone.online-sepetin-siparis-25.sbs
 0.0.0.0 vodafone.online-sepetin-siparis-35.sbs
 0.0.0.0 vodafone.online-sepetin-siparis-45.sbs
+0.0.0.0 vodafone.online-sepetin-siparis-55.sbs
+0.0.0.0 vodafone.online-sepetin-siparis-65.sbs
+0.0.0.0 vodafone.online-sepetiniz-guvende-15.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-22.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-26.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-37.sbs
@@ -824,7 +841,6 @@
 0.0.0.0 www.ziraatbank-sa.com
 0.0.0.0 www.ziraatbank-sy.com
 0.0.0.0 www.ziraatbank-sy.org
-0.0.0.0 yapikredi.kredibasit.com
 0.0.0.0 yurtici-kargo.alisveris-sepet-guvende-15.sbs
 0.0.0.0 yurtici-kargo.alisveris-sepeti-guvende-20.sbs
 0.0.0.0 yurtici-kargo.alisveris-sepeti-guvende-25.sbs
@@ -865,6 +881,9 @@
 0.0.0.0 yurtici-kargo.online-sepetin-siparis-25.sbs
 0.0.0.0 yurtici-kargo.online-sepetin-siparis-35.sbs
 0.0.0.0 yurtici-kargo.online-sepetin-siparis-45.sbs
+0.0.0.0 yurtici-kargo.online-sepetin-siparis-55.sbs
+0.0.0.0 yurtici-kargo.online-sepetin-siparis-65.sbs
+0.0.0.0 yurtici-kargo.online-sepetiniz-guvende-15.sbs
 0.0.0.0 yurtici-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 yurtici-kargo.satis-guvendesahibinden.online
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
@@ -881,7 +900,6 @@
 0.0.0.0 zacrm.turkcell.exposide.online
 0.0.0.0 ziraat-bank-giris.online
 0.0.0.0 ziraat-ticari.kosgebkrediler.com
-0.0.0.0 ziraat.kredibasit.com
 0.0.0.0 ziraatbank-kktc.com
 0.0.0.0 ziraatbank-kosova.com
 0.0.0.0 ziraatbank-sa.com

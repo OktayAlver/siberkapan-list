@@ -5,9 +5,9 @@
 !   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 ! Homepage: https://siberkapan.org/phishing-feed
 ! License: CC BY 4.0
-! Last modified: 2026-12-28T06:15:21Z
+! Last modified: 2026-12-28T16:47:22Z
 ! Expires: 6 hours
-! Number of entries: 882
+! Number of entries: 900
 !
 ||0hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||10hepsiburada.douglasitaly.dk-zamowienie920745.top^
@@ -22,6 +22,7 @@
 ||9876543210hepsiburada.douglasitaly.dk-zamowienie920745.top^
 ||a101.get-sahibinden.online^
 ||a101.sahibinden-get-ilan.cyou^
+||akbank-kurumsal.com^
 ||akbank-odeme.online^
 ||akbank-trkiye.top^
 ||amazon.get-sahibinden.online^
@@ -72,7 +73,6 @@
 ||denizbank-frankfurt.de^
 ||denizbank-sync.com^
 ||denizbank.bonusbasvur.cfd^
-||denizbank.kredibasit.com^
 ||denizbank.turkiyecep.cfd^
 ||destek-binance.com^
 ||dolap.get-sahibinden.online^
@@ -99,7 +99,6 @@
 ||garanti-oto-servis.xyz^
 ||garanti-yatirim-destek.cloud^
 ||garanti.aidatim.pro^
-||garanti.kredibasit.com^
 ||garantibasvuru-girisekrani7986.sbs^
 ||garantibbva-kredi-firsati2.cloud^
 ||garantibbva-kredi-firsati3.cloud^
@@ -174,6 +173,9 @@
 ||hepsiburada.online-sepetin-siparis-25.sbs^
 ||hepsiburada.online-sepetin-siparis-35.sbs^
 ||hepsiburada.online-sepetin-siparis-45.sbs^
+||hepsiburada.online-sepetin-siparis-55.sbs^
+||hepsiburada.online-sepetin-siparis-65.sbs^
+||hepsiburada.online-sepetiniz-guvende-15.sbs^
 ||hepsiburada.pl11118.top^
 ||hepsiburada.sahibinden-get-ilan.cyou^
 ||hepsiburada.satis-guvendesahibinden.online^
@@ -195,7 +197,6 @@
 ||ingbank.doc-share.online^
 ||isbank-smartdoc.eforms.tech^
 ||isbank.deepin.space^
-||isbank.kredibasit.com^
 ||isbankasi24.com^
 ||kep-hepsiburada.com^
 ||kurumsal-denizbank.com^
@@ -231,7 +232,6 @@
 ||mhrs-gecelrburas.sbs^
 ||mhrs-onlinerndvu.sbs^
 ||mhrs-yenidenoo.sbs^
-||mhrsrandevu-edevlet.lol^
 ||mobilpapara.app^
 ||mta-sts.halkbank-intl.com^
 ||odemefinansbank.ph^
@@ -412,6 +412,9 @@
 ||sahibinden-get.online-sepetin-siparis-25.sbs^
 ||sahibinden-get.online-sepetin-siparis-35.sbs^
 ||sahibinden-get.online-sepetin-siparis-45.sbs^
+||sahibinden-get.online-sepetin-siparis-55.sbs^
+||sahibinden-get.online-sepetin-siparis-65.sbs^
+||sahibinden-get.online-sepetiniz-guvende-15.sbs^
 ||sahibinden-get.servis-islemleri-guvende-22.sbs^
 ||sahibinden-get.servis-islemleri-guvende-26.sbs^
 ||sahibinden-get.servis-islemleri-guvende-37.sbs^
@@ -440,6 +443,7 @@
 ||sahibinden-sepet.sepetteonline.click^
 ||sahibinden-sepet.sepetteonline.online^
 ||sahibinden-sepet.sepetteonline.store^
+||sahibinden-sepet.sepettesistemnet.shop^
 ||sahibinden-sepet.sepettesistemnet.site^
 ||sahibinden-sepetim.sepetimdeonline.shop^
 ||sahibinden-siparis.guvendesepetim.online^
@@ -467,6 +471,7 @@
 ||sahibindensatis.xyz^
 ||sahibindensigorta.click^
 ||sahibindensigorta.quest^
+||satis-guvendesahibinden.online^
 ||secure-vault-binance.com^
 ||secure.prix-garanti.com^
 ||secure.vodafone-dsl-flat.de^
@@ -553,6 +558,9 @@
 ||trendyol.online-sepetin-siparis-25.sbs^
 ||trendyol.online-sepetin-siparis-35.sbs^
 ||trendyol.online-sepetin-siparis-45.sbs^
+||trendyol.online-sepetin-siparis-55.sbs^
+||trendyol.online-sepetin-siparis-65.sbs^
+||trendyol.online-sepetiniz-guvende-15.sbs^
 ||trendyol.onlinealisveris.live^
 ||trendyol.order38131.shop^
 ||trendyol.patai.tech^
@@ -624,6 +632,9 @@
 ||turkcell.online-sepetin-siparis-25.sbs^
 ||turkcell.online-sepetin-siparis-35.sbs^
 ||turkcell.online-sepetin-siparis-45.sbs^
+||turkcell.online-sepetin-siparis-55.sbs^
+||turkcell.online-sepetin-siparis-65.sbs^
+||turkcell.online-sepetiniz-guvende-15.sbs^
 ||turkcell.servis-islemleri-guvende-22.sbs^
 ||turkcell.servis-islemleri-guvende-26.sbs^
 ||turkcell.servis-islemleri-guvende-37.sbs^
@@ -679,6 +690,9 @@
 ||turktelekom.online-sepetin-siparis-25.sbs^
 ||turktelekom.online-sepetin-siparis-35.sbs^
 ||turktelekom.online-sepetin-siparis-45.sbs^
+||turktelekom.online-sepetin-siparis-55.sbs^
+||turktelekom.online-sepetin-siparis-65.sbs^
+||turktelekom.online-sepetiniz-guvende-15.sbs^
 ||turktelekom.servis-islemleri-guvende-22.sbs^
 ||turktelekom.servis-islemleri-guvende-26.sbs^
 ||turktelekom.servis-islemleri-guvende-37.sbs^
@@ -730,6 +744,9 @@
 ||vodafone.online-sepetin-siparis-25.sbs^
 ||vodafone.online-sepetin-siparis-35.sbs^
 ||vodafone.online-sepetin-siparis-45.sbs^
+||vodafone.online-sepetin-siparis-55.sbs^
+||vodafone.online-sepetin-siparis-65.sbs^
+||vodafone.online-sepetiniz-guvende-15.sbs^
 ||vodafone.servis-islemleri-guvende-22.sbs^
 ||vodafone.servis-islemleri-guvende-26.sbs^
 ||vodafone.servis-islemleri-guvende-37.sbs^
@@ -824,7 +841,6 @@
 ||www.ziraatbank-sa.com^
 ||www.ziraatbank-sy.com^
 ||www.ziraatbank-sy.org^
-||yapikredi.kredibasit.com^
 ||yurtici-kargo.alisveris-sepet-guvende-15.sbs^
 ||yurtici-kargo.alisveris-sepeti-guvende-20.sbs^
 ||yurtici-kargo.alisveris-sepeti-guvende-25.sbs^
@@ -865,6 +881,9 @@
 ||yurtici-kargo.online-sepetin-siparis-25.sbs^
 ||yurtici-kargo.online-sepetin-siparis-35.sbs^
 ||yurtici-kargo.online-sepetin-siparis-45.sbs^
+||yurtici-kargo.online-sepetin-siparis-55.sbs^
+||yurtici-kargo.online-sepetin-siparis-65.sbs^
+||yurtici-kargo.online-sepetiniz-guvende-15.sbs^
 ||yurtici-kargo.sahibinden-get-ilan.cyou^
 ||yurtici-kargo.satis-guvendesahibinden.online^
 ||yurtici-kargo.servis-islemleri-guvende-22.sbs^
@@ -881,7 +900,6 @@
 ||zacrm.turkcell.exposide.online^
 ||ziraat-bank-giris.online^
 ||ziraat-ticari.kosgebkrediler.com^
-||ziraat.kredibasit.com^
 ||ziraatbank-kktc.com^
 ||ziraatbank-kosova.com^
 ||ziraatbank-sa.com^
