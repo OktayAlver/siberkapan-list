@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-28T16:47:22Z
+# Last modified: 2026-12-29T01:48:53Z
 # Expires: 6 hours
-# Number of entries: 900
+# Number of entries: 907
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -176,6 +176,7 @@ hepsiburada.online-sepetin-siparis-45.sbs
 hepsiburada.online-sepetin-siparis-55.sbs
 hepsiburada.online-sepetin-siparis-65.sbs
 hepsiburada.online-sepetiniz-guvende-15.sbs
+hepsiburada.online-sepetiniz-guvende-25.sbs
 hepsiburada.pl11118.top
 hepsiburada.sahibinden-get-ilan.cyou
 hepsiburada.satis-guvendesahibinden.online
@@ -415,6 +416,7 @@ sahibinden-get.online-sepetin-siparis-45.sbs
 sahibinden-get.online-sepetin-siparis-55.sbs
 sahibinden-get.online-sepetin-siparis-65.sbs
 sahibinden-get.online-sepetiniz-guvende-15.sbs
+sahibinden-get.online-sepetiniz-guvende-25.sbs
 sahibinden-get.servis-islemleri-guvende-22.sbs
 sahibinden-get.servis-islemleri-guvende-26.sbs
 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -561,6 +563,7 @@ trendyol.online-sepetin-siparis-45.sbs
 trendyol.online-sepetin-siparis-55.sbs
 trendyol.online-sepetin-siparis-65.sbs
 trendyol.online-sepetiniz-guvende-15.sbs
+trendyol.online-sepetiniz-guvende-25.sbs
 trendyol.onlinealisveris.live
 trendyol.order38131.shop
 trendyol.patai.tech
@@ -635,6 +638,7 @@ turkcell.online-sepetin-siparis-45.sbs
 turkcell.online-sepetin-siparis-55.sbs
 turkcell.online-sepetin-siparis-65.sbs
 turkcell.online-sepetiniz-guvende-15.sbs
+turkcell.online-sepetiniz-guvende-25.sbs
 turkcell.servis-islemleri-guvende-22.sbs
 turkcell.servis-islemleri-guvende-26.sbs
 turkcell.servis-islemleri-guvende-37.sbs
@@ -693,6 +697,7 @@ turktelekom.online-sepetin-siparis-45.sbs
 turktelekom.online-sepetin-siparis-55.sbs
 turktelekom.online-sepetin-siparis-65.sbs
 turktelekom.online-sepetiniz-guvende-15.sbs
+turktelekom.online-sepetiniz-guvende-25.sbs
 turktelekom.servis-islemleri-guvende-22.sbs
 turktelekom.servis-islemleri-guvende-26.sbs
 turktelekom.servis-islemleri-guvende-37.sbs
@@ -747,6 +752,7 @@ vodafone.online-sepetin-siparis-45.sbs
 vodafone.online-sepetin-siparis-55.sbs
 vodafone.online-sepetin-siparis-65.sbs
 vodafone.online-sepetiniz-guvende-15.sbs
+vodafone.online-sepetiniz-guvende-25.sbs
 vodafone.servis-islemleri-guvende-22.sbs
 vodafone.servis-islemleri-guvende-26.sbs
 vodafone.servis-islemleri-guvende-37.sbs
@@ -884,6 +890,7 @@ yurtici-kargo.online-sepetin-siparis-45.sbs
 yurtici-kargo.online-sepetin-siparis-55.sbs
 yurtici-kargo.online-sepetin-siparis-65.sbs
 yurtici-kargo.online-sepetiniz-guvende-15.sbs
+yurtici-kargo.online-sepetiniz-guvende-25.sbs
 yurtici-kargo.sahibinden-get-ilan.cyou
 yurtici-kargo.satis-guvendesahibinden.online
 yurtici-kargo.servis-islemleri-guvende-22.sbs
