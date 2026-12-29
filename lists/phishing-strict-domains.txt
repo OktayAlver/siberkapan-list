@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-29T14:56:39Z
+# Last modified: 2026-12-29T23:31:07Z
 # Expires: 6 hours
-# Number of entries: 908
+# Number of entries: 902
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -21,16 +21,13 @@
 876543210hepsiburada.douglasitaly.dk-zamowienie920745.top
 9876543210hepsiburada.douglasitaly.dk-zamowienie920745.top
 a101.get-sahibinden.online
-a101.sahibinden-get-ilan.cyou
 akbank-kurumsal.com
 akbank-odeme.online
 akbank-trkiye.top
 amazon.get-sahibinden.online
-amazon.sahibinden-get-ilan.cyou
 api-trendyol.patai.tech
 araba--paribu.live
 aras-kargo.get-sahibinden.online
-aras-kargo.sahibinden-get-ilan.cyou
 araskargo.apps.tecof.site
 araskargo.sol.site
 araskargo.svetw.top
@@ -76,7 +73,6 @@ denizbank.bonusbasvur.cfd
 denizbank.turkiyecep.cfd
 destek-binance.com
 dolap.get-sahibinden.online
-dolap.sahibinden-get-ilan.cyou
 edevlet-hesap.com
 edevlet-system.live
 edevletplatformu.sbs
@@ -177,9 +173,9 @@ hepsiburada.online-sepetin-siparis-55.sbs
 hepsiburada.online-sepetin-siparis-65.sbs
 hepsiburada.online-sepetiniz-guvende-15.sbs
 hepsiburada.online-sepetiniz-guvende-25.sbs
+hepsiburada.online-sepetiniz-guvende-35.sbs
 hepsiburada.onlineguvendeal.xyz
 hepsiburada.pl11118.top
-hepsiburada.sahibinden-get-ilan.cyou
 hepsiburada.satis-guvendesahibinden.online
 hepsiburada.sephora.dk-zamowienie920745.top
 hepsiburada.servis-islemleri-guvende-22.sbs
@@ -209,7 +205,6 @@ kuveytturk-vision.optade.online
 kuveytturk.optade.online
 lcwaikikii.shop
 letgo.get-sahibinden.online
-letgo.sahibinden-get-ilan.cyou
 login-binance.app
 login.abc-binance.com.cn
 login.binance-logins.com
@@ -226,7 +221,6 @@ mail.halkbank-intl.com
 mail.hepsiburada.cyon.site
 mail.sahibinden-param-guvende.ilan-servisi-tr.online
 mediamarkt.get-sahibinden.online
-mediamarkt.sahibinden-get-ilan.cyou
 mhrs-art.fun
 mhrs-frager.sbs
 mhrs-gecelrburas.sbs
@@ -359,14 +353,11 @@ pazarama.siparislerkapida.com
 pazarama.siparislerkapimda.com
 pazaramakapinda.com
 ptt-kargo.get-sahibinden.online
-ptt-kargo.sahibinden-get-ilan.cyou
 pttavm.get-sahibinden.online
-pttavm.sahibinden-get-ilan.cyou
 s-sahibinden.xyz
 s.get-sahibinden.online
 sa-trendyol.shop
 sahibinden-cmqvns.info
-sahibinden-get-ilan.cyou
 sahibinden-get.alisveris-sepet-guvende-15.sbs
 sahibinden-get.alisveris-sepet-guvende-20.sbs
 sahibinden-get.alisveris-sepeti-guvende-25.sbs
@@ -416,6 +407,7 @@ sahibinden-get.online-sepetin-siparis-55.sbs
 sahibinden-get.online-sepetin-siparis-65.sbs
 sahibinden-get.online-sepetiniz-guvende-15.sbs
 sahibinden-get.online-sepetiniz-guvende-25.sbs
+sahibinden-get.online-sepetiniz-guvende-35.sbs
 sahibinden-get.servis-islemleri-guvende-22.sbs
 sahibinden-get.servis-islemleri-guvende-26.sbs
 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -464,7 +456,6 @@ sahibinden.paramguvende-banaozel.sbs
 sahibinden.paranguvende-get.sbs
 sahibinden.paranguvende-getodeme.my
 sahibinden.ruhat2.online
-sahibinden.sahibinden-get-ilan.cyou
 sahibinden.sepetimdealisveris.online
 sahibinden.sepetimdeonline.shop
 sahibinden.sozlesme-islemleri-online.com
@@ -488,7 +479,6 @@ sponsorlu-paribu.live
 staging.qnb-update-dv.com
 staging.qnb-update-iz.com
 surat-kargo.get-sahibinden.online
-surat-kargo.sahibinden-get-ilan.cyou
 test.qnb-new-update.com
 test.qnb-update-cards.com
 tr-binancelogin.net
@@ -564,12 +554,12 @@ trendyol.online-sepetin-siparis-55.sbs
 trendyol.online-sepetin-siparis-65.sbs
 trendyol.online-sepetiniz-guvende-15.sbs
 trendyol.online-sepetiniz-guvende-25.sbs
+trendyol.online-sepetiniz-guvende-35.sbs
 trendyol.onlinealisveris.live
 trendyol.onlineguvendeal.xyz
 trendyol.order38131.shop
 trendyol.patai.tech
 trendyol.pl11118.top
-trendyol.sahibinden-get-ilan.cyou
 trendyol.satis-guvendesahibinden.online
 trendyol.sephora.dk-zamowienie920745.top
 trendyol.servis-islemleri-guvende-22.sbs
@@ -640,6 +630,7 @@ turkcell.online-sepetin-siparis-55.sbs
 turkcell.online-sepetin-siparis-65.sbs
 turkcell.online-sepetiniz-guvende-15.sbs
 turkcell.online-sepetiniz-guvende-25.sbs
+turkcell.online-sepetiniz-guvende-35.sbs
 turkcell.servis-islemleri-guvende-22.sbs
 turkcell.servis-islemleri-guvende-26.sbs
 turkcell.servis-islemleri-guvende-37.sbs
@@ -699,6 +690,7 @@ turktelekom.online-sepetin-siparis-55.sbs
 turktelekom.online-sepetin-siparis-65.sbs
 turktelekom.online-sepetiniz-guvende-15.sbs
 turktelekom.online-sepetiniz-guvende-25.sbs
+turktelekom.online-sepetiniz-guvende-35.sbs
 turktelekom.servis-islemleri-guvende-22.sbs
 turktelekom.servis-islemleri-guvende-26.sbs
 turktelekom.servis-islemleri-guvende-37.sbs
@@ -754,6 +746,7 @@ vodafone.online-sepetin-siparis-55.sbs
 vodafone.online-sepetin-siparis-65.sbs
 vodafone.online-sepetiniz-guvende-15.sbs
 vodafone.online-sepetiniz-guvende-25.sbs
+vodafone.online-sepetiniz-guvende-35.sbs
 vodafone.servis-islemleri-guvende-22.sbs
 vodafone.servis-islemleri-guvende-26.sbs
 vodafone.servis-islemleri-guvende-37.sbs
@@ -765,6 +758,7 @@ vodafone.servisinguvenli-67.sbs
 vodafone.servisinguvenli-75.sbs
 vodafone.servisinguvenli-80.sbs
 vodafone.update-hub.com
+www.akbank-kurumsal.com
 www.bet-garanti.setrabetresmi-giris.icu
 www.binance-bonus-code.com
 www.binance-secure-wallet.com
@@ -785,6 +779,7 @@ www.internetbireysel-sube-acikdenizv2denizbank.com
 www.isbankasi24.com
 www.kurumsal-denizbank.com
 www.kurumsal-ziraatbank.com
+www.login.binance3.com
 www.login.vodafone-assistenza-ygn.cyou
 www.mhrs-art.fun
 www.mobilsube-akbank.xyz
@@ -892,8 +887,8 @@ yurtici-kargo.online-sepetin-siparis-55.sbs
 yurtici-kargo.online-sepetin-siparis-65.sbs
 yurtici-kargo.online-sepetiniz-guvende-15.sbs
 yurtici-kargo.online-sepetiniz-guvende-25.sbs
+yurtici-kargo.online-sepetiniz-guvende-35.sbs
 yurtici-kargo.onlineguvendeal.xyz
-yurtici-kargo.sahibinden-get-ilan.cyou
 yurtici-kargo.satis-guvendesahibinden.online
 yurtici-kargo.servis-islemleri-guvende-22.sbs
 yurtici-kargo.servis-islemleri-guvende-26.sbs
@@ -914,6 +909,5 @@ ziraatbank-kosova.com
 ziraatbank-sa.com
 ziraatbank-sy.com
 ziraatbank-sy.org
-ziraatbankasi.digital
 ziraatbankasiai-de.live
 zjaf.binance-verify.com
