@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-29T01:48:54Z
+# Last modified: 2026-12-29T14:56:40Z
 # Expires: 6 hours
-# Number of entries: 907
+# Number of entries: 908
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -177,6 +177,7 @@
 0.0.0.0 hepsiburada.online-sepetin-siparis-65.sbs
 0.0.0.0 hepsiburada.online-sepetiniz-guvende-15.sbs
 0.0.0.0 hepsiburada.online-sepetiniz-guvende-25.sbs
+0.0.0.0 hepsiburada.onlineguvendeal.xyz
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.sahibinden-get-ilan.cyou
 0.0.0.0 hepsiburada.satis-guvendesahibinden.online
@@ -214,7 +215,6 @@
 0.0.0.0 login.binance-logins.com
 0.0.0.0 login.binance3.com
 0.0.0.0 login.oop-binance.com.cn
-0.0.0.0 login.ppq-binance.com.cn
 0.0.0.0 login.vodafone-assistenza-ygn.cyou
 0.0.0.0 login.vodafone-dsl-flat.de
 0.0.0.0 login.vodafone-dsl-flatrate.de
@@ -225,7 +225,6 @@
 0.0.0.0 mail.halkbank-intl.com
 0.0.0.0 mail.hepsiburada.cyon.site
 0.0.0.0 mail.sahibinden-param-guvende.ilan-servisi-tr.online
-0.0.0.0 mails-binance-secure.com
 0.0.0.0 mediamarkt.get-sahibinden.online
 0.0.0.0 mediamarkt.sahibinden-get-ilan.cyou
 0.0.0.0 mhrs-art.fun
@@ -451,6 +450,7 @@
 0.0.0.0 sahibinden-siparis.guvendesepetim.online
 0.0.0.0 sahibinden-verification.cfd
 0.0.0.0 sahibinden-verification.sbs
+0.0.0.0 sahibinden.alisveristeguven.online
 0.0.0.0 sahibinden.get-guvenliodeme.online
 0.0.0.0 sahibinden.guvendealimlarimiz.com
 0.0.0.0 sahibinden.guvenli-odemeler.online
@@ -565,6 +565,7 @@
 0.0.0.0 trendyol.online-sepetiniz-guvende-15.sbs
 0.0.0.0 trendyol.online-sepetiniz-guvende-25.sbs
 0.0.0.0 trendyol.onlinealisveris.live
+0.0.0.0 trendyol.onlineguvendeal.xyz
 0.0.0.0 trendyol.order38131.shop
 0.0.0.0 trendyol.patai.tech
 0.0.0.0 trendyol.pl11118.top
@@ -891,6 +892,7 @@
 0.0.0.0 yurtici-kargo.online-sepetin-siparis-65.sbs
 0.0.0.0 yurtici-kargo.online-sepetiniz-guvende-15.sbs
 0.0.0.0 yurtici-kargo.online-sepetiniz-guvende-25.sbs
+0.0.0.0 yurtici-kargo.onlineguvendeal.xyz
 0.0.0.0 yurtici-kargo.sahibinden-get-ilan.cyou
 0.0.0.0 yurtici-kargo.satis-guvendesahibinden.online
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
@@ -914,5 +916,4 @@
 0.0.0.0 ziraatbank-sy.org
 0.0.0.0 ziraatbankasi.digital
 0.0.0.0 ziraatbankasiai-de.live
-0.0.0.0 ziraatyatirimborsahesabi.pro
 0.0.0.0 zjaf.binance-verify.com
