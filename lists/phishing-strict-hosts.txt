@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-30T14:15:13Z
+# Last modified: 2026-12-30T23:34:32Z
 # Expires: 6 hours
-# Number of entries: 910
+# Number of entries: 914
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -46,7 +46,6 @@
 0.0.0.0 binance-cekilisleri.com
 0.0.0.0 binance-cyber-secure.com
 0.0.0.0 binance-secure-site.com
-0.0.0.0 binance-secure-wallet.com
 0.0.0.0 binance-tr-cekilis.com
 0.0.0.0 binance-us-verify.com
 0.0.0.0 binance-verify-us.com
@@ -175,6 +174,7 @@
 0.0.0.0 hepsiburada.online-sepetiniz-guvende-25.sbs
 0.0.0.0 hepsiburada.online-sepetiniz-guvende-35.sbs
 0.0.0.0 hepsiburada.online-sepetiniz-guvende-40.sbs
+0.0.0.0 hepsiburada.online-sepetiniz-guvende-55.sbs
 0.0.0.0 hepsiburada.onlineguvendeal.xyz
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.satis-guvendesahibinden.online
@@ -231,7 +231,6 @@
 0.0.0.0 mhrs-yenidenoo.sbs
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
-0.0.0.0 odemefinansbank.ph
 0.0.0.0 online-garanti-kredi-basvuru.net
 0.0.0.0 onlinecont-garantibbva.com
 0.0.0.0 onlineuat.ziraatbank-sa.com
@@ -412,6 +411,7 @@
 0.0.0.0 sahibinden-get.online-sepetiniz-guvende-25.sbs
 0.0.0.0 sahibinden-get.online-sepetiniz-guvende-35.sbs
 0.0.0.0 sahibinden-get.online-sepetiniz-guvende-40.sbs
+0.0.0.0 sahibinden-get.online-sepetiniz-guvende-55.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-22.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-26.sbs
 0.0.0.0 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -560,6 +560,7 @@
 0.0.0.0 trendyol.online-sepetiniz-guvende-25.sbs
 0.0.0.0 trendyol.online-sepetiniz-guvende-35.sbs
 0.0.0.0 trendyol.online-sepetiniz-guvende-40.sbs
+0.0.0.0 trendyol.online-sepetiniz-guvende-55.sbs
 0.0.0.0 trendyol.onlinealisveris.live
 0.0.0.0 trendyol.onlineguvendeal.xyz
 0.0.0.0 trendyol.order38131.shop
@@ -637,6 +638,7 @@
 0.0.0.0 turkcell.online-sepetiniz-guvende-25.sbs
 0.0.0.0 turkcell.online-sepetiniz-guvende-35.sbs
 0.0.0.0 turkcell.online-sepetiniz-guvende-40.sbs
+0.0.0.0 turkcell.online-sepetiniz-guvende-55.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-22.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-26.sbs
 0.0.0.0 turkcell.servis-islemleri-guvende-37.sbs
@@ -698,6 +700,7 @@
 0.0.0.0 turktelekom.online-sepetiniz-guvende-25.sbs
 0.0.0.0 turktelekom.online-sepetiniz-guvende-35.sbs
 0.0.0.0 turktelekom.online-sepetiniz-guvende-40.sbs
+0.0.0.0 turktelekom.online-sepetiniz-guvende-55.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-22.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-26.sbs
 0.0.0.0 turktelekom.servis-islemleri-guvende-37.sbs
@@ -755,6 +758,7 @@
 0.0.0.0 vodafone.online-sepetiniz-guvende-25.sbs
 0.0.0.0 vodafone.online-sepetiniz-guvende-35.sbs
 0.0.0.0 vodafone.online-sepetiniz-guvende-40.sbs
+0.0.0.0 vodafone.online-sepetiniz-guvende-55.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-22.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-26.sbs
 0.0.0.0 vodafone.servis-islemleri-guvende-37.sbs
@@ -769,7 +773,6 @@
 0.0.0.0 www.akbank-kurumsal.com
 0.0.0.0 www.bet-garanti.setrabetresmi-giris.icu
 0.0.0.0 www.binance-bonus-code.com
-0.0.0.0 www.binance-secure-wallet.com
 0.0.0.0 www.binance-verify-us.com
 0.0.0.0 www.denizbank-frankfurt.de
 0.0.0.0 www.en.garantibbva4all.ro
@@ -896,6 +899,7 @@
 0.0.0.0 yurtici-kargo.online-sepetiniz-guvende-25.sbs
 0.0.0.0 yurtici-kargo.online-sepetiniz-guvende-35.sbs
 0.0.0.0 yurtici-kargo.online-sepetiniz-guvende-40.sbs
+0.0.0.0 yurtici-kargo.online-sepetiniz-guvende-55.sbs
 0.0.0.0 yurtici-kargo.onlineguvendeal.xyz
 0.0.0.0 yurtici-kargo.satis-guvendesahibinden.online
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs

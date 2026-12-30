@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-30T14:15:12Z
+# Last modified: 2026-12-30T23:34:31Z
 # Expires: 6 hours
-# Number of entries: 910
+# Number of entries: 914
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -46,7 +46,6 @@ binance-cekilisi.com
 binance-cekilisleri.com
 binance-cyber-secure.com
 binance-secure-site.com
-binance-secure-wallet.com
 binance-tr-cekilis.com
 binance-us-verify.com
 binance-verify-us.com
@@ -175,6 +174,7 @@ hepsiburada.online-sepetiniz-guvende-15.sbs
 hepsiburada.online-sepetiniz-guvende-25.sbs
 hepsiburada.online-sepetiniz-guvende-35.sbs
 hepsiburada.online-sepetiniz-guvende-40.sbs
+hepsiburada.online-sepetiniz-guvende-55.sbs
 hepsiburada.onlineguvendeal.xyz
 hepsiburada.pl11118.top
 hepsiburada.satis-guvendesahibinden.online
@@ -231,7 +231,6 @@ mhrs-onlinerndvu.sbs
 mhrs-yenidenoo.sbs
 mobilpapara.app
 mta-sts.halkbank-intl.com
-odemefinansbank.ph
 online-garanti-kredi-basvuru.net
 onlinecont-garantibbva.com
 onlineuat.ziraatbank-sa.com
@@ -412,6 +411,7 @@ sahibinden-get.online-sepetiniz-guvende-15.sbs
 sahibinden-get.online-sepetiniz-guvende-25.sbs
 sahibinden-get.online-sepetiniz-guvende-35.sbs
 sahibinden-get.online-sepetiniz-guvende-40.sbs
+sahibinden-get.online-sepetiniz-guvende-55.sbs
 sahibinden-get.servis-islemleri-guvende-22.sbs
 sahibinden-get.servis-islemleri-guvende-26.sbs
 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -560,6 +560,7 @@ trendyol.online-sepetiniz-guvende-15.sbs
 trendyol.online-sepetiniz-guvende-25.sbs
 trendyol.online-sepetiniz-guvende-35.sbs
 trendyol.online-sepetiniz-guvende-40.sbs
+trendyol.online-sepetiniz-guvende-55.sbs
 trendyol.onlinealisveris.live
 trendyol.onlineguvendeal.xyz
 trendyol.order38131.shop
@@ -637,6 +638,7 @@ turkcell.online-sepetiniz-guvende-15.sbs
 turkcell.online-sepetiniz-guvende-25.sbs
 turkcell.online-sepetiniz-guvende-35.sbs
 turkcell.online-sepetiniz-guvende-40.sbs
+turkcell.online-sepetiniz-guvende-55.sbs
 turkcell.servis-islemleri-guvende-22.sbs
 turkcell.servis-islemleri-guvende-26.sbs
 turkcell.servis-islemleri-guvende-37.sbs
@@ -698,6 +700,7 @@ turktelekom.online-sepetiniz-guvende-15.sbs
 turktelekom.online-sepetiniz-guvende-25.sbs
 turktelekom.online-sepetiniz-guvende-35.sbs
 turktelekom.online-sepetiniz-guvende-40.sbs
+turktelekom.online-sepetiniz-guvende-55.sbs
 turktelekom.servis-islemleri-guvende-22.sbs
 turktelekom.servis-islemleri-guvende-26.sbs
 turktelekom.servis-islemleri-guvende-37.sbs
@@ -755,6 +758,7 @@ vodafone.online-sepetiniz-guvende-15.sbs
 vodafone.online-sepetiniz-guvende-25.sbs
 vodafone.online-sepetiniz-guvende-35.sbs
 vodafone.online-sepetiniz-guvende-40.sbs
+vodafone.online-sepetiniz-guvende-55.sbs
 vodafone.servis-islemleri-guvende-22.sbs
 vodafone.servis-islemleri-guvende-26.sbs
 vodafone.servis-islemleri-guvende-37.sbs
@@ -769,7 +773,6 @@ vodafone.update-hub.com
 www.akbank-kurumsal.com
 www.bet-garanti.setrabetresmi-giris.icu
 www.binance-bonus-code.com
-www.binance-secure-wallet.com
 www.binance-verify-us.com
 www.denizbank-frankfurt.de
 www.en.garantibbva4all.ro
@@ -896,6 +899,7 @@ yurtici-kargo.online-sepetiniz-guvende-15.sbs
 yurtici-kargo.online-sepetiniz-guvende-25.sbs
 yurtici-kargo.online-sepetiniz-guvende-35.sbs
 yurtici-kargo.online-sepetiniz-guvende-40.sbs
+yurtici-kargo.online-sepetiniz-guvende-55.sbs
 yurtici-kargo.onlineguvendeal.xyz
 yurtici-kargo.satis-guvendesahibinden.online
 yurtici-kargo.servis-islemleri-guvende-22.sbs
