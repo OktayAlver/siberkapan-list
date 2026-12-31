@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2026-12-30T23:34:31Z
+# Last modified: 2026-12-31T06:10:17Z
 # Expires: 6 hours
-# Number of entries: 914
+# Number of entries: 916
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -231,6 +231,7 @@ mhrs-onlinerndvu.sbs
 mhrs-yenidenoo.sbs
 mobilpapara.app
 mta-sts.halkbank-intl.com
+odemefinansbank.ph
 online-garanti-kredi-basvuru.net
 onlinecont-garantibbva.com
 onlineuat.ziraatbank-sa.com
@@ -835,6 +836,7 @@ www.sahibinden.mobil-odemesepeti822.com
 www.sahibinden.mobilsepetin-tr.online
 www.seller-trendyol.shop
 www.sponsorlu-paribu.live
+www.ticketmaster-ziraatbank-sharepoint.com.ph
 www.trendyol.13brave.online
 www.trendyol.bilgi.sbs
 www.trendyol.dk-zamowienie920745.top
