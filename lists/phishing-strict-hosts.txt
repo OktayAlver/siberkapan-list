@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2027-01-01T06:44:48Z
+# Last modified: 2027-01-01T19:47:08Z
 # Expires: 6 hours
-# Number of entries: 924
+# Number of entries: 920
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -45,11 +45,9 @@
 0.0.0.0 binance-cekilisi.com
 0.0.0.0 binance-cekilisleri.com
 0.0.0.0 binance-cyber-secure.com
-0.0.0.0 binance-secure-site.com
 0.0.0.0 binance-tr-cekilis.com
 0.0.0.0 binance-us-verify.com
 0.0.0.0 binance-verify-us.com
-0.0.0.0 binance-verify.com
 0.0.0.0 binance.corn-special-bonus.com
 0.0.0.0 binance.wallet-login.com
 0.0.0.0 binancecekilisi.com
@@ -68,7 +66,6 @@
 0.0.0.0 confirm-binance.com
 0.0.0.0 denizbank-frankfurt.de
 0.0.0.0 denizbank-sync.com
-0.0.0.0 denizbank.bonusbasvur.cfd
 0.0.0.0 denizbank.turkiyecep.cfd
 0.0.0.0 destek-binance.com
 0.0.0.0 dolap.get-sahibinden.online
@@ -177,6 +174,7 @@
 0.0.0.0 hepsiburada.online-sepetiniz-guvende-55.sbs
 0.0.0.0 hepsiburada.online-sepetiniz-guvende-60.sbs
 0.0.0.0 hepsiburada.onlineguvendeal.xyz
+0.0.0.0 hepsiburada.paramguvende-satis-get.online
 0.0.0.0 hepsiburada.pl11118.top
 0.0.0.0 hepsiburada.satis-guvendesahibinden.online
 0.0.0.0 hepsiburada.sephora.dk-zamowienie920745.top
@@ -232,7 +230,6 @@
 0.0.0.0 mhrs-yenidenoo.sbs
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
-0.0.0.0 odemefinansbank.ph
 0.0.0.0 online-garanti-kredi-basvuru.net
 0.0.0.0 onlinecont-garantibbva.com
 0.0.0.0 onlineuat.ziraatbank-sa.com
@@ -461,7 +458,6 @@
 0.0.0.0 sahibinden.onlinealisveris.live
 0.0.0.0 sahibinden.paramguvende-banaozel.sbs
 0.0.0.0 sahibinden.paranguvende-get.sbs
-0.0.0.0 sahibinden.paranguvende-getodeme.my
 0.0.0.0 sahibinden.ruhat2.online
 0.0.0.0 sahibinden.sepetimdealisveris.online
 0.0.0.0 sahibinden.sepetimdeonline.shop
@@ -569,6 +565,7 @@
 0.0.0.0 trendyol.onlineguvendeal.xyz
 0.0.0.0 trendyol.order3194.shop
 0.0.0.0 trendyol.order38131.shop
+0.0.0.0 trendyol.paramguvende-satis-get.online
 0.0.0.0 trendyol.patai.tech
 0.0.0.0 trendyol.pl11118.top
 0.0.0.0 trendyol.satis-guvendesahibinden.online
@@ -656,7 +653,6 @@
 0.0.0.0 turkcell.servisinguvenli-67.sbs
 0.0.0.0 turkcell.servisinguvenli-75.sbs
 0.0.0.0 turkcell.servisinguvenli-80.sbs
-0.0.0.0 turktelekom-basvuru.vip
 0.0.0.0 turktelekom-tenis.shop
 0.0.0.0 turktelekom.alisveris-sepet-guvende-20.sbs
 0.0.0.0 turktelekom.alisveris-sepeti-guvende-20.sbs
@@ -911,6 +907,7 @@
 0.0.0.0 yurtici-kargo.online-sepetiniz-guvende-55.sbs
 0.0.0.0 yurtici-kargo.online-sepetiniz-guvende-60.sbs
 0.0.0.0 yurtici-kargo.onlineguvendeal.xyz
+0.0.0.0 yurtici-kargo.paramguvende-satis-get.online
 0.0.0.0 yurtici-kargo.satis-guvendesahibinden.online
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-22.sbs
 0.0.0.0 yurtici-kargo.servis-islemleri-guvende-26.sbs
@@ -932,4 +929,3 @@
 0.0.0.0 ziraatbank-sy.com
 0.0.0.0 ziraatbank-sy.org
 0.0.0.0 ziraatbankasiai-de.live
-0.0.0.0 zjaf.binance-verify.com

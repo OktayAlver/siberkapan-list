@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2027-01-01T06:43:38Z
+# Last modified: 2027-01-01T19:41:30Z
 # Expires: 6 hours
-# Number of entries: 924
+# Number of entries: 920
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -45,11 +45,9 @@ binance-bonus.best
 binance-cekilisi.com
 binance-cekilisleri.com
 binance-cyber-secure.com
-binance-secure-site.com
 binance-tr-cekilis.com
 binance-us-verify.com
 binance-verify-us.com
-binance-verify.com
 binance.corn-special-bonus.com
 binance.wallet-login.com
 binancecekilisi.com
@@ -68,7 +66,6 @@ ciceksepeti.rabaty.site
 confirm-binance.com
 denizbank-frankfurt.de
 denizbank-sync.com
-denizbank.bonusbasvur.cfd
 denizbank.turkiyecep.cfd
 destek-binance.com
 dolap.get-sahibinden.online
@@ -177,6 +174,7 @@ hepsiburada.online-sepetiniz-guvende-40.sbs
 hepsiburada.online-sepetiniz-guvende-55.sbs
 hepsiburada.online-sepetiniz-guvende-60.sbs
 hepsiburada.onlineguvendeal.xyz
+hepsiburada.paramguvende-satis-get.online
 hepsiburada.pl11118.top
 hepsiburada.satis-guvendesahibinden.online
 hepsiburada.sephora.dk-zamowienie920745.top
@@ -232,7 +230,6 @@ mhrs-onlinerndvu.sbs
 mhrs-yenidenoo.sbs
 mobilpapara.app
 mta-sts.halkbank-intl.com
-odemefinansbank.ph
 online-garanti-kredi-basvuru.net
 onlinecont-garantibbva.com
 onlineuat.ziraatbank-sa.com
@@ -461,7 +458,6 @@ sahibinden.muhasebedepartmani.shop
 sahibinden.onlinealisveris.live
 sahibinden.paramguvende-banaozel.sbs
 sahibinden.paranguvende-get.sbs
-sahibinden.paranguvende-getodeme.my
 sahibinden.ruhat2.online
 sahibinden.sepetimdealisveris.online
 sahibinden.sepetimdeonline.shop
@@ -569,6 +565,7 @@ trendyol.onlinealisveris.live
 trendyol.onlineguvendeal.xyz
 trendyol.order3194.shop
 trendyol.order38131.shop
+trendyol.paramguvende-satis-get.online
 trendyol.patai.tech
 trendyol.pl11118.top
 trendyol.satis-guvendesahibinden.online
@@ -656,7 +653,6 @@ turkcell.servisinguvenli-15.sbs
 turkcell.servisinguvenli-67.sbs
 turkcell.servisinguvenli-75.sbs
 turkcell.servisinguvenli-80.sbs
-turktelekom-basvuru.vip
 turktelekom-tenis.shop
 turktelekom.alisveris-sepet-guvende-20.sbs
 turktelekom.alisveris-sepeti-guvende-20.sbs
@@ -911,6 +907,7 @@ yurtici-kargo.online-sepetiniz-guvende-40.sbs
 yurtici-kargo.online-sepetiniz-guvende-55.sbs
 yurtici-kargo.online-sepetiniz-guvende-60.sbs
 yurtici-kargo.onlineguvendeal.xyz
+yurtici-kargo.paramguvende-satis-get.online
 yurtici-kargo.satis-guvendesahibinden.online
 yurtici-kargo.servis-islemleri-guvende-22.sbs
 yurtici-kargo.servis-islemleri-guvende-26.sbs
@@ -932,4 +929,3 @@ ziraatbank-sa.com
 ziraatbank-sy.com
 ziraatbank-sy.org
 ziraatbankasiai-de.live
-zjaf.binance-verify.com
