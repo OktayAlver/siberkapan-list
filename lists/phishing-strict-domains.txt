@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2027-01-01T19:41:30Z
+# Last modified: 2027-01-02T05:53:10Z
 # Expires: 6 hours
-# Number of entries: 920
+# Number of entries: 922
 #
 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -45,6 +45,7 @@ binance-bonus.best
 binance-cekilisi.com
 binance-cekilisleri.com
 binance-cyber-secure.com
+binance-secure-site.com
 binance-tr-cekilis.com
 binance-us-verify.com
 binance-verify-us.com
@@ -66,6 +67,7 @@ ciceksepeti.rabaty.site
 confirm-binance.com
 denizbank-frankfurt.de
 denizbank-sync.com
+denizbank.bonusbasvur.cfd
 denizbank.turkiyecep.cfd
 destek-binance.com
 dolap.get-sahibinden.online
@@ -220,7 +222,6 @@ login.vodafone-topangebote.de
 loginbinance-tr.online
 mail.halkbank-intl.com
 mail.hepsiburada.cyon.site
-mail.sahibinden-param-guvende.ilan-servisi-tr.online
 mails-binance-secure.com
 mediamarkt.get-sahibinden.online
 mhrs-art.fun
@@ -230,6 +231,7 @@ mhrs-onlinerndvu.sbs
 mhrs-yenidenoo.sbs
 mobilpapara.app
 mta-sts.halkbank-intl.com
+odemefinansbank.ph
 online-garanti-kredi-basvuru.net
 onlinecont-garantibbva.com
 onlineuat.ziraatbank-sa.com
@@ -429,7 +431,6 @@ sahibinden-get.siparisislemleri.com
 sahibinden-guvenli-alisveris-sistemi.com
 sahibinden-online-sozlesme.sartlarimiz.sbs
 sahibinden-param-guvende-get-lin.limandeniz.site
-sahibinden-param-guvende.ilan-servisi-tr.online
 sahibinden-paramguvende-al-get.limandeniz.site
 sahibinden-paramguvende.limandeniz.site
 sahibinden-paramguvende.sbs
@@ -458,6 +459,7 @@ sahibinden.muhasebedepartmani.shop
 sahibinden.onlinealisveris.live
 sahibinden.paramguvende-banaozel.sbs
 sahibinden.paranguvende-get.sbs
+sahibinden.paranguvende-getodeme.my
 sahibinden.ruhat2.online
 sahibinden.sepetimdealisveris.online
 sahibinden.sepetimdeonline.shop
@@ -653,6 +655,7 @@ turkcell.servisinguvenli-15.sbs
 turkcell.servisinguvenli-67.sbs
 turkcell.servisinguvenli-75.sbs
 turkcell.servisinguvenli-80.sbs
+turktelekom-basvuru.vip
 turktelekom-tenis.shop
 turktelekom.alisveris-sepet-guvende-20.sbs
 turktelekom.alisveris-sepeti-guvende-20.sbs
@@ -834,7 +837,6 @@ www.sa-trendyol.shop
 www.sahibinden-cmqvns.info
 www.sahibinden-get.mobilservisler-8.sbs
 www.sahibinden-guvenli-alisveris-sistemi.com
-www.sahibinden-param-guvende.ilan-servisi-tr.online
 www.sahibinden.mobil-odemesepeti822.com
 www.sahibinden.mobilsepetin-tr.online
 www.seller-trendyol.shop

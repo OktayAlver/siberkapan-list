@@ -5,9 +5,9 @@
 #   Brand-owned domains, MISP warninglists and shared hosting platforms are excluded.
 # Homepage: https://siberkapan.org/phishing-feed
 # License: CC BY 4.0
-# Last modified: 2027-01-01T19:47:08Z
+# Last modified: 2027-01-02T06:00:05Z
 # Expires: 6 hours
-# Number of entries: 920
+# Number of entries: 922
 #
 0.0.0.0 0hepsiburada.douglasitaly.dk-zamowienie920745.top
 0.0.0.0 10hepsiburada.douglasitaly.dk-zamowienie920745.top
@@ -45,6 +45,7 @@
 0.0.0.0 binance-cekilisi.com
 0.0.0.0 binance-cekilisleri.com
 0.0.0.0 binance-cyber-secure.com
+0.0.0.0 binance-secure-site.com
 0.0.0.0 binance-tr-cekilis.com
 0.0.0.0 binance-us-verify.com
 0.0.0.0 binance-verify-us.com
@@ -66,6 +67,7 @@
 0.0.0.0 confirm-binance.com
 0.0.0.0 denizbank-frankfurt.de
 0.0.0.0 denizbank-sync.com
+0.0.0.0 denizbank.bonusbasvur.cfd
 0.0.0.0 denizbank.turkiyecep.cfd
 0.0.0.0 destek-binance.com
 0.0.0.0 dolap.get-sahibinden.online
@@ -220,7 +222,6 @@
 0.0.0.0 loginbinance-tr.online
 0.0.0.0 mail.halkbank-intl.com
 0.0.0.0 mail.hepsiburada.cyon.site
-0.0.0.0 mail.sahibinden-param-guvende.ilan-servisi-tr.online
 0.0.0.0 mails-binance-secure.com
 0.0.0.0 mediamarkt.get-sahibinden.online
 0.0.0.0 mhrs-art.fun
@@ -230,6 +231,7 @@
 0.0.0.0 mhrs-yenidenoo.sbs
 0.0.0.0 mobilpapara.app
 0.0.0.0 mta-sts.halkbank-intl.com
+0.0.0.0 odemefinansbank.ph
 0.0.0.0 online-garanti-kredi-basvuru.net
 0.0.0.0 onlinecont-garantibbva.com
 0.0.0.0 onlineuat.ziraatbank-sa.com
@@ -429,7 +431,6 @@
 0.0.0.0 sahibinden-guvenli-alisveris-sistemi.com
 0.0.0.0 sahibinden-online-sozlesme.sartlarimiz.sbs
 0.0.0.0 sahibinden-param-guvende-get-lin.limandeniz.site
-0.0.0.0 sahibinden-param-guvende.ilan-servisi-tr.online
 0.0.0.0 sahibinden-paramguvende-al-get.limandeniz.site
 0.0.0.0 sahibinden-paramguvende.limandeniz.site
 0.0.0.0 sahibinden-paramguvende.sbs
@@ -458,6 +459,7 @@
 0.0.0.0 sahibinden.onlinealisveris.live
 0.0.0.0 sahibinden.paramguvende-banaozel.sbs
 0.0.0.0 sahibinden.paranguvende-get.sbs
+0.0.0.0 sahibinden.paranguvende-getodeme.my
 0.0.0.0 sahibinden.ruhat2.online
 0.0.0.0 sahibinden.sepetimdealisveris.online
 0.0.0.0 sahibinden.sepetimdeonline.shop
@@ -653,6 +655,7 @@
 0.0.0.0 turkcell.servisinguvenli-67.sbs
 0.0.0.0 turkcell.servisinguvenli-75.sbs
 0.0.0.0 turkcell.servisinguvenli-80.sbs
+0.0.0.0 turktelekom-basvuru.vip
 0.0.0.0 turktelekom-tenis.shop
 0.0.0.0 turktelekom.alisveris-sepet-guvende-20.sbs
 0.0.0.0 turktelekom.alisveris-sepeti-guvende-20.sbs
@@ -834,7 +837,6 @@
 0.0.0.0 www.sahibinden-cmqvns.info
 0.0.0.0 www.sahibinden-get.mobilservisler-8.sbs
 0.0.0.0 www.sahibinden-guvenli-alisveris-sistemi.com
-0.0.0.0 www.sahibinden-param-guvende.ilan-servisi-tr.online
 0.0.0.0 www.sahibinden.mobil-odemesepeti822.com
 0.0.0.0 www.sahibinden.mobilsepetin-tr.online
 0.0.0.0 www.seller-trendyol.shop
